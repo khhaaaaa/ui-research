@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nhận xét tool vibecode</title>
+<meta name="claude:search" content="Báo cáo bài tập so sánh bốn tool vibecode Figma Make, v0, Base44 và Claude Code khi dựng cùng một prototype app quản lý công việc. Có dải ảnh bốn prototype đặt cạnh nhau và hai slide 16:9: bản đồ định vị và vấn đề mỗi tool giải quyết, cấu trúc chung của một tool vibecode dạng ma trận lớp, và các hạn chế khi dùng. Giống một bảng review công cụ AI app builder.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap&subset=vietnamese">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfcff,#0a0d18);--ink:light-dark(#1a1f3a,#e9ecf8);--mute:light-dark(#596084,#a8b0cf);--zone:light-dark(#f3f5ff,#141a31);--blue:light-dark(#dde4ff,#262f57);--hi:light-dark(#4b5fc8,#a9b8ff);--line:light-dark(#c3cbee,#3b4571);--bg2:light-dark(#fafbff,#0a0d18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.08;margin:0}
+a{color:var(--hi)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.strip{background:var(--blue);color:var(--ink);font-size:14px}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;padding-block:9px}
+.hero .wrap{padding-block:34px 40px}
+.hero h1{font-size:clamp(32px,4.6vw,52px);max-width:22ch}
+.hero h1 b{color:var(--hi);font-weight:600}
+.lead{font-size:17px;max-width:68ch;color:var(--mute);margin:16px 0 24px}
+.gal{border-radius:18px;overflow:hidden;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1.5px solid var(--line)}
+.gal figure{margin:0;border-left:1px solid var(--line);display:flex;flex-direction:column}
+.gal figure:first-child{border-left:0}
+.gal .ph{background:var(--zone);padding:18px 18px 0;flex:1;display:flex;align-items:flex-start;justify-content:center;overflow:hidden;max-height:460px}
+.gal img{width:100%;max-width:240px;height:auto;display:block}
+.gal figcaption{padding:12px 14px 14px;border-top:1px solid var(--line)}
+.gal b{display:block;font:600 20px/1.15 "Space Grotesk",sans-serif}
+.gal .t{display:block;font:600 15px/1.3 "Space Grotesk",sans-serif;color:var(--hi);margin:2px 0 6px}
+.gal span:last-child{font-size:14px;color:var(--mute);line-height:1.45}
+@media(max-width:820px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.gal figure:nth-child(3){border-left:0}.gal figure:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+<div class="strip"><div class="wrap"><span>Bài tập buổi 3 · Mục 03 · Dùng thử tool vibecode</span><span>Khánh Hà · AID K2 · Đề DE01 Quản lý công việc cá nhân</span></div></div>
+<header class="hero"><div class="wrap">
+  <h1>Figma Make cho bản đầu <b>nhanh nhất</b>. Claude Code cho bản <b>chỉn chu nhất</b>.</h1>
+  <p class="lead">Mình dựng cùng đề DE01 bằng 4 tool. Cả 4 đều dựng đúng bố cục một tay: tab bar ở dưới, nút + nổi, badge Hôm nay đếm đúng. Khác biệt nằm ở tốc độ, độ chỉn chu và phần mỗi tool làm sẵn. Vì vậy không có tool tốt nhất, chỉ có tool hợp với từng giai đoạn.</p>
+  <div class="gal" id="gal"></div>
+</div></header>
+
+<style>
+.sec{padding:8px 0 40px}
+.hint{font-size:13px;color:var(--mute);margin:0 0 10px}
+.sl{container-type:inline-size;border:1.5px solid var(--line);border-radius:20px;overflow:hidden;background:var(--bg);margin-bottom:36px}
+.si{font-size:clamp(13px,1.12cqw,18px);line-height:1.45;display:flex;flex-direction:column;height:100%}
+@media(min-width:900px){.sl{aspect-ratio:16/9}}
+.sh{background:var(--blue);color:var(--ink);padding:1.1em 1.6em;display:flex;align-items:baseline;gap:1.2em;flex-wrap:wrap}
+.sh small{font-size:.85em;opacity:.85;white-space:nowrap}
+.sh h2{font-size:clamp(20px,2.3cqw,38px)}
+.sb{flex:1;display:grid;gap:1.4em;padding:1.4em 1.6em}
+.sf{border-top:1px solid var(--line);padding:.8em 1.6em;font-size:.86em;color:var(--mute);display:flex;flex-wrap:wrap;gap:.4em 1.6em}
+.sf b{color:var(--ink)}
+h3{font-size:1.15em;margin-bottom:.6em}
+</style>
+<main class="sec"><div class="wrap">
+<p class="hint">Hai slide 16:9 bên dưới để chụp đưa vào bài nộp. Trên màn hình rộng, mỗi khung đúng tỉ lệ slide.</p>
+
+<style>
+.s1 .sb{grid-template-columns:minmax(0,.9fr) minmax(0,1.5fr)}
+.map{position:relative;background:var(--zone);border:1px solid var(--line);border-radius:14px;min-height:22em;height:100%}
+.map::before,.map::after{content:"";position:absolute;background:var(--line);opacity:.35}
+.map::before{left:50%;top:8%;bottom:8%;width:1px}.map::after{top:50%;left:6%;right:6%;height:1px}
+.ax{position:absolute;font-size:.8em;color:var(--mute)}
+.ax.t{top:.6em;left:50%;transform:translateX(-50%)}.ax.b{bottom:.6em;left:50%;transform:translateX(-50%)}
+.ax.l{left:.7em;top:50%;transform:translateY(-140%);max-width:8em}.ax.r{right:.7em;top:50%;transform:translateY(-140%);text-align:right;max-width:8em}
+.pin{position:absolute;transform:translate(-50%,-50%);background:var(--bg);border:1.5px solid var(--hi);border-radius:999px;color:var(--hi);padding:.35em .7em;font:600 .95em/1.2 "Space Grotesk",sans-serif;white-space:nowrap}
+.pin.k{background:var(--hi);border-color:var(--hi);color:var(--bg)}
+.rows{display:grid;grid-template-rows:auto repeat(4,minmax(0,1fr));border:1px solid var(--line)}
+.r{display:grid;grid-template-columns:7.5em minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);border-top:1px solid var(--line)}
+.r:first-child{border-top:0;background:var(--zone);font-weight:600;font-size:.85em}
+.r>*{padding:.55em .7em;border-left:1px solid var(--line)}.r>*:first-child{border-left:0}
+.r strong{font:600 1.05em/1.2 "Space Grotesk",sans-serif}
+@media(max-width:700px){.s1 .sb{grid-template-columns:minmax(0,1fr)}.r{grid-template-columns:minmax(0,1fr)}.r:first-child{display:none}.r>*{border-left:0}.r>*:not(:first-child)::before{content:attr(data-l)": ";font-weight:600}}
+</style>
+<section class="sl s1" id="dinh-vi"><div class="si">
+  <div class="sh"><small>Slide 1 · Định vị</small><h2>Cùng chữ "vibecode", nhưng mỗi tool giải một bài toán khác</h2></div>
+  <div class="sb">
+    <div class="map" role="img" aria-label="Bản đồ định vị: trục ngang từ prototype để xem tới app chạy thật, trục dọc từ người làm design tới người viết code">
+      <span class="ax t">Người làm design, không code</span>
+      <span class="ax b">Người viết code</span>
+      <span class="ax l">Prototype để xem</span>
+      <span class="ax r">App chạy thật</span>
+      <span class="pin k" style="left:27%;top:28%">Figma Make</span>
+      <span class="pin" style="left:72%;top:26%">Base44</span>
+      <span class="pin" style="left:66%;top:66%">v0</span>
+      <span class="pin k" style="left:74%;top:84%">Claude Code</span>
+    </div>
+    <div class="rows">
+      <div class="r"><span>Tool</span><span>Định vị</span><span>Vấn đề muốn giải</span><span>Ưu điểm so với tool khác</span></div>
+      <div class="r"><strong>Figma Make</strong><span data-l="Định vị">Prompt-to-app nằm ngay trong Figma, cho designer và product team</span><span data-l="Vấn đề">Biến ý tưởng hoặc frame có sẵn thành prototype bấm được mà không rời Figma</span><span data-l="Ưu điểm">Ra bản đầu nhanh nhất; dùng được design system; chỉnh bằng properties panel và annotation</span></div>
+      <div class="r"><strong>v0</strong><span data-l="Định vị">AI agent của Vercel: từ prompt ra dự án full-stack deploy được</span><span data-l="Vấn đề">Rút ngắn đường từ ý tưởng tới một URL chạy thật trên hạ tầng Vercel</span><span data-l="Ưu điểm">Code đầy đủ, nối GitHub và mở PR, gắn database đối tác, deploy một chạm</span></div>
+      <div class="r"><strong>Base44</strong><span data-l="Định vị">App builder "có sẵn pin" cho người không code</span><span data-l="Vấn đề">Có app thật với dữ liệu và đăng nhập mà không phải tự nối dịch vụ ngoài</span><span data-l="Ưu điểm">Database, auth, tích hợp, thanh toán và hosting đều dựng sẵn</span></div>
+      <div class="r"><strong>Claude Code</strong><span data-l="Định vị">Agent lập trình làm việc trên file và repo thật, tự chạy lệnh</span><span data-l="Vấn đề">Làm sản phẩm theo spec dài, có chiều sâu, giữ toàn quyền với code</span><span data-l="Ưu điểm">Bản polish nhất trong lần thử; đọc được cả PRD và SRS; code nằm trong repo của mình</span></div>
+    </div>
+  </div>
+  <div class="sf"><span><b>Đo trên đề DE01:</b> Figma Make 3 phút 44 giây · Base44 hơn 8 phút · v0 12 phút 20 giây · Claude Code khoảng 6–8 phút, cộng thêm skill và 3 prompt chỉnh UI cho bản chỉn chu nhất</span></div>
+</div></section>
+
+<style>
+.s2 .sb{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+.mx{width:100%;border-collapse:collapse;border:1px solid var(--line);font-size:.95em}
+.mx th,.mx td{border-top:1px solid var(--line);padding:.42em .6em;text-align:center;vertical-align:middle}
+.mx thead th{background:var(--zone);font:600 .9em/1.2 "Space Grotesk",sans-serif}
+.mx th[scope=row]{text-align:left;font-weight:500}
+.mx th[scope=row] span{display:block;font-size:.82em;color:var(--mute);font-weight:400}
+.mx td{font-size:1.25em;line-height:1;color:var(--hi)}
+.key{font-size:.82em;color:var(--mute);margin:.6em 0 0}
+.lim{list-style:none;margin:0;padding:0;border:1px solid var(--line)}
+.lim li{padding:.55em .8em;border-top:1px solid var(--line)}.lim li:first-child{border-top:0}
+.lim b{display:block;font:600 1em/1.25 "Space Grotesk",sans-serif}
+.lim span{color:var(--mute);font-size:.92em}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
+.pick div{padding:.7em 1.6em;border-left:1px solid var(--line)}.pick div:first-child{border-left:0}
+.pick small{display:block;color:var(--mute);font-size:.82em}
+.pick b{font:600 1.05em/1.2 "Space Grotesk",sans-serif;color:var(--hi)}
+@media(max-width:700px){.s2 .sb,.pick{grid-template-columns:minmax(0,1fr)}.pick div{border-left:0;border-top:1px solid var(--line)}}
+</style>
+<section class="sl s2" id="cau-truc"><div class="si">
+  <div class="sh"><small>Slide 2 · Cấu trúc và hạn chế</small><h2>Tool nào cũng có 7 lớp giống nhau, chỉ khác ở lớp nào tool làm sẵn</h2></div>
+  <div class="sb">
+    <div>
+      <h3>Cấu trúc của một tool vibecode</h3>
+      <table class="mx">
+        <thead><tr><th scope="col" style="text-align:left">Lớp</th><th scope="col">Figma Make</th><th scope="col">v0</th><th scope="col">Base44</th><th scope="col">Claude Code</th></tr></thead>
+        <tbody id="mx"></tbody>
+      </table>
+      <p class="key">● tool làm sẵn &nbsp; ◐ có, nhưng phải tự nối hoặc tự làm &nbsp; · Vòng lặp: chạy thử ở lớp 4, chưa ưng thì quay lại lớp 1 hoặc 7</p>
+    </div>
+    <div>
+      <h3>Hạn chế khi dùng</h3>
+      <ul class="lim" id="lim"></ul>
+    </div>
+  </div>
+  <div class="pick">
+    <div><small>Thăm dò hướng, cần nhanh</small><b>Figma Make</b></div>
+    <div><small>Demo có dữ liệu, đăng nhập</small><b>Base44 hoặc v0</b></div>
+    <div><small>Bản hoàn thiện, giữ code</small><b>Claude Code</b></div>
+  </div>
+</div></section>
+
+<style>
+.src{border-top:1.5px solid var(--line);padding-top:16px;font-size:14px;color:var(--mute)}
+.src ul{margin:6px 0 0;padding-left:18px}
+</style>
+<section class="src">
+  <h3 style="font-size:18px;color:var(--ink)">Nguồn về định vị tool</h3>
+  <ul>
+    <li><a href="https://help.figma.com/hc/en-us/articles/31304412302231-Explore-Figma-Make">Figma Help: Explore Figma Make</a></li>
+    <li><a href="https://vercel.com/academy/vercel-foundations/v0-way">Vercel Academy: The v0 Way</a> · <a href="https://www.producthunt.com/p/v0/the-new-v0">Product Hunt: The new v0</a></li>
+    <li><a href="https://docs.base44.com/developers/home">Base44 Docs</a> · <a href="https://www.producthunt.com/p/base44/base44-2-0">Product Hunt: Base44 2.0</a></li>
+    <li><a href="https://code.claude.com/docs/en/overview">Claude Code docs: Overview</a></li>
+    <li>Thời gian, số dòng code và lỗi tự sửa: lấy từ màn hình của từng tool khi mình dựng đề DE01</li>
+  </ul>
+</section>
+</div></main>
+
+<script>
+{
+const F='●',H='◐';
+const layers=[
+ ['Đầu vào','prompt, file, design đính kèm',[F,F,F,F]],
+ ['Agent + model','lập kế hoạch, chia việc',[F,F,F,F]],
+ ['Code','xem và sửa từng file',[F,F,H,F]],
+ ['Preview','chạy thử ngay trong tool',[F,F,F,H]],
+ ['Backend','dữ liệu, đăng nhập',[H,H,F,H]],
+ ['Publish','ra link để chia sẻ',[F,F,F,H]],
+ ['Vòng sửa','chat, chỉnh trực quan, phiên bản',[F,F,F,H]]
+];
+const word={[F]:'làm sẵn',[H]:'phải tự nối hoặc tự làm'};
+document.getElementById('mx').innerHTML=layers.map(([n,d,m])=>`<tr><th scope="row">${n}<span>${d}</span></th>${m.map(x=>`<td aria-label="${word[x]}">${x}</td>`).join('')}</tr>`).join('');
+const lims=[
+ ['Vòng đầu chậm','v0 làm 12 phút 20 giây, Base44 hơn 8 phút, trong khi Figma Make chỉ 3 phút 44 giây; chậm thì khó thử nhiều hướng trong một buổi'],
+ ['Tự thêm thứ spec không có','Figma Make thêm thẻ "Tiến độ hôm nay 25%" mà PRD không hề yêu cầu; cần soát lại với spec'],
+ ['Tự test nhưng chưa đủ','v0 tự sửa 2 lỗi, Base44 tự sửa lỗi tích ô mà lại mở chi tiết; nhưng vuốt và nhấn giữ v0 vẫn báo chưa test'],
+ ['Prompt dài dễ bị bỏ sót','DE01 có 29 business rule; phải chia thành 4 prompt nối tiếp rồi tự kiểm từng luật'],
+ ['Ra web, không ra app thật','Cả 4 bản là web trong khung điện thoại; vuốt, rung, bàn phím chỉ là mô phỏng'],
+ ['Kéo về hạ tầng của tool','v0 gợi ý lưu dữ liệu vào Neon; Base44 tự cấp link base44.app và Dashboard; muốn dời đi phải xuất code rồi nối lại'],
+ ['Claude Code cần setup','Phải có repo, tự chạy preview và deploy; không có canvas để designer kéo chỉnh trực tiếp']
+];
+const shots=[
+ ['figma.jpg','Figma Make','3 phút 44 giây','Build TypeScript qua; tự thêm thẻ tiến độ; có nút Open in canvas về Figma'],
+ ['base44.jpg','Base44','Hơn 8 phút','Tự thu gọn nhóm Quá hạn 6 việc, đúng luật BR-29; có sẵn link và Dashboard'],
+ ['v0.jpg','v0','12 phút 20 giây','Sinh 6.333 dòng code, tự test và sửa 2 lỗi; gợi ý nối database Neon'],
+ ['claude.jpg','Claude Code','Khoảng 6–8 phút','Thêm skill và 3 prompt chỉnh UI; header màu, card bo tròn, thứ bậc chữ rõ nhất trong 4 bản']
+];
+document.getElementById('gal').innerHTML=shots.map(([f,n,t,d])=>`<figure><div class="ph"><img src="${f}" alt="Màn Hôm nay của prototype làm bằng ${n}" loading="lazy"></div><figcaption><b>${n}</b><span class="t">${t}</span><span>${d}</span></figcaption></figure>`).join('');
+document.getElementById('lim').innerHTML=lims.map(([b,s])=>`<li><b>${b}</b><span>${s}</span></li>`).join('');
+}
+</script>
+</body>
+</html>
