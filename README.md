@@ -14,7 +14,7 @@ nguồn → cache/ (bản thô) → data/<chủ-đề>.json (chuẩn hoá) + tem
 
 ## Bài tập buổi 3: Nhận xét tool vibecode
 
-Thư mục [bai-tap-buoi-3/](bai-tap-buoi-3/): trang [index.html](bai-tap-buoi-3/index.html) so sánh 4 tool vibecode (Figma Make, v0, Base44, Claude Code) khi dựng cùng đề DE01 Quản lý công việc cá nhân. Gồm dải ảnh 4 prototype và 2 slide 16:9: định vị từng tool, cấu trúc 7 lớp chung và hạn chế khi dùng. Mở file `index.html` trên máy để xem (cần mạng để tải font).
+Thư mục [bai-tap-buoi-3/](bai-tap-buoi-3/): trang [index.html](bai-tap-buoi-3/index.html) so sánh 4 tool vibecode (Figma Make, v0, Base44, Claude Code) khi dựng cùng đề DE01 Quản lý công việc cá nhân. Gồm dải ảnh 4 prototype và 2 slide 16:9: định vị từng tool, cấu trúc 7 lớp chung và hạn chế khi dùng. Xem trực tiếp: [https://khhaaaaa.github.io/ui-research/bai-tap-buoi-3/](https://khhaaaaa.github.io/ui-research/bai-tap-buoi-3/).
 
 ## Bài nộp: 9 bước
 
