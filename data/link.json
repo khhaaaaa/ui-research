@@ -1,0 +1,1349 @@
+{
+  "topic": "link",
+  "type": "component",
+  "category": "actions",
+  "title": "Link",
+  "summary": "A link is a reference to a resource. This can be external (e.g. a different web page) or internal (e.g. a specific element in the current document).",
+  "fetched_at": "2026-12-22",
+  "collections": [
+    {
+      "id": "link",
+      "title": "Link",
+      "source": "component-gallery",
+      "source_url": "https://component.gallery/components/link/",
+      "platform": "web",
+      "summary": "A link is a reference to a resource. This can be external (e.g. a different web page) or internal (e.g. a specific element in the current document).",
+      "attributes": {
+        "emoji": "🔗",
+        "other_names": [
+          "Anchor",
+          "Hyperlink"
+        ],
+        "og_image": "https://component.gallery/open-graph/link.png"
+      },
+      "items": [
+        {
+          "order": 1,
+          "title": "Hyperlink",
+          "note": "",
+          "image": "images/link/link-001-auro.webp",
+          "url": "https://auro.alaskaair.com/components/auro/hyperlink",
+          "labels": {
+            "design_system": [
+              "Auro"
+            ],
+            "tech": [
+              "Web Components",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/52cQGtUd_HAznOGkK3McHyLusL0dDpwTsh2NCcgXa-Q_25nPXC.webp"
+        },
+        {
+          "order": 2,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-002-aurora.webp",
+          "url": "https://design.gccollab.ca/component/links",
+          "labels": {
+            "design_system": [
+              "Aurora"
+            ],
+            "tech": [
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/zuUS3fHhAyVCGd_qcWBDuaLW2eMzd6cDdchDWz8J6PQ_1WDkbg.webp"
+        },
+        {
+          "order": 3,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-003-backpack.webp",
+          "url": "https://www.skyscanner.design/latest/components/link/web-tBkgNmHW",
+          "labels": {
+            "design_system": [
+              "Backpack"
+            ],
+            "tech": [
+              "Mobile",
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/V862K4wViRehenLCvWgEd1R3knpvVtFNSN5qL2lV48A_ZbL8fO.webp"
+        },
+        {
+          "order": 4,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-004-base-web.webp",
+          "url": "https://baseweb.design/components/link/",
+          "labels": {
+            "design_system": [
+              "Base Web"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/OGBg-tN00hEV9LbPSF4fvYqZLEaYG2M8wWj8Uo6WJ9o_Y3ByA.webp"
+        },
+        {
+          "order": 5,
+          "title": "External linking",
+          "note": "",
+          "image": "images/link/link-005-bbc-global-experience-language.webp",
+          "url": "https://www.bbc.co.uk/gel/guidelines/external-linking",
+          "labels": {
+            "design_system": [
+              "BBC Global Experience Language"
+            ],
+            "tech": [],
+            "features": [
+              "Accessibility",
+              "Usage guidelines",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/AJsXmpXE2bHptrMVm-KgybMjVMG_Pi_XOWIMKlfhOc0_Z1vTkNI.webp"
+        },
+        {
+          "order": 6,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-006-brighton-hove-city-council-website-pattern-library.webp",
+          "url": "http://design.brighton-hove.gov.uk/website-pattern-library.php?p=in-page-links",
+          "labels": {
+            "design_system": [
+              "Brighton & Hove City Council Website pattern library"
+            ],
+            "tech": [],
+            "features": [
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/cmFB85iHx-VyW_cdWAww8lBou1RsR5i9wNcKjfBVj6o_2qhuI0.webp"
+        },
+        {
+          "order": 7,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-007-carbon-design-system.webp",
+          "url": "https://carbondesignsystem.com/components/link/usage/",
+          "labels": {
+            "design_system": [
+              "Carbon Design System"
+            ],
+            "tech": [
+              "React",
+              "Vanilla JS",
+              "Angular",
+              "Vue",
+              "Svelte",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/RsyDpNdU4-F9BUWask5RBSQMD7Lsvc7RmMW15QTzzcQ_1JH143.webp"
+        },
+        {
+          "order": 8,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-008-cauldron.webp",
+          "url": "https://cauldron.dequelabs.com/components/Link",
+          "labels": {
+            "design_system": [
+              "Cauldron"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/T1RD57IIF4i0lVPzhLIlwRbEuVfQSXPTdztifL18dK4_PyDze.webp"
+        },
+        {
+          "order": 9,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-009-cedar.webp",
+          "url": "https://cedar.rei.com/components/link",
+          "labels": {
+            "design_system": [
+              "Cedar"
+            ],
+            "tech": [
+              "Vue",
+              "Sass",
+              "CSS Modules"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/wizMB8wmYgAB8xXYapoM16i3aGHp7oIsXanuF-BbktU_Znpxly.webp"
+        },
+        {
+          "order": 10,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-010-chakra-ui.webp",
+          "url": "https://chakra-ui.com/docs/components/link",
+          "labels": {
+            "design_system": [
+              "Chakra UI"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/aHgd5QOxhOerCQ56lxw32Sp4kglEo2VncTBJYxpao9c_6XPHl.webp"
+        },
+        {
+          "order": 11,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-011-coral.webp",
+          "url": "https://design.talend.com/?path=/docs/clickable-link--docs",
+          "labels": {
+            "design_system": [
+              "Coral"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/FDqGWmp1IdbwWxQoL8OazvpWcxjCilZpIg6a5GtkQgM_Z1aTbU8.webp"
+        },
+        {
+          "order": 12,
+          "title": "Button as link",
+          "note": "",
+          "image": "images/link/link-012-coral.webp",
+          "url": "https://design.talend.com/?path=/docs/clickable-buttonaslink--docs",
+          "labels": {
+            "design_system": [
+              "Coral"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/m2M_nIaMt9tYWbW2eDhJvsJjLvxR7BEUkl1v_lWkpmk_Z1pa1Ax.webp"
+        },
+        {
+          "order": 13,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-013-decathlon-design-system.webp",
+          "url": "https://www.decathlon.design/726f8c765/p/086ae8-link/b/5496b9",
+          "labels": {
+            "design_system": [
+              "Decathlon Design System"
+            ],
+            "tech": [
+              "CSS",
+              "React",
+              "Svelte",
+              "Vue",
+              "Web Components"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/pDzzL4c6SIieECGvExds6dkXcRddFq1bZHpsZQ27SrY_1XTRB3.webp"
+        },
+        {
+          "order": 14,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-014-dell-design-system.webp",
+          "url": "https://www.delldesignsystem.com/components/link/",
+          "labels": {
+            "design_system": [
+              "Dell Design System"
+            ],
+            "tech": [
+              "Vanilla JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/H_7bsJBIbp_CL4o2T_VhbVI4l_V8jHswu2Pzc4bZ-3I_ZvVOTo.webp"
+        },
+        {
+          "order": 15,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-015-duet-design-system.webp",
+          "url": "https://www.duetds.com/components/link/",
+          "labels": {
+            "design_system": [
+              "Duet Design System"
+            ],
+            "tech": [
+              "Angular",
+              "Vue",
+              "React"
+            ],
+            "features": [
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/nGUNGeJK79y0pZ5Knu4y7nTi9Zoxfz5lWQW_MfASW8s_ei8sr.webp"
+        },
+        {
+          "order": 16,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-016-ebay-mind-patterns.webp",
+          "url": "https://ebay.gitbook.io/mindpatterns/navigation/link",
+          "labels": {
+            "design_system": [
+              "eBay MIND Patterns"
+            ],
+            "tech": [],
+            "features": [
+              "Accessibility",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/5HlnuV-2AWDmsrPNzgYSVYjWGVdsfms_mD3gU9VMyCI_1msVxb.webp"
+        },
+        {
+          "order": 17,
+          "title": "Text link",
+          "note": "",
+          "image": "images/link/link-017-ebay-playbook.webp",
+          "url": "https://playbook.ebay.com/design-system/components/text-link",
+          "labels": {
+            "design_system": [
+              "eBay Playbook"
+            ],
+            "tech": [
+              "HTML",
+              "React"
+            ],
+            "features": [
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/g-_unwdgRpbhS0ju_TxVe2FzF6W7ky0G5SAJ9E-DFRU_1eGrym.webp"
+        },
+        {
+          "order": 18,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-018-elastic-ui-framework.webp",
+          "url": "https://eui.elastic.co/docs/components/navigation/link/",
+          "labels": {
+            "design_system": [
+              "Elastic UI framework"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/C8-fQ_HFCGLTcknm8XhEurrauAEyXRUSl7cQvXrZimk_zwf6J.webp"
+        },
+        {
+          "order": 19,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-019-elisa-design-system.webp",
+          "url": "https://designsystem.elisa.fi/9b207b2c3/p/53adbf-link",
+          "labels": {
+            "design_system": [
+              "Elisa Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/TG7CcYLxvxD71crIBGwwiEx8F_y6fwTwJ7vN6mst7tk_AyIPq.webp"
+        },
+        {
+          "order": 20,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-020-flowbite.webp",
+          "url": "https://flowbite.com/docs/typography/links/",
+          "labels": {
+            "design_system": [
+              "Flowbite"
+            ],
+            "tech": [
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Open source",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/PkcNtGpXag8po_YTuOIk93i5mWVUOVNSKgaBQMlj_WE_Z7rcxX.webp"
+        },
+        {
+          "order": 21,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-021-fluent-ui.webp",
+          "url": "https://developer.microsoft.com/en-us/fluentui#/controls/web/link",
+          "labels": {
+            "design_system": [
+              "Fluent UI"
+            ],
+            "tech": [
+              "React",
+              "Web Components",
+              "Mobile"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/9NjfBrtbgFEI_3SV_1oHZ-pfaAR5ghO9AghUKmaQqiA_pudD8.webp"
+        },
+        {
+          "order": 22,
+          "title": "Text link",
+          "note": "",
+          "image": "images/link/link-022-forma-36.webp",
+          "url": "https://f36.contentful.com/components/text-link",
+          "labels": {
+            "design_system": [
+              "Forma 36"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/p89g_rHFycWslWAurRH3khzbTW9wWyBhMBogkKb9rJg_25Hyo5.webp"
+        },
+        {
+          "order": 23,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-023-gestalt.webp",
+          "url": "https://gestalt.pinterest.systems/web/link",
+          "labels": {
+            "design_system": [
+              "Gestalt"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/TkMZwjsFhb83nSb1pdzIkT2e92G0MouvT3P7rujkqHs_ZETaN5.webp"
+        },
+        {
+          "order": 24,
+          "title": "IconButtonLink",
+          "note": "",
+          "image": "images/link/link-024-gestalt.webp",
+          "url": "https://gestalt.pinterest.systems/web/iconbuttonlink",
+          "labels": {
+            "design_system": [
+              "Gestalt"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/uxVsk8f-QaKEo7TT25y7Pte5SUHkEyJhTCodC2MsSRk_osjFy.webp"
+        },
+        {
+          "order": 25,
+          "title": "Link button",
+          "note": "",
+          "image": "images/link/link-025-giffgaff-design-system.webp",
+          "url": "https://www.giffgaff.design/components/for-web/links/link-button/",
+          "labels": {
+            "design_system": [
+              "giffgaff design system"
+            ],
+            "tech": [],
+            "features": [
+              "Usage guidelines",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/478l9qVjG0q3VfDHC7qonMF2wSvr4ODdcXBjR24C7ck_ZXrJQE.webp"
+        },
+        {
+          "order": 26,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-026-giffgaff-design-system.webp",
+          "url": "https://www.giffgaff.design/components/for-web/links/links/",
+          "labels": {
+            "design_system": [
+              "giffgaff design system"
+            ],
+            "tech": [],
+            "features": [
+              "Usage guidelines",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/xb2O6GEMjwkMxYtCcRHfdIb_jGvL8_TIYmCTXY2m7rw_ZY0KoJ.webp"
+        },
+        {
+          "order": 27,
+          "title": "Call to action link",
+          "note": "",
+          "image": "images/link/link-027-gold-design-system.webp",
+          "url": "https://gold.designsystemau.org/components/cta-link/",
+          "labels": {
+            "design_system": [
+              "GOLD Design System"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/HMuKuE18YxPGwwHNDRBxl5fPixORcMNe8Mu-ZwM6-iU_Z28B4C0.webp"
+        },
+        {
+          "order": 28,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-028-green-design-system.webp",
+          "url": "https://seb.io/component/link",
+          "labels": {
+            "design_system": [
+              "Green Design System"
+            ],
+            "tech": [
+              "React",
+              "Angular",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/vZ3H5jMTfNHx_tn-x0EQT_VN--QE61OaCACZvjzXd-E_2pDAhB.webp"
+        },
+        {
+          "order": 29,
+          "title": "Anchor",
+          "note": "",
+          "image": "images/link/link-029-grommet.webp",
+          "url": "https://v2.grommet.io/anchor",
+          "labels": {
+            "design_system": [
+              "Grommet"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/_aYPO6yELElb8TBcqDTKqJOmn4mwtoV9-eI5H6Vli64_27hLFf.webp"
+        },
+        {
+          "order": 30,
+          "title": "Inline link",
+          "note": "",
+          "image": "images/link/link-030-helios.webp",
+          "url": "https://helios.hashicorp.design/components/link/inline",
+          "labels": {
+            "design_system": [
+              "Helios"
+            ],
+            "tech": [
+              "Ember",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/F_TyLuk3wivdrHMT4Dw5Xsdf09p0wXCKN_AXn1RQkeE_ZuPzrm.webp"
+        },
+        {
+          "order": 31,
+          "title": "Standalone link",
+          "note": "",
+          "image": "images/link/link-031-helios.webp",
+          "url": "https://helios.hashicorp.design/components/link/standalone",
+          "labels": {
+            "design_system": [
+              "Helios"
+            ],
+            "tech": [
+              "Ember",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/estP4p00SuHbh2hcIKkftNNQHEodlrEd5H60D2ngRwA_ZACGzp.webp"
+        },
+        {
+          "order": 32,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-032-heroui.webp",
+          "url": "https://www.heroui.com/docs/components/link",
+          "labels": {
+            "design_system": [
+              "HeroUI"
+            ],
+            "tech": [
+              "React",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/3eiiYUrs9lopVd-APDfioiXjZ_VneYPbafCkNc75hw4_1m9xr9.webp"
+        },
+        {
+          "order": 33,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-033-instructure-ui.webp",
+          "url": "https://instructure.design/#Link",
+          "labels": {
+            "design_system": [
+              "Instructure-UI"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/rDvlEe8dW5Uq3UlU01dj9F6LZSrnQyu_NiqAcgdePw8_Z1VehwC.webp"
+        },
+        {
+          "order": 34,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-034-j-kul-designsystem.webp",
+          "url": "https://jokul.fremtind.no/komponenter/link",
+          "labels": {
+            "design_system": [
+              "Jøkul Designsystem"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/LCEuhb_jhv_94fhMHO9agPjrdz3MvPK7OqMSC9CXBqU_uLE8o.webp"
+        },
+        {
+          "order": 35,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-035-morningstar-product-system.webp",
+          "url": "https://design.morningstar.com/systems/product/components/link",
+          "labels": {
+            "design_system": [
+              "Morningstar Product System"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/GUSDMp7wVvbRxdKyrBQL-kiYLI6GNK1mQbE8fHoitg0_Z1his2r.webp"
+        },
+        {
+          "order": 36,
+          "title": "Links",
+          "note": "",
+          "image": "images/link/link-036-mozilla-protocol.webp",
+          "url": "https://protocol.mozilla.org/components/detail/links--default.html",
+          "labels": {
+            "design_system": [
+              "Mozilla Protocol"
+            ],
+            "tech": [
+              "Handlebars",
+              "Sass"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/N8-zQN43OpJ5aSrFB7XTtNfYZwOSMyv6oDMldhyU-rE_Z2izq4h.webp"
+        },
+        {
+          "order": 37,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-037-nessie.webp",
+          "url": "https://design.ns.nl/4a05a30ad/p/525046-link",
+          "labels": {
+            "design_system": [
+              "Nessie"
+            ],
+            "tech": [
+              "Web Components",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/LCJXeYFLhgcg3AGbA9vv9uc5hsBR8z4SZGlLEe-2qEU_SNIhp.webp"
+        },
+        {
+          "order": 38,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-038-newskit.webp",
+          "url": "https://www.newskit.co.uk/components/link/",
+          "labels": {
+            "design_system": [
+              "NewsKit"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/uVJWYjr-aoKBoClGOlwLrskZogZF05z0xf9NcwZBQz4_1JQHJc.webp"
+        },
+        {
+          "order": 39,
+          "title": "Action link",
+          "note": "",
+          "image": "images/link/link-039-nhs-digital-service-manual.webp",
+          "url": "https://service-manual.nhs.uk/design-system/components/action-link",
+          "labels": {
+            "design_system": [
+              "NHS Digital service manual"
+            ],
+            "tech": [
+              "Nunjucks"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Research",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/9WMv9ertIZbmW0NkfJAvLmX3vi8dDB194Htq8Spd22Q_1BsKI8.webp"
+        },
+        {
+          "order": 40,
+          "title": "Back link",
+          "note": "",
+          "image": "images/link/link-040-nhs-digital-service-manual.webp",
+          "url": "https://service-manual.nhs.uk/design-system/components/back-link",
+          "labels": {
+            "design_system": [
+              "NHS Digital service manual"
+            ],
+            "tech": [
+              "Nunjucks"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Research",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/bD6qpAzyCxQB8XFT8DOQstG8ERb6ekWyGPVqIDtjReI_1BQSkC.webp"
+        },
+        {
+          "order": 41,
+          "title": "Link",
+          "note": "",
+          "image": null,
+          "url": "https://designsystem.ontario.ca/components/detail/links.html",
+          "labels": {
+            "design_system": [
+              "Ontario Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility"
+            ]
+          },
+          "source_image": null
+        },
+        {
+          "order": 42,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-042-pajamas.webp",
+          "url": "https://design.gitlab.com/components/link",
+          "labels": {
+            "design_system": [
+              "Pajamas"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/qFn6rKasiBkkzaaV8L1G4i36eo7UHAtQ5dpIaj96bvc_1y4zmN.webp"
+        },
+        {
+          "order": 43,
+          "title": "Anchor",
+          "note": "",
+          "image": "images/link/link-043-paste.webp",
+          "url": "https://paste.twilio.design/components/anchor",
+          "labels": {
+            "design_system": [
+              "Paste"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Tone of voice",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/6SFpbz_9ASCGGjqBBHYjkYvI_uKIT8PeZhiICM44Zy4_ZSfGrN.webp"
+        },
+        {
+          "order": 44,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-044-pharos.webp",
+          "url": "https://pharos.jstor.org/components/link",
+          "labels": {
+            "design_system": [
+              "Pharos"
+            ],
+            "tech": [
+              "Web Components",
+              "Sass"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Open source",
+              "Code examples",
+              "Accessibility",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/omTVAF1NXA7sJKfVnv0r99vG_f5jsxZjtcczSNnsdtA_Kw7Qe.webp"
+        },
+        {
+          "order": 45,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-045-polaris.webp",
+          "url": "https://shopify.dev/docs/api/app-home/web-components/actions/link",
+          "labels": {
+            "design_system": [
+              "Polaris"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/UJ1VHD6nAYyycdrujV0z0vbSajhLUdiYMJmycTyb2jM_Z1iULOz.webp"
+        },
+        {
+          "order": 46,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-046-porsche-design-system.webp",
+          "url": "https://designsystem.porsche.com/v3/components/link/examples",
+          "labels": {
+            "design_system": [
+              "Porsche Design System"
+            ],
+            "tech": [
+              "Web Components",
+              "Angular",
+              "React",
+              "Vue"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/mZBhNi_bztt3Gq_K8Zqd4pBR1vBgw4QNGD9_4KAm53k_Z27xo16.webp"
+        },
+        {
+          "order": 47,
+          "title": "Link Pure",
+          "note": "",
+          "image": "images/link/link-047-porsche-design-system.webp",
+          "url": "https://designsystem.porsche.com/v3/components/link-pure/examples",
+          "labels": {
+            "design_system": [
+              "Porsche Design System"
+            ],
+            "tech": [
+              "Web Components",
+              "Angular",
+              "React",
+              "Vue"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/EcvEK489b3m5mJpYHgZSarP9ixt3ANnTzWDTKMLQDkY_2mbXsw.webp"
+        },
+        {
+          "order": 48,
+          "title": "Link Tile",
+          "note": "",
+          "image": "images/link/link-048-porsche-design-system.webp",
+          "url": "https://designsystem.porsche.com/v3/components/link-tile/examples",
+          "labels": {
+            "design_system": [
+              "Porsche Design System"
+            ],
+            "tech": [
+              "Web Components",
+              "Angular",
+              "React",
+              "Vue"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/pMSB4g9suvFbmdVYbwZGxSztZEXIqdySzDoLjXYyPJo_ZF74tK.webp"
+        },
+        {
+          "order": 49,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-049-primer.webp",
+          "url": "https://primer.style/design/components/link",
+          "labels": {
+            "design_system": [
+              "Primer"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Z_-Ha0VeSx1DGsDQJzRmx40oJ46J0oJIklhDPEMCTFA_1luGxD.webp"
+        },
+        {
+          "order": 50,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-050-purple3.webp",
+          "url": "https://design.herokai.com/purple3/docs/#links",
+          "labels": {
+            "design_system": [
+              "Purple3"
+            ],
+            "tech": [
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/9cYZFcmZGoq3HLC_bJ7TA9n2t6t4URTQtMOo_ayIs50_Z1z2CB8.webp"
+        },
+        {
+          "order": 51,
+          "title": "Call to action",
+          "note": "",
+          "image": "images/link/link-051-red-hat-design-system.webp",
+          "url": "https://ux.redhat.com/elements/call-to-action/",
+          "labels": {
+            "design_system": [
+              "Red Hat design system"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/kWmhDGb0jdnzjGGJhFdHEELehSEVR4u1kpr8HxBJRuM_1EwwRh.webp"
+        },
+        {
+          "order": 52,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-052-seeds.webp",
+          "url": "https://sproutsocial.com/seeds/components/link",
+          "labels": {
+            "design_system": [
+              "Seeds"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/QerTUJB9BWxljpuGdJa7BbivtvO7IyRfJlyXF8Bv5-8_8nSyB.webp"
+        },
+        {
+          "order": 53,
+          "title": "Text Link",
+          "note": "",
+          "image": "images/link/link-053-seek-style-guide.webp",
+          "url": "https://seek-oss.github.io/seek-style-guide/text-link",
+          "labels": {
+            "design_system": [
+              "Seek style guide"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/5SzZE7GuVHMB5pFQWF5qtE7sZS3QSpkuVwhaH3RNz8c_Z2pfD4q.webp"
+        },
+        {
+          "order": 54,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-054-spectrum.webp",
+          "url": "https://spectrum.adobe.com/page/link/",
+          "labels": {
+            "design_system": [
+              "Spectrum"
+            ],
+            "tech": [
+              "CSS",
+              "Web Components",
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/7CvDJXl3is8sNtgR7RKpb2rcD1VrH-PCYenY4tQ-j_4_Z1qUabK.webp"
+        },
+        {
+          "order": 55,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-055-stacks.webp",
+          "url": "https://stackoverflow.design/product/components/links",
+          "labels": {
+            "design_system": [
+              "Stacks"
+            ],
+            "tech": [
+              "Stimulus"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/ZD7tMYcPl9V5PdVWeXWzr_U9jZ5b53-xaoZLYEXU-1g_ZvPD05.webp"
+        },
+        {
+          "order": 56,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-056-subzero.webp",
+          "url": "https://www.subzero.axis.bank.in/components/link",
+          "labels": {
+            "design_system": [
+              "SubZero"
+            ],
+            "tech": [],
+            "features": [
+              "Accessibility issues"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/wZxQL1ZLDuRWC1T2M4XxXmZqs5spcK1lE7eD9b4Knxg_1j7WDE.webp"
+        },
+        {
+          "order": 57,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-057-thumbprint.webp",
+          "url": "https://thumbprint.design/components/link/react/",
+          "labels": {
+            "design_system": [
+              "Thumbprint"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/tJBiWgzs0Np3PxVF_V6_5VMbyJQdQh91WEmRef9UNsk_PBHHS.webp"
+        },
+        {
+          "order": 58,
+          "title": "Anchor link",
+          "note": "",
+          "image": "images/link/link-058-ustyle.webp",
+          "url": "https://ustyle.guide/pattern-library/components.html#anchor_links",
+          "labels": {
+            "design_system": [
+              "uStyle"
+            ],
+            "tech": [
+              "Sass"
+            ],
+            "features": [
+              "Tone of voice",
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/mSOvcVrCwIjN28X6T_5ec3spDV8ng_ofBEsrQmSeUwY_1BxB0u.webp"
+        },
+        {
+          "order": 59,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-059-visa-product-design-system.webp",
+          "url": "https://design.visa.com/components/link/",
+          "labels": {
+            "design_system": [
+              "Visa Product Design System"
+            ],
+            "tech": [
+              "Angular",
+              "React",
+              "CSS",
+              "Mobile"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/LkG6l1YH_odwgREo9ULeNgl-AGdXTgmNFaN2V4YEesw_yYUWi.webp"
+        },
+        {
+          "order": 60,
+          "title": "Link",
+          "note": "",
+          "image": "images/link/link-060-w3c-design-system.webp",
+          "url": "https://design-system.w3.org/styles/links.html",
+          "labels": {
+            "design_system": [
+              "W3C design system"
+            ],
+            "tech": [
+              "Sass",
+              "Vanilla JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/xIF8DuPajqOghQk-IbG_1TjM8MXkn7Ks11FpXGW2eUE_Z1Ef8Rh.webp"
+        },
+        {
+          "order": 61,
+          "title": "Links",
+          "note": "",
+          "image": "images/link/link-061-west-midlands-network-design-system.webp",
+          "url": "https://designsystem.tfwm.org.uk/components/links/",
+          "labels": {
+            "design_system": [
+              "West Midlands Network Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Nunjucks",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/v_xZQa233w6gcbZTKCVDT_o9sDBLGgKKHel9z9WlpmU_1VG1VU.webp"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

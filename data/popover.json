@@ -1,0 +1,1077 @@
+{
+  "topic": "popover",
+  "type": "component",
+  "category": "overlays",
+  "title": "Popover",
+  "summary": "An element that pops up from another element over other content; it differs from a tooltip in that it is usually triggered via click instead of hover and can contain interactive elements.",
+  "fetched_at": "2026-12-22",
+  "collections": [
+    {
+      "id": "popover",
+      "title": "Popover",
+      "source": "component-gallery",
+      "source_url": "https://component.gallery/components/popover/",
+      "platform": "web",
+      "summary": "An element that pops up from another element over other content; it differs from a tooltip in that it is usually triggered via click instead of hover and can contain interactive elements.",
+      "attributes": {
+        "emoji": "🫧",
+        "other_names": [],
+        "og_image": "https://component.gallery/open-graph/popover.png"
+      },
+      "items": [
+        {
+          "order": 1,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-001-ant-design.webp",
+          "url": "https://ant.design/components/popover",
+          "labels": {
+            "design_system": [
+              "Ant Design"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility issues",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Tx8eSNUp8eEZhtaRLkvRnHVyTRBd8f9UMDoHX_yosbo_Z2f2ExN.webp"
+        },
+        {
+          "order": 2,
+          "title": "Popconfirm",
+          "note": "",
+          "image": "images/popover/popover-002-ant-design.webp",
+          "url": "https://ant.design/components/popconfirm",
+          "labels": {
+            "design_system": [
+              "Ant Design"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility issues",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/F9qAjBmkZ9UCCKGJQp1nG9P7ETs5BQ-HtP_dmjAU2nA_j8lhI.webp"
+        },
+        {
+          "order": 3,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-003-ariakit.webp",
+          "url": "https://ariakit.org/components/popover",
+          "labels": {
+            "design_system": [
+              "Ariakit"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Open source",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/K5UM48P0BSxZU03RcM9nW1JHpzfzE5QMoWel0HbopaU_1u8vFD.webp"
+        },
+        {
+          "order": 4,
+          "title": "Hovercard",
+          "note": "",
+          "image": "images/popover/popover-004-ariakit.webp",
+          "url": "https://ariakit.org/components/hovercard",
+          "labels": {
+            "design_system": [
+              "Ariakit"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Open source",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/4vIucQiIWKRhM8CxNvdJ0bJ6-JRszN-AB_6gr6xG4Os_ZT1tsn.webp"
+        },
+        {
+          "order": 5,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-005-auro.webp",
+          "url": "https://auro.alaskaair.com/components/auro/popover",
+          "labels": {
+            "design_system": [
+              "Auro"
+            ],
+            "tech": [
+              "Web Components",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/dAypRkdsFXVxmZTbxFQFBuqymA85oD0pQPhSisDntZQ_20NdCA.webp"
+        },
+        {
+          "order": 6,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-006-backpack.webp",
+          "url": "https://www.skyscanner.design/latest/components/popover/web-ViBRNHX6",
+          "labels": {
+            "design_system": [
+              "Backpack"
+            ],
+            "tech": [
+              "Mobile",
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/7wDjuPS2cpznM2RKI-X3NX5kgUbxZHPa5l1e5uBYJ7c_KWoWM.webp"
+        },
+        {
+          "order": 7,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-007-base-web.webp",
+          "url": "https://baseweb.design/components/popover/",
+          "labels": {
+            "design_system": [
+              "Base Web"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/J1K246QkYlZCOi0xi_cufsLSboYHgMwAsfYNtSXXGtY_1YF6Fq.webp"
+        },
+        {
+          "order": 8,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-008-blueprint.webp",
+          "url": "https://blueprintjs.com/docs/#core/components/popover",
+          "labels": {
+            "design_system": [
+              "Blueprint"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/JADLS2eM-J21enZUGVs23tWr9e4DZgUepegm1FcyWDg_Zo17tJ.webp"
+        },
+        {
+          "order": 9,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-009-bolt-design-system.webp",
+          "url": "https://boltdesignsystem.com/pattern-lab/?p=viewall-components-popover",
+          "labels": {
+            "design_system": [
+              "Bolt Design System"
+            ],
+            "tech": [
+              "Sass",
+              "Twig",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/OUT0ZkM1Mee2Fuu7HAPlpGLdZn2jMswd_s2Z8mUq-ts_ZN27bx.webp"
+        },
+        {
+          "order": 10,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-010-bootstrap.webp",
+          "url": "https://getbootstrap.com/docs/4.3/components/popovers/",
+          "labels": {
+            "design_system": [
+              "Bootstrap"
+            ],
+            "tech": [
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/38PWu6bgyD7kQ_vSgU0rqZpxf2WpQy-PdJQmfiFqiQc_ZWGHT9.webp"
+        },
+        {
+          "order": 11,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-011-carbon-design-system.webp",
+          "url": "https://carbondesignsystem.com/components/popover/usage/",
+          "labels": {
+            "design_system": [
+              "Carbon Design System"
+            ],
+            "tech": [
+              "React",
+              "Vanilla JS",
+              "Angular",
+              "Vue",
+              "Svelte",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/ygRoZfzwRqOgE_ucinbJ8iS__qyllT9LXqAIMY5RNj4_22Rx2N.webp"
+        },
+        {
+          "order": 12,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-012-cauldron.webp",
+          "url": "https://cauldron.dequelabs.com/components/Popover",
+          "labels": {
+            "design_system": [
+              "Cauldron"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/cIZDhffhMaIoE6ti9qxQjWf4x8pzTwM4diZ4sFG0zUA_ZdMwSy.webp"
+        },
+        {
+          "order": 13,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-013-cedar.webp",
+          "url": "https://cedar.rei.com/components/popover",
+          "labels": {
+            "design_system": [
+              "Cedar"
+            ],
+            "tech": [
+              "Vue",
+              "Sass",
+              "CSS Modules"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/kYIX4Qm-iAOuaEh3wdSOavrD5HGSnKcQL7-Vc_emeUE_ScyYs.webp"
+        },
+        {
+          "order": 14,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-014-chakra-ui.webp",
+          "url": "https://chakra-ui.com/docs/components/popover",
+          "labels": {
+            "design_system": [
+              "Chakra UI"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/JUFxKsBv_JN0pWAtPgItMgEBu6HM2kIYx6LfTiOJUiE_1DmdMT.webp"
+        },
+        {
+          "order": 15,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-015-coral.webp",
+          "url": "https://design.talend.com/?path=/docs/messaging-popover--docs",
+          "labels": {
+            "design_system": [
+              "Coral"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/ms_Rr4htbDCd3eJemw-us7d9G5nXJNjRjtV1Eg9vhCY_Z14zBUu.webp"
+        },
+        {
+          "order": 16,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-016-crayons.webp",
+          "url": "https://crayons.freshworks.com/components/core/popover/",
+          "labels": {
+            "design_system": [
+              "Crayons"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/rYVqVWF_of2SFp2dCznXWC2fmXv90IwCuIZl09HDWoA_QjXer.webp"
+        },
+        {
+          "order": 17,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-017-decathlon-design-system.webp",
+          "url": "https://www.decathlon.design/726f8c765/p/3086dd-popover/b/129609",
+          "labels": {
+            "design_system": [
+              "Decathlon Design System"
+            ],
+            "tech": [
+              "CSS",
+              "React",
+              "Svelte",
+              "Vue",
+              "Web Components"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/AL1KXxop93HxFC7dazxY7hVMnGnRDHab9Rb8Z3wO8s0_Z17eshT.webp"
+        },
+        {
+          "order": 18,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-018-dell-design-system.webp",
+          "url": "https://www.delldesignsystem.com/components/popover/",
+          "labels": {
+            "design_system": [
+              "Dell Design System"
+            ],
+            "tech": [
+              "Vanilla JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/pTphM1ffbYaf4KcS71l098x150dinXMwkfNeS7lPfu4_20JDOt.webp"
+        },
+        {
+          "order": 19,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-019-ebay-playbook.webp",
+          "url": "https://playbook.ebay.com/design-system/components/popover",
+          "labels": {
+            "design_system": [
+              "eBay Playbook"
+            ],
+            "tech": [
+              "HTML",
+              "React"
+            ],
+            "features": [
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/spnogF-1LWiCXWA2TepIqQu2qSW2czn8UjCg04nPOHs_ZXOgfY.webp"
+        },
+        {
+          "order": 20,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-020-elastic-ui-framework.webp",
+          "url": "https://eui.elastic.co/docs/components/containers/popover/",
+          "labels": {
+            "design_system": [
+              "Elastic UI framework"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/xMJBnNdLSUhtfinNCNvm0EEV90oLnsZXuumvWeZOCxI_Z1GLEis.webp"
+        },
+        {
+          "order": 21,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-021-elisa-design-system.webp",
+          "url": "https://designsystem.elisa.fi/9b207b2c3/p/32d29c-popover",
+          "labels": {
+            "design_system": [
+              "Elisa Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/iOghmQKW6d7C2trrVx5wHSED5D-R7ulWyX2QX06ZcOA_Z2mEMJI.webp"
+        },
+        {
+          "order": 22,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-022-evergreen.webp",
+          "url": "https://evergreen.segment.com/components/popover",
+          "labels": {
+            "design_system": [
+              "Evergreen"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/h1IyNB7bwy_9_HNP1C8k5aJZh9VdnbFn-oxoklpPNDk_Ozd7.webp"
+        },
+        {
+          "order": 23,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-023-flowbite.webp",
+          "url": "https://flowbite.com/docs/components/popover/",
+          "labels": {
+            "design_system": [
+              "Flowbite"
+            ],
+            "tech": [
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Open source",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/djz1IYXuginAT7ZROGGH-r1ZlDaBCpPICLor6gAJ9hI_BCgl6.webp"
+        },
+        {
+          "order": 24,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-024-forma-36.webp",
+          "url": "https://f36.contentful.com/components/popover",
+          "labels": {
+            "design_system": [
+              "Forma 36"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/_E70CYDRDDQTDZgCoBLzJfnHXVe40JBrGTndHbPHRrI_vvL5d.webp"
+        },
+        {
+          "order": 25,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-025-gestalt.webp",
+          "url": "https://gestalt.pinterest.systems/web/popover",
+          "labels": {
+            "design_system": [
+              "Gestalt"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/LETtXOenucAAyebfSXam3TkbjWTG2Nx2MJY8tzz6amQ_Z25tLk3.webp"
+        },
+        {
+          "order": 26,
+          "title": "Popover",
+          "note": "",
+          "image": null,
+          "url": "https://seb.io/component/popover",
+          "labels": {
+            "design_system": [
+              "Green Design System"
+            ],
+            "tech": [
+              "React",
+              "Angular",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": null
+        },
+        {
+          "order": 27,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-027-headless-ui.webp",
+          "url": "https://headlessui.com/react/popover",
+          "labels": {
+            "design_system": [
+              "Headless UI"
+            ],
+            "tech": [
+              "React",
+              "Vue"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Qvz7mUqyQ9WAU3_jXyhU-RY1EeCsz4qcH5QeyLvZRmA_OIuNr.webp"
+        },
+        {
+          "order": 28,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-028-heroui.webp",
+          "url": "https://www.heroui.com/docs/components/popover",
+          "labels": {
+            "design_system": [
+              "HeroUI"
+            ],
+            "tech": [
+              "React",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/WdMfoXDS3-URC0v_-2zjqcPQwnDDaaHgMap7bkpEYe4_1uw7QO.webp"
+        },
+        {
+          "order": 29,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-029-instructure-ui.webp",
+          "url": "https://instructure.design/#Popover",
+          "labels": {
+            "design_system": [
+              "Instructure-UI"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/W9_H1NMhubxn2HehukpM8_9mBuNoXJhBEypjCB6I-PM_Z10CDkQ.webp"
+        },
+        {
+          "order": 30,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-030-lightning-design-system.webp",
+          "url": "https://www.lightningdesignsystem.com/components/popovers/",
+          "labels": {
+            "design_system": [
+              "Lightning Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/akrEVktIfZ0x-VJFCaJACTi5IKjD70DaYzfSk5NP31Y_11hkb9.webp"
+        },
+        {
+          "order": 31,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-031-morningstar-product-system.webp",
+          "url": "https://design.morningstar.com/systems/product/components/popover",
+          "labels": {
+            "design_system": [
+              "Morningstar Product System"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/0qnrVvwTiVZrNgQgcRKnxeFgYM7B92BJUkXmKB8HMYk_jVQGE.webp"
+        },
+        {
+          "order": 32,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-032-newskit.webp",
+          "url": "https://www.newskit.co.uk/components/popover/",
+          "labels": {
+            "design_system": [
+              "NewsKit"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/_mPln177KI8eThx0k4R30VYkB5HjFtpA9JvuJifFkn0_1oPPMr.webp"
+        },
+        {
+          "order": 33,
+          "title": "Popout",
+          "note": "",
+          "image": "images/popover/popover-033-nord-design-system.webp",
+          "url": "https://nordhealth.design/components/popout/",
+          "labels": {
+            "design_system": [
+              "Nord Design System"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Fddeg-Npba6-ZXyn7NYQsDt5QXyEOfznjNMVTbDcD7s_1QJ2j9.webp"
+        },
+        {
+          "order": 34,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-034-pajamas.webp",
+          "url": "https://design.gitlab.com/components/popover",
+          "labels": {
+            "design_system": [
+              "Pajamas"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/9Y39KRkVD_fuZBW3UhmwrUDZ7xg3v4ohpxoMtHVnvBQ_Z1LbWuK.webp"
+        },
+        {
+          "order": 35,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-035-paste.webp",
+          "url": "https://paste.twilio.design/components/popover",
+          "labels": {
+            "design_system": [
+              "Paste"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Tone of voice",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Suecm21XSMRB4ZeGJzJ_jsju-FnlbPokhaWfL6Sle9w_Z1rnBCY.webp"
+        },
+        {
+          "order": 36,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-036-patternfly.webp",
+          "url": "https://www.patternfly.org/components/popover",
+          "labels": {
+            "design_system": [
+              "PatternFly"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Tone of voice",
+              "Open source",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/m8eOLn14_q8aj5qO4GurbL7MuCtvoZ2PPjfFLQTZQwE_Z1O9G18.webp"
+        },
+        {
+          "order": 37,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-037-polaris.webp",
+          "url": "https://shopify.dev/docs/api/app-home/web-components/overlays/popover",
+          "labels": {
+            "design_system": [
+              "Polaris"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/5woxUEr3XTFbix613Z9lrnBtnIe9dJIp3UQiL0UYmK0_qPxe7.webp"
+        },
+        {
+          "order": 38,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-038-porsche-design-system.webp",
+          "url": "https://designsystem.porsche.com/v3/components/popover/examples",
+          "labels": {
+            "design_system": [
+              "Porsche Design System"
+            ],
+            "tech": [
+              "Web Components",
+              "Angular",
+              "React",
+              "Vue"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/rvtmwlj8kT_Fd8_jzN36hLHt2HK-DZ72TcvV0m4NcsI_1dY56k.webp"
+        },
+        {
+          "order": 39,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-039-primer.webp",
+          "url": "https://primer.style/design/components/popover",
+          "labels": {
+            "design_system": [
+              "Primer"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/tSNb4cG3OpK4RyHmbeMzjMFb7vt06w3sDusEHog5c5I_ZWGP5U.webp"
+        },
+        {
+          "order": 40,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-040-radix-primitives.webp",
+          "url": "https://radix-ui.com/primitives/docs/components/popover",
+          "labels": {
+            "design_system": [
+              "Radix Primitives"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Y_J8RTwSVm_7NxP7TQyGZqL18w3pWfpyiDEBA5KtSvo_ZsW8TH.webp"
+        },
+        {
+          "order": 41,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-041-red-hat-design-system.webp",
+          "url": "https://ux.redhat.com/elements/popover/",
+          "labels": {
+            "design_system": [
+              "Red Hat design system"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/fPKkgCfUxrS8FuqSIdx7bS_FhPrjpOMinAaaWiDG5kk_2fFjc0.webp"
+        },
+        {
+          "order": 42,
+          "title": "Popout",
+          "note": "",
+          "image": "images/popover/popover-042-seeds.webp",
+          "url": "https://sproutsocial.com/seeds/components/popout",
+          "labels": {
+            "design_system": [
+              "Seeds"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/BnEVBYaDkyy_EEj3JbGHkpUCUo5PewV14lIpNEpQDV0_Z2702Xn.webp"
+        },
+        {
+          "order": 43,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-043-shadcn-ui.webp",
+          "url": "https://ui.shadcn.com/docs/components/popover",
+          "labels": {
+            "design_system": [
+              "shadcn/ui"
+            ],
+            "tech": [
+              "React",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/IvWzSKl7b5CQerzwSmR_BGga8YW_VJP5vv7-1JM7ag0_FvlqP.webp"
+        },
+        {
+          "order": 44,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-044-spectrum.webp",
+          "url": "https://spectrum.adobe.com/page/popover/",
+          "labels": {
+            "design_system": [
+              "Spectrum"
+            ],
+            "tech": [
+              "CSS",
+              "Web Components",
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/5-IPrxm-7xGHOseVQ0uid43R-EIZm3Ubo4OrEjs767k_Z30NFp.webp"
+        },
+        {
+          "order": 45,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-045-stacks.webp",
+          "url": "https://stackoverflow.design/product/components/popovers",
+          "labels": {
+            "design_system": [
+              "Stacks"
+            ],
+            "tech": [
+              "Stimulus"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/dugMT9zaPs40ZI0ur6lggug064XrlTAIl1Noyr826mE_2rwnWd.webp"
+        },
+        {
+          "order": 46,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-046-thumbprint.webp",
+          "url": "https://thumbprint.design/components/popover/usage/",
+          "labels": {
+            "design_system": [
+              "Thumbprint"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/b9ytmBoqRJFTOQtpERybLM7x3OS_9JG569nvTcmcaqM_1UDjpI.webp"
+        },
+        {
+          "order": 47,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-047-wanda.webp",
+          "url": "https://design.wonderflow.ai/get-started/components/dialogs/popover",
+          "labels": {
+            "design_system": [
+              "Wanda"
+            ],
+            "tech": [
+              "React",
+              "CSS Modules"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/iBM2TWfnJQBZrQ7I--4-6l62R5oFbSU04w13psepuuQ_2uh6uc.webp"
+        },
+        {
+          "order": 48,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-048-web-awesome.webp",
+          "url": "https://webawesome.com/docs/components/popover/",
+          "labels": {
+            "design_system": [
+              "Web Awesome"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Open source",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/4y43Q8H1xZprAKjfWFsKPhZjtBXv1iwvcfsJP6Q6NIE_t9pky.webp"
+        },
+        {
+          "order": 49,
+          "title": "Popover",
+          "note": "",
+          "image": "images/popover/popover-049-wise-design.webp",
+          "url": "https://wise.design/components/popover",
+          "labels": {
+            "design_system": [
+              "Wise Design"
+            ],
+            "tech": [
+              "Mobile"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/SaZ34P1oNLMdKsq74txHqeKvVfubwZpZG2s9663acG4_IPB1I.webp"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

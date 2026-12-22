@@ -1,0 +1,266 @@
+{
+  "topic": "quote",
+  "type": "component",
+  "category": "content",
+  "title": "Quote",
+  "summary": "Quotes are used to display a quotation: either from a person or another outside source or to highlight a passage of the current document (a pull quote).",
+  "fetched_at": "2026-12-22",
+  "collections": [
+    {
+      "id": "quote",
+      "title": "Quote",
+      "source": "component-gallery",
+      "source_url": "https://component.gallery/components/quote/",
+      "platform": "web",
+      "summary": "Quotes are used to display a quotation: either from a person or another outside source or to highlight a passage of the current document (a pull quote).",
+      "attributes": {
+        "emoji": "🗣",
+        "other_names": [
+          "Pull quote",
+          "Block quote"
+        ],
+        "og_image": "https://component.gallery/open-graph/quote.png"
+      },
+      "items": [
+        {
+          "order": 1,
+          "title": "Blockquote",
+          "note": "",
+          "image": "images/quote/quote-001-backpack.webp",
+          "url": "https://www.skyscanner.design/latest/components/blockquote/web-s5htWiTy",
+          "labels": {
+            "design_system": [
+              "Backpack"
+            ],
+            "tech": [
+              "Mobile",
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/4r56bfV4uwivs5Mgdbvw_PjT6NZJBau1_SenAGdRt9M_Z1MyrPk.webp"
+        },
+        {
+          "order": 2,
+          "title": "Blockquote",
+          "note": "",
+          "image": "images/quote/quote-002-bolt-design-system.webp",
+          "url": "https://boltdesignsystem.com/pattern-lab/?p=viewall-components-blockquote",
+          "labels": {
+            "design_system": [
+              "Bolt Design System"
+            ],
+            "tech": [
+              "Sass",
+              "Twig",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/MwX17qN6iKHA0Wj0Y1_LkR2dFr1C6WCsPoJmiKtPpv4_Z147cw5.webp"
+        },
+        {
+          "order": 3,
+          "title": "Quote",
+          "note": "",
+          "image": "images/quote/quote-003-cedar.webp",
+          "url": "https://cedar.rei.com/components/quote",
+          "labels": {
+            "design_system": [
+              "Cedar"
+            ],
+            "tech": [
+              "Vue",
+              "Sass",
+              "CSS Modules"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/qllQq6nrjjKa8PjO8JkKgzFNOV6QdZIIwxeVyWfGkgk_H0pQf.webp"
+        },
+        {
+          "order": 4,
+          "title": "Blockquote",
+          "note": "",
+          "image": "images/quote/quote-004-dell-design-system.webp",
+          "url": "https://www.delldesignsystem.com/components/blockquote/",
+          "labels": {
+            "design_system": [
+              "Dell Design System"
+            ],
+            "tech": [
+              "Vanilla JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/7KjkB6qz2pPjCbi6TS9W7AbDSN33gJhjrI0sKGDs60g_11Ur7E.webp"
+        },
+        {
+          "order": 5,
+          "title": "Blockquote",
+          "note": "",
+          "image": "images/quote/quote-005-flowbite.webp",
+          "url": "https://flowbite.com/docs/typography/blockquote/",
+          "labels": {
+            "design_system": [
+              "Flowbite"
+            ],
+            "tech": [
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Open source",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/BmKkqbrgQfnFqwJJPnM9gK-_tLtibhXNoZO_xJNbIrI_Ga7if.webp"
+        },
+        {
+          "order": 6,
+          "title": "Blockquote",
+          "note": "",
+          "image": "images/quote/quote-006-mozilla-protocol.webp",
+          "url": "https://protocol.mozilla.org/components/detail/blockquote.html",
+          "labels": {
+            "design_system": [
+              "Mozilla Protocol"
+            ],
+            "tech": [
+              "Handlebars",
+              "Sass"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/x3tyeKG_uRbFfxDGM7eNPhC-rlGdcu4v85LY8rPKvts_ISWh8.webp"
+        },
+        {
+          "order": 7,
+          "title": "Testimonial",
+          "note": "",
+          "image": "images/quote/quote-007-nucleus-design-system.webp",
+          "url": "https://britishgas.design/docs/components/ns-testimonial",
+          "labels": {
+            "design_system": [
+              "Nucleus Design System"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/KywB3mIqrHFYCs2EJZDAIW6_qWdWBBvO5AxZ_reTvD8_Z1ubiFc.webp"
+        },
+        {
+          "order": 8,
+          "title": "Blockquote",
+          "note": "",
+          "image": "images/quote/quote-008-ontario-design-system.webp",
+          "url": "https://designsystem.ontario.ca/components/detail/blockquote.html",
+          "labels": {
+            "design_system": [
+              "Ontario Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/ruDqgs51M-PHM9UN7oW5CO2r48Mestug7iWhrgGlbjY_Z2bkg9u.webp"
+        },
+        {
+          "order": 9,
+          "title": "Blockquote",
+          "note": "",
+          "image": "images/quote/quote-009-red-hat-design-system.webp",
+          "url": "https://ux.redhat.com/elements/blockquote/",
+          "labels": {
+            "design_system": [
+              "Red Hat design system"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/FL4Wdaqy8Jdh48Lc-1Q7EWrCa-8hFG5rPHHAYpz7p-4_Z1seMHb.webp"
+        },
+        {
+          "order": 10,
+          "title": "Blockquote",
+          "note": "",
+          "image": "images/quote/quote-010-ustyle.webp",
+          "url": "https://ustyle.guide/pattern-library/typography.html#blockquote",
+          "labels": {
+            "design_system": [
+              "uStyle"
+            ],
+            "tech": [
+              "Sass"
+            ],
+            "features": [
+              "Tone of voice",
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/lMwyixTWKR5_P4Yx4-XTZu3g_wiID4ntUzJFGdoWI1o_Z21A189.webp"
+        },
+        {
+          "order": 11,
+          "title": "Quote",
+          "note": "",
+          "image": "images/quote/quote-011-w3c-design-system.webp",
+          "url": "https://design-system.w3.org/components/quote.html",
+          "labels": {
+            "design_system": [
+              "W3C design system"
+            ],
+            "tech": [
+              "Sass",
+              "Vanilla JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/zsu7H1RD1w0YhcCvO_TgHsc29ljVhkM5yWfQqSPVcOw_Zn35d1.webp"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

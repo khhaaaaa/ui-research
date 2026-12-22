@@ -1,0 +1,444 @@
+{
+  "topic": "carousel",
+  "type": "component",
+  "category": "content",
+  "title": "Carousel",
+  "summary": "A means of displaying multiple slides of content, one or more at a time. Navigation between slides can be controlled via swiping, scrolling, or buttons.",
+  "fetched_at": "2026-12-22",
+  "collections": [
+    {
+      "id": "carousel",
+      "title": "Carousel",
+      "source": "component-gallery",
+      "source_url": "https://component.gallery/components/carousel/",
+      "platform": "web",
+      "summary": "A means of displaying multiple slides of content, one or more at a time. Navigation between slides can be controlled via swiping, scrolling, or buttons.",
+      "attributes": {
+        "emoji": "🎠",
+        "other_names": [
+          "Content slider"
+        ],
+        "og_image": "https://component.gallery/open-graph/carousel.png"
+      },
+      "items": [
+        {
+          "order": 1,
+          "title": "Carousel",
+          "note": "",
+          "image": "images/carousel/carousel-001-ant-design.webp",
+          "url": "https://ant.design/components/carousel",
+          "labels": {
+            "design_system": [
+              "Ant Design"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility issues",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/mbemSbYDUzXH37VyDDelUQt7XDk7KRFlvZQyO3keDBA_Z1m116l.webp"
+        },
+        {
+          "order": 2,
+          "title": "Carousel",
+          "note": "",
+          "image": "images/carousel/carousel-002-auro.webp",
+          "url": "https://auro.alaskaair.com/components/auro/carousel",
+          "labels": {
+            "design_system": [
+              "Auro"
+            ],
+            "tech": [
+              "Web Components",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/hSdNGpGQ-IADVyMbzSqivgrAk8tuYohbmOTeuekGUMo_2eF4qC.webp"
+        },
+        {
+          "order": 3,
+          "title": "Carousel",
+          "note": "",
+          "image": "images/carousel/carousel-003-bbc-global-experience-language.webp",
+          "url": "https://www.bbc.co.uk/gel/guidelines/carousel",
+          "labels": {
+            "design_system": [
+              "BBC Global Experience Language"
+            ],
+            "tech": [],
+            "features": [
+              "Accessibility",
+              "Usage guidelines",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/rbaswUjiwimJvGXMhrKorwQ3d4Dij65lBCxF6hyEpXM_1nHcpX.webp"
+        },
+        {
+          "order": 4,
+          "title": "Carousel",
+          "note": "",
+          "image": "images/carousel/carousel-004-bootstrap.webp",
+          "url": "https://getbootstrap.com/docs/4.3/components/carousel/",
+          "labels": {
+            "design_system": [
+              "Bootstrap"
+            ],
+            "tech": [
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Z_MIKFIYoKBebuIzJ2jDR0X27tSUVZ3Koy85BRQELXM_Z24LLR9.webp"
+        },
+        {
+          "order": 5,
+          "title": "Filmstrip",
+          "note": "",
+          "image": "images/carousel/carousel-005-cedar.webp",
+          "url": "https://cedar.rei.com/components/filmstrip",
+          "labels": {
+            "design_system": [
+              "Cedar"
+            ],
+            "tech": [
+              "Vue",
+              "Sass",
+              "CSS Modules"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/B8Dlm1fmjexNEfINkNqtJcjw4SsffmEPk04J-EmqCHg_C0bu5.webp"
+        },
+        {
+          "order": 6,
+          "title": "Carousel",
+          "note": "",
+          "image": "images/carousel/carousel-006-ebay-mind-patterns.webp",
+          "url": "https://ebay.gitbook.io/mindpatterns/disclosure/carousel",
+          "labels": {
+            "design_system": [
+              "eBay MIND Patterns"
+            ],
+            "tech": [],
+            "features": [
+              "Accessibility",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/VN7kk7oJKcCRKYrQBZLIWaG1nstNZdKVIAvJ5jlbirs_6Ss4k.webp"
+        },
+        {
+          "order": 7,
+          "title": "Carousel",
+          "note": "",
+          "image": "images/carousel/carousel-007-ebay-playbook.webp",
+          "url": "https://playbook.ebay.com/design-system/components/carousel",
+          "labels": {
+            "design_system": [
+              "eBay Playbook"
+            ],
+            "tech": [
+              "HTML",
+              "React"
+            ],
+            "features": [
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/N8R9suPvEKWzj6cNHSerXraAQkNW_V9llpMPVqEGrYQ_29Dd9q.webp"
+        },
+        {
+          "order": 8,
+          "title": "Carousel",
+          "note": "",
+          "image": "images/carousel/carousel-008-elisa-design-system.webp",
+          "url": "https://designsystem.elisa.fi/9b207b2c3/p/362948-carousel-wip",
+          "labels": {
+            "design_system": [
+              "Elisa Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/0NnNtrF-vw6Ro6AKSp0F_cpr1KJGMi1TzDpyJw6ku74_ZNLWQI.webp"
+        },
+        {
+          "order": 9,
+          "title": "Carousel",
+          "note": "",
+          "image": "images/carousel/carousel-009-flowbite.webp",
+          "url": "https://flowbite.com/docs/components/carousel/",
+          "labels": {
+            "design_system": [
+              "Flowbite"
+            ],
+            "tech": [
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Open source",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/VpOSyZMoOjZMTQLBQnv73b5nAh1bicIpq9sqjRCZb4M_Z1AhCt9.webp"
+        },
+        {
+          "order": 10,
+          "title": "Carousel",
+          "note": "",
+          "image": "images/carousel/carousel-010-grommet.webp",
+          "url": "https://v2.grommet.io/carousel",
+          "labels": {
+            "design_system": [
+              "Grommet"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/ozgxaI7V85b000TPL63SsJO_XIsDXX6aqiu56qBINbM_Z2wjRX3.webp"
+        },
+        {
+          "order": 11,
+          "title": "Content Slider",
+          "note": "",
+          "image": "images/carousel/carousel-011-inclusive-components.webp",
+          "url": "https://inclusive-components.design/a-content-slider/",
+          "labels": {
+            "design_system": [
+              "Inclusive Components"
+            ],
+            "tech": [],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/PpxsOq7bWjvooqGnYV8Me0sBrVlY6F4BZDU3jA5C-iE_Z2digYt.webp"
+        },
+        {
+          "order": 12,
+          "title": "Carousel",
+          "note": "",
+          "image": "images/carousel/carousel-012-lightning-design-system.webp",
+          "url": "https://www.lightningdesignsystem.com/components/carousel/",
+          "labels": {
+            "design_system": [
+              "Lightning Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/uFe88p1zi2M7qmSeg9-8CutUl4x38Cz1LRbAS0ki7Wk_hOhYS.webp"
+        },
+        {
+          "order": 13,
+          "title": "Carousel",
+          "note": "",
+          "image": "images/carousel/carousel-013-material-design.webp",
+          "url": "https://m3.material.io/components/carousel/overview",
+          "labels": {
+            "design_system": [
+              "Material Design"
+            ],
+            "tech": [
+              "Mobile",
+              "Web Components",
+              "Sass"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Open source",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/yOWKmvAH7m3DaSzBMDxml7K7Ko_EAiDzsP5IexkimdU_1wJEYx.webp"
+        },
+        {
+          "order": 14,
+          "title": "Carousel",
+          "note": "",
+          "image": "images/carousel/carousel-014-porsche-design-system.webp",
+          "url": "https://designsystem.porsche.com/v3/components/carousel/examples",
+          "labels": {
+            "design_system": [
+              "Porsche Design System"
+            ],
+            "tech": [
+              "Web Components",
+              "Angular",
+              "React",
+              "Vue"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/9C8KFRwkWxfcYDde6c9ROGCDaOJIY5d2p-Zd0KE92SU_Z8Va2l.webp"
+        },
+        {
+          "order": 15,
+          "title": "Carousel",
+          "note": "",
+          "image": "images/carousel/carousel-015-quasar-framework.webp",
+          "url": "https://quasar.dev/vue-components/carousel",
+          "labels": {
+            "design_system": [
+              "Quasar Framework"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Accessibility issues",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Ua-Qib7KEyUD1H6LkLgxB_WxuMUoFo9rAXExB1ZfXxs_ZTO9cg.webp"
+        },
+        {
+          "order": 16,
+          "title": "Carousel",
+          "note": "",
+          "image": "images/carousel/carousel-016-shadcn-ui.webp",
+          "url": "https://ui.shadcn.com/docs/components/carousel",
+          "labels": {
+            "design_system": [
+              "shadcn/ui"
+            ],
+            "tech": [
+              "React",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Vs5E4jMW3_wGfNMPSX5acXgEZIOD5LVOHNc_IcO9QVM_Z1rYNt7.webp"
+        },
+        {
+          "order": 17,
+          "title": "Carousel",
+          "note": "",
+          "image": "images/carousel/carousel-017-subzero.webp",
+          "url": "https://www.subzero.axis.bank.in/components/carousel",
+          "labels": {
+            "design_system": [
+              "SubZero"
+            ],
+            "tech": [],
+            "features": [
+              "Accessibility issues"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/UTA5ObT1pPjghpmWHY0QMOUcXgKi6uN3d7aeNoGD_Bc_Nchks.webp"
+        },
+        {
+          "order": 18,
+          "title": "Carousel",
+          "note": "",
+          "image": "images/carousel/carousel-018-thumbprint.webp",
+          "url": "https://thumbprint.design/components/carousel/react/",
+          "labels": {
+            "design_system": [
+              "Thumbprint"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/NnbxTVgkQYqMhSKz2TU92h900qY0hqlY8CwOGhH5Ji4_1GibtT.webp"
+        },
+        {
+          "order": 19,
+          "title": "Content slider",
+          "note": "",
+          "image": "images/carousel/carousel-019-w3c-design-system.webp",
+          "url": "https://design-system.w3.org/components/slider.html",
+          "labels": {
+            "design_system": [
+              "W3C design system"
+            ],
+            "tech": [
+              "Sass",
+              "Vanilla JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/_bkjx63PR1wUoEvbcXvJT6UnEfZr6JzVOWubH4dpppw_9TxjJ.webp"
+        },
+        {
+          "order": 20,
+          "title": "Carousel",
+          "note": "",
+          "image": "images/carousel/carousel-020-web-awesome.webp",
+          "url": "https://webawesome.com/docs/components/carousel/",
+          "labels": {
+            "design_system": [
+              "Web Awesome"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Open source",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/BaNVNN2UJD7IAJgX91hm-3Whnu4pQ6GuKATJEcsj9xg_2us8a4.webp"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

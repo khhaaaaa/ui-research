@@ -1,0 +1,808 @@
+{
+  "topic": "combobox",
+  "type": "component",
+  "category": "forms",
+  "title": "Combobox",
+  "summary": "An input that behaves similarly to a select, with the addition of a free text input to filter options.",
+  "fetched_at": "2026-12-22",
+  "collections": [
+    {
+      "id": "combobox",
+      "title": "Combobox",
+      "source": "component-gallery",
+      "source_url": "https://component.gallery/components/combobox/",
+      "platform": "web",
+      "summary": "An input that behaves similarly to a select, with the addition of a free text input to filter options.",
+      "attributes": {
+        "emoji": "🔽",
+        "other_names": [
+          "Autocomplete",
+          "Autosuggest"
+        ],
+        "og_image": "https://component.gallery/open-graph/combobox.png"
+      },
+      "items": [
+        {
+          "order": 1,
+          "title": "Auto complete",
+          "note": "",
+          "image": "images/combobox/combobox-001-ant-design.webp",
+          "url": "https://ant.design/components/auto-complete",
+          "labels": {
+            "design_system": [
+              "Ant Design"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility issues",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/rOsTYcs8oFrqGlSFRCRd7ahmJX26QlLmzZG8WjJFZLk_Z1sBwpo.webp"
+        },
+        {
+          "order": 2,
+          "title": "Combobox",
+          "note": "",
+          "image": "images/combobox/combobox-002-ariakit.webp",
+          "url": "https://ariakit.org/components/combobox",
+          "labels": {
+            "design_system": [
+              "Ariakit"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Open source",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/t_nlGAkANZiS5optN1r5_uSZ0MZMHd-wkZR1Rrn1O-M_Z1VYt4q.webp"
+        },
+        {
+          "order": 3,
+          "title": "Autosuggest",
+          "note": "",
+          "image": "images/combobox/combobox-003-backpack.webp",
+          "url": "https://www.skyscanner.design/latest/components/autosuggest/web-1dnVX8RX",
+          "labels": {
+            "design_system": [
+              "Backpack"
+            ],
+            "tech": [
+              "Mobile",
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/qknuua9zehX6P_zYHKwR2_HKzlkX-59Zo4IBRZD9Oeg_Z1syXKQ.webp"
+        },
+        {
+          "order": 4,
+          "title": "Combobox",
+          "note": "",
+          "image": "images/combobox/combobox-004-base-web.webp",
+          "url": "https://baseweb.design/components/combobox/",
+          "labels": {
+            "design_system": [
+              "Base Web"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/uVcSAWpQQBKaTK2ljg5dI8EAxXyxL5YwPZqS9_t1aC4_ZsWfUv.webp"
+        },
+        {
+          "order": 5,
+          "title": "Typeahead",
+          "note": "",
+          "image": "images/combobox/combobox-005-bolt-design-system.webp",
+          "url": "https://boltdesignsystem.com/pattern-lab/?p=viewall-components-typeahead",
+          "labels": {
+            "design_system": [
+              "Bolt Design System"
+            ],
+            "tech": [
+              "Sass",
+              "Twig",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/iMy726TXSu_wT9rCOsSrui7MWkkI7B-A4I43KnQZrLU_1lQiE3.webp"
+        },
+        {
+          "order": 6,
+          "title": "Combobox",
+          "note": "",
+          "image": "images/combobox/combobox-006-cauldron.webp",
+          "url": "https://cauldron.dequelabs.com/components/Combobox",
+          "labels": {
+            "design_system": [
+              "Cauldron"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Y7gUbAHDo70Xb4T_vViCf2kpoyntOleUpwHyXC9MJ_0_sg22E.webp"
+        },
+        {
+          "order": 7,
+          "title": "Combobox",
+          "note": "",
+          "image": "images/combobox/combobox-007-clarity-design-system.webp",
+          "url": "https://clarity.design/documentation/combobox",
+          "labels": {
+            "design_system": [
+              "Clarity Design System"
+            ],
+            "tech": [
+              "CSS",
+              "Angular",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/ExeP_41RSQd90vGhWa_pWD4WtV5Liwx-c3tNpnVQhcY_Z2jcFCG.webp"
+        },
+        {
+          "order": 8,
+          "title": "Combobox",
+          "note": "",
+          "image": "images/combobox/combobox-008-coral.webp",
+          "url": "https://design.talend.com/?path=/docs/form-fields-combobox--fieldcombobox",
+          "labels": {
+            "design_system": [
+              "Coral"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/SoEVvl6-OhMyvtStHugcpn0Q1JY7_RD04i3QURDfguk_1j0FMG.webp"
+        },
+        {
+          "order": 9,
+          "title": "Dropdown",
+          "note": "",
+          "image": "images/combobox/combobox-009-dell-design-system.webp",
+          "url": "https://www.delldesignsystem.com/components/dropdown/",
+          "labels": {
+            "design_system": [
+              "Dell Design System"
+            ],
+            "tech": [
+              "Vanilla JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/WaAUScFPEl226O_S2O5LT5AADu-7l0VTDs_TMyTqHVA_2uH1KX.webp"
+        },
+        {
+          "order": 10,
+          "title": "Combobox",
+          "note": "",
+          "image": "images/combobox/combobox-010-ebay-mind-patterns.webp",
+          "url": "https://ebay.gitbook.io/mindpatterns/input/combobox",
+          "labels": {
+            "design_system": [
+              "eBay MIND Patterns"
+            ],
+            "tech": [],
+            "features": [
+              "Accessibility",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/CWMD31BwOVD4JrP7RXVlADk_S7c7Mrx30-nusN2wfJs_ZiAjFl.webp"
+        },
+        {
+          "order": 11,
+          "title": "Combobox",
+          "note": "",
+          "image": "images/combobox/combobox-011-ebay-playbook.webp",
+          "url": "https://playbook.ebay.com/design-system/components/combobox",
+          "labels": {
+            "design_system": [
+              "eBay Playbook"
+            ],
+            "tech": [
+              "HTML",
+              "React"
+            ],
+            "features": [
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/vAqgevTN8OK8LUIWfJ6UscX2WUHS8kJ4WbIdYdwDYpw_hJuFx.webp"
+        },
+        {
+          "order": 12,
+          "title": "Combo box",
+          "note": "",
+          "image": "images/combobox/combobox-012-elastic-ui-framework.webp",
+          "url": "https://eui.elastic.co/docs/components/forms/selection/super-select/",
+          "labels": {
+            "design_system": [
+              "Elastic UI framework"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/il2g8y3podncR_vT3Y0nJTwZWfk0_XwALOMWqTGyXoQ_Z1iG14b.webp"
+        },
+        {
+          "order": 13,
+          "title": "Combobox",
+          "note": "",
+          "image": "images/combobox/combobox-013-elisa-design-system.webp",
+          "url": "https://designsystem.elisa.fi/9b207b2c3/p/082dd3-combobox",
+          "labels": {
+            "design_system": [
+              "Elisa Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Odeqf6msLEidpP2S1FKHa--WOura7PREs8EBfCiPglw_Z1L3BRq.webp"
+        },
+        {
+          "order": 14,
+          "title": "Combobox",
+          "note": "",
+          "image": "images/combobox/combobox-014-evergreen.webp",
+          "url": "https://evergreen.segment.com/components/combobox",
+          "labels": {
+            "design_system": [
+              "Evergreen"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/0RodEDzm5uB6X4H9rVezuqgcrmq9Hw4qikoFX4TwIyQ_Z3x04X.webp"
+        },
+        {
+          "order": 15,
+          "title": "ComboBox",
+          "note": "",
+          "image": "images/combobox/combobox-015-fluent-ui.webp",
+          "url": "https://developer.microsoft.com/en-us/fluentui#/controls/web/combobox",
+          "labels": {
+            "design_system": [
+              "Fluent UI"
+            ],
+            "tech": [
+              "React",
+              "Web Components",
+              "Mobile"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/rX3FdB3KOkrGDPezO1Hyy6iE8SqBVvCOPRyXr4rCbvs_Z16rq9v.webp"
+        },
+        {
+          "order": 16,
+          "title": "Autocomplete",
+          "note": "",
+          "image": "images/combobox/combobox-016-forma-36.webp",
+          "url": "https://f36.contentful.com/components/autocomplete",
+          "labels": {
+            "design_system": [
+              "Forma 36"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/SP_if_irqDX3RhjR0_nt_84tK1rO507mCp-Y-P3smGI_ZTGJ5G.webp"
+        },
+        {
+          "order": 17,
+          "title": "Combobox",
+          "note": "",
+          "image": "images/combobox/combobox-017-geist-design-system.webp",
+          "url": "https://vercel.com/geist/combobox",
+          "labels": {
+            "design_system": [
+              "Geist Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/0Wt9-TJowhQQctH40TdwvcCqs0hpdXgd05lsBp8aiPk_1Vwiza.webp"
+        },
+        {
+          "order": 18,
+          "title": "Listbox",
+          "note": "",
+          "image": "images/combobox/combobox-018-generic-components.webp",
+          "url": "https://genericcomponents.netlify.app/generic-listbox/demo/index.html",
+          "labels": {
+            "design_system": [
+              "generic-components"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/zq-Bspx7Xn2Wq_YQpSEachkEiJaraZovgV1aEAtPwHc_YPUMl.webp"
+        },
+        {
+          "order": 19,
+          "title": "Combobox",
+          "note": "",
+          "image": "images/combobox/combobox-019-headless-ui.webp",
+          "url": "https://headlessui.com/react/combobox",
+          "labels": {
+            "design_system": [
+              "Headless UI"
+            ],
+            "tech": [
+              "React",
+              "Vue"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/hcuqDsW5E2QL3wEC6DMI1HGwREkyLUgYRNb6jYMXjZA_1WH0TY.webp"
+        },
+        {
+          "order": 20,
+          "title": "Combobox",
+          "note": "",
+          "image": "images/combobox/combobox-020-lightning-design-system.webp",
+          "url": "https://www.lightningdesignsystem.com/components/combobox/",
+          "labels": {
+            "design_system": [
+              "Lightning Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/b9hcuB6aIRE2AEpcbSAXO6jbwSRYuc5GTWxkExOKRBk_Z28EEaO.webp"
+        },
+        {
+          "order": 21,
+          "title": "Lookup",
+          "note": "",
+          "image": "images/combobox/combobox-021-lightning-design-system.webp",
+          "url": "https://www.lightningdesignsystem.com/components/lookups/",
+          "labels": {
+            "design_system": [
+              "Lightning Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/2-snMbi8rJ9cIkpzUPAiRiWnbrwLBjGcT-4YJ7ED5EA_Zy58cs.webp"
+        },
+        {
+          "order": 22,
+          "title": "Picklist",
+          "note": "",
+          "image": "images/combobox/combobox-022-lightning-design-system.webp",
+          "url": "https://www.lightningdesignsystem.com/components/picklist/",
+          "labels": {
+            "design_system": [
+              "Lightning Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/of0NjfqMsLav0y-4rbhvf2gEIAUC312_VC3KMzCagD0_Z24LLTo.webp"
+        },
+        {
+          "order": 23,
+          "title": "Combo box",
+          "note": "",
+          "image": "images/combobox/combobox-023-morningstar-product-system.webp",
+          "url": "https://design.morningstar.com/systems/product/components/combo-box",
+          "labels": {
+            "design_system": [
+              "Morningstar Product System"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/o9aEaLDul1Q-tpx1ZeZCICQ9Pipd22cSiXRRRj5RHzw_iX8eg.webp"
+        },
+        {
+          "order": 24,
+          "title": "Autosuggest",
+          "note": "",
+          "image": "images/combobox/combobox-024-nessie.webp",
+          "url": "https://design.ns.nl/4a05a30ad/p/07c070-autosuggest",
+          "labels": {
+            "design_system": [
+              "Nessie"
+            ],
+            "tech": [
+              "Web Components",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/U4MV_NhXPLvKVcDqHl5FGkIBqupMMU64fk18RT0K7JA_1kFE7x.webp"
+        },
+        {
+          "order": 25,
+          "title": "Autocomplete",
+          "note": "",
+          "image": "images/combobox/combobox-025-no-style-design-system.webp",
+          "url": "https://nostyle.onrender.com/components/autocomplete",
+          "labels": {
+            "design_system": [
+              "No Style Design System"
+            ],
+            "tech": [
+              "Sass",
+              "jQuery"
+            ],
+            "features": [
+              "Open source",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Ci12UFYtc5wmrXEssGXsxtvfGCmm7U2arIhsKbMkSx0_ZGIBPo.webp"
+        },
+        {
+          "order": 26,
+          "title": "Autosuggest",
+          "note": "",
+          "image": "images/combobox/combobox-026-ons-design-system.webp",
+          "url": "https://ons-design-system.netlify.app/components/autosuggest/",
+          "labels": {
+            "design_system": [
+              "ONS Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Nunjucks",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/V6o8J56XRladgfgJMLmOx5R16Imj0tKmEZGn4Kb6q9U_TLbU.webp"
+        },
+        {
+          "order": 27,
+          "title": "Autocomplete",
+          "note": "",
+          "image": "images/combobox/combobox-027-ontario-design-system.webp",
+          "url": "https://designsystem.ontario.ca/components/detail/autocomplete.html",
+          "labels": {
+            "design_system": [
+              "Ontario Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/KNe_gd3_2zSRlE_PO2ZsLll_Jsf8DU5QmmLax91wkMI_Z2lr30F.webp"
+        },
+        {
+          "order": 28,
+          "title": "Combobox",
+          "note": "",
+          "image": "images/combobox/combobox-028-paste.webp",
+          "url": "https://paste.twilio.design/components/combobox",
+          "labels": {
+            "design_system": [
+              "Paste"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Tone of voice",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/7cDRppIq2SurwGOEqAMJfLlFxWVFm2VgZers9v51-Rg_1pBMlm.webp"
+        },
+        {
+          "order": 29,
+          "title": "Combobox",
+          "note": "",
+          "image": "images/combobox/combobox-029-pharos.webp",
+          "url": "https://pharos.jstor.org/components/combobox",
+          "labels": {
+            "design_system": [
+              "Pharos"
+            ],
+            "tech": [
+              "Web Components",
+              "Sass"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Open source",
+              "Code examples",
+              "Accessibility",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/LYaJILHBJnB1wONyYXqJw9pQmsLwvJWPQ7e_BTzeTY8_1G1YPR.webp"
+        },
+        {
+          "order": 30,
+          "title": "Autocomplete",
+          "note": "",
+          "image": "images/combobox/combobox-030-primer.webp",
+          "url": "https://primer.style/design/components/autocomplete",
+          "labels": {
+            "design_system": [
+              "Primer"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/-eLarYLGsGb4Qv0L0G491ju4v11lhBCyQggt1uVui08_23UWnE.webp"
+        },
+        {
+          "order": 31,
+          "title": "Autosuggest",
+          "note": "",
+          "image": "images/combobox/combobox-031-seek-style-guide.webp",
+          "url": "https://seek-oss.github.io/seek-style-guide/autosuggest",
+          "labels": {
+            "design_system": [
+              "Seek style guide"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/sNM8d_mLgJ7fwZV0OleiUYBHrhkBrysm4PwzRgZxyis_Z1L9ahl.webp"
+        },
+        {
+          "order": 32,
+          "title": "Combobox",
+          "note": "",
+          "image": "images/combobox/combobox-032-shadcn-ui.webp",
+          "url": "https://ui.shadcn.com/docs/components/combobox",
+          "labels": {
+            "design_system": [
+              "shadcn/ui"
+            ],
+            "tech": [
+              "React",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/ZnVsMyP_TxtzoSsTAWsefKFoETWOaEYKhffinQG02PY_Z1dtgGX.webp"
+        },
+        {
+          "order": 33,
+          "title": "Combo box",
+          "note": "",
+          "image": "images/combobox/combobox-033-spectrum.webp",
+          "url": "https://spectrum.adobe.com/page/combo-box/",
+          "labels": {
+            "design_system": [
+              "Spectrum"
+            ],
+            "tech": [
+              "CSS",
+              "Web Components",
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/I7B06oatrbXCrIizVIpl83V5OsC2Ot0taeIJFXDhKu4_ZzEcFK.webp"
+        },
+        {
+          "order": 34,
+          "title": "Combobox",
+          "note": "",
+          "image": "images/combobox/combobox-034-visa-product-design-system.webp",
+          "url": "https://design.visa.com/components/combobox/",
+          "labels": {
+            "design_system": [
+              "Visa Product Design System"
+            ],
+            "tech": [
+              "Angular",
+              "React",
+              "CSS",
+              "Mobile"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/RLOKYZPvlt_BJFxJ6Am9g-FuYPeosoiWu6cgaZRTA9g_2oOvSf.webp"
+        },
+        {
+          "order": 35,
+          "title": "Auto-complete",
+          "note": "",
+          "image": "images/combobox/combobox-035-w3c-design-system.webp",
+          "url": "https://design-system.w3.org/styles/forms.html#auto-complete",
+          "labels": {
+            "design_system": [
+              "W3C design system"
+            ],
+            "tech": [
+              "Sass",
+              "Vanilla JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Iu5L6rAnqqydBrCGoDqYjjS92BdbQDWtDYtXtUOUynE_1fbvKY.webp"
+        },
+        {
+          "order": 36,
+          "title": "Autocomplete",
+          "note": "",
+          "image": "images/combobox/combobox-036-wanda.webp",
+          "url": "https://design.wonderflow.ai/get-started/components/inputs/autocomplete",
+          "labels": {
+            "design_system": [
+              "Wanda"
+            ],
+            "tech": [
+              "React",
+              "CSS Modules"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/OxUkAB1tPLQLKw3siwlbKr0ImDzvh6QmPXItUFp0zFQ_Z1m91y8.webp"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

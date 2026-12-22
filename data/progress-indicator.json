@@ -1,0 +1,831 @@
+{
+  "topic": "progress-indicator",
+  "type": "component",
+  "category": "feedback",
+  "title": "Progress indicator",
+  "summary": "A representation of a user’s progress through a series of discrete steps.",
+  "fetched_at": "2026-12-22",
+  "collections": [
+    {
+      "id": "progress-indicator",
+      "title": "Progress indicator",
+      "source": "component-gallery",
+      "source_url": "https://component.gallery/components/progress-indicator/",
+      "platform": "web",
+      "summary": "A representation of a user’s progress through a series of discrete steps.",
+      "attributes": {
+        "emoji": "⏲",
+        "other_names": [
+          "Progress tracker",
+          "Stepper",
+          "Steps",
+          "Timeline",
+          "Meter"
+        ],
+        "og_image": "https://component.gallery/open-graph/progress-indicator.png"
+      },
+      "items": [
+        {
+          "order": 1,
+          "title": "Steps",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-001-ant-design.webp",
+          "url": "https://ant.design/components/steps",
+          "labels": {
+            "design_system": [
+              "Ant Design"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility issues",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/O0esR2mVc63rfv54VIH5CXBQtjYW5j_aWoKuWo7K7HQ_1paYgT.webp"
+        },
+        {
+          "order": 2,
+          "title": "Progress indicator",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-002-atlassian-design-system.webp",
+          "url": "https://atlassian.design/components/progress-indicator/examples",
+          "labels": {
+            "design_system": [
+              "Atlassian Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/iZLtXXP0TLZv5JOQD3bWDt37TGi-_XNDqYAzL_47BW4_Z2mTmej.webp"
+        },
+        {
+          "order": 3,
+          "title": "Progress tracker",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-003-atlassian-design-system.webp",
+          "url": "https://atlassian.design/components/progress-tracker/examples",
+          "labels": {
+            "design_system": [
+              "Atlassian Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/jv6zJY6ujcFc-oZOoyqPnqXnv-RggIDkbfKqtlVb3nU_Z6liHj.webp"
+        },
+        {
+          "order": 4,
+          "title": "Progress Indicator",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-004-aurora.webp",
+          "url": "https://design.gccollab.ca/component/progress-indicators",
+          "labels": {
+            "design_system": [
+              "Aurora"
+            ],
+            "tech": [
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/xd4SJ6iPP-fxDmtnHq968JcRix8Uii5pldMl1d017-g_1jnx4x.webp"
+        },
+        {
+          "order": 5,
+          "title": "Progress bar",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-005-backpack.webp",
+          "url": "https://www.skyscanner.design/latest/components/progress-bar/web-KLzAeRrW",
+          "labels": {
+            "design_system": [
+              "Backpack"
+            ],
+            "tech": [
+              "Mobile",
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Pw5PPYIDH09MoodwN_wvo3Uj42BMTy3nRu4doZLIYy0_ZR3dIV.webp"
+        },
+        {
+          "order": 6,
+          "title": "Progress Steps",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-006-base-web.webp",
+          "url": "https://baseweb.design/components/progress-steps/",
+          "labels": {
+            "design_system": [
+              "Base Web"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Tu7vKZG9v64DSQOO3nRwSvwI6yTO6pq5nwCIZJpwIwo_1Q6w85.webp"
+        },
+        {
+          "order": 7,
+          "title": "Progress indicator",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-007-carbon-design-system.webp",
+          "url": "https://carbondesignsystem.com/components/progress-indicator/usage/",
+          "labels": {
+            "design_system": [
+              "Carbon Design System"
+            ],
+            "tech": [
+              "React",
+              "Vanilla JS",
+              "Angular",
+              "Vue",
+              "Svelte",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/c1dD1jn1HNC4Vhq46TIiEFARYQdfEMHSeBc1y8e_d3E_Zlg2Bp.webp"
+        },
+        {
+          "order": 8,
+          "title": "Stepper",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-008-cauldron.webp",
+          "url": "https://cauldron.dequelabs.com/components/Stepper",
+          "labels": {
+            "design_system": [
+              "Cauldron"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/rwfErzVslibQuImOUF9-RsSESOwin4foskRsaK4Gh6o_Z1q9uKn.webp"
+        },
+        {
+          "order": 9,
+          "title": "Steps",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-009-chakra-ui.webp",
+          "url": "https://chakra-ui.com/docs/components/steps",
+          "labels": {
+            "design_system": [
+              "Chakra UI"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Ky1zSc3eELTyYxefshkXPXhjjU4VAQKtV28wDavGjKI_12VJtq.webp"
+        },
+        {
+          "order": 10,
+          "title": "Timeline",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-010-clarity-design-system.webp",
+          "url": "https://clarity.design/documentation/timeline",
+          "labels": {
+            "design_system": [
+              "Clarity Design System"
+            ],
+            "tech": [
+              "CSS",
+              "Angular",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/pOrmtfQO3vLOPXVVPhxHLjZpw_GOXIr9Lphel3owLvg_z6jcK.webp"
+        },
+        {
+          "order": 11,
+          "title": "Stepper",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-011-coral.webp",
+          "url": "https://design.talend.com/?path=/docs/navigation-stepper-stepper--docs",
+          "labels": {
+            "design_system": [
+              "Coral"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/vOwZtPLSO1Iu_Ygrx3lttT9LU7qrhPJwwfkfIvxTuiI_1Lj3Eu.webp"
+        },
+        {
+          "order": 12,
+          "title": "Progress tracker",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-012-dell-design-system.webp",
+          "url": "https://www.delldesignsystem.com/components/progress-tracker/",
+          "labels": {
+            "design_system": [
+              "Dell Design System"
+            ],
+            "tech": [
+              "Vanilla JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Vh37TJI7-Py8TQJqxxmFlmYbY0OPr1Qj97h6NN5cg04_2mjI84.webp"
+        },
+        {
+          "order": 13,
+          "title": "Progress stepper",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-013-ebay-playbook.webp",
+          "url": "https://playbook.ebay.com/design-system/components/progress-stepper",
+          "labels": {
+            "design_system": [
+              "eBay Playbook"
+            ],
+            "tech": [
+              "HTML",
+              "React"
+            ],
+            "features": [
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/HhWfRMSH0jvcvcR7WMh9LMun9PrWayD5MITfW8KFrYI_qBPjl.webp"
+        },
+        {
+          "order": 14,
+          "title": "Steps",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-014-elastic-ui-framework.webp",
+          "url": "https://eui.elastic.co/docs/components/navigation/steps/",
+          "labels": {
+            "design_system": [
+              "Elastic UI framework"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/oet_oAHos6zN5iQF08geCRG_Ie6IO_FNKFSInJD-kKw_12PJ26.webp"
+        },
+        {
+          "order": 15,
+          "title": "Timeline",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-015-elastic-ui-framework.webp",
+          "url": "https://eui.elastic.co/docs/components/display/timeline/",
+          "labels": {
+            "design_system": [
+              "Elastic UI framework"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/uSmmVqkMQOgUPaUwkOepT3s3R8OI7IeseGn1GZwTlxk_Zuw51k.webp"
+        },
+        {
+          "order": 16,
+          "title": "Stepper",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-016-elisa-design-system.webp",
+          "url": "https://designsystem.elisa.fi/9b207b2c3/p/025813-stepper",
+          "labels": {
+            "design_system": [
+              "Elisa Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/GMPI1rGNf3g_TD2UWEXVIxko1NNXoRuVofc4ywsJoC0_2iNaIH.webp"
+        },
+        {
+          "order": 17,
+          "title": "Stepper",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-017-flowbite.webp",
+          "url": "https://flowbite.com/docs/components/stepper/",
+          "labels": {
+            "design_system": [
+              "Flowbite"
+            ],
+            "tech": [
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Open source",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/twFMb8ffMlAy-Wci8HRGpB3L1lnCmEMHqvR95DP3N2I_Z1lJ3Hz.webp"
+        },
+        {
+          "order": 18,
+          "title": "Progress indicator",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-018-gold-design-system.webp",
+          "url": "https://gold.designsystemau.org/components/progress-indicator/",
+          "labels": {
+            "design_system": [
+              "GOLD Design System"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/n9AOwiMJ4WDZyB_gviR0TnvdTfNiQwSCGnudUurheMU_Z1dSfue.webp"
+        },
+        {
+          "order": 19,
+          "title": "ProgressBar",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-019-instructure-ui.webp",
+          "url": "https://instructure.design/#ProgressBar",
+          "labels": {
+            "design_system": [
+              "Instructure-UI"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/4kjVjosCxNi9G1rMDO17F7MKN-Qzap-nHE5A7INlQcM_1UjEDD.webp"
+        },
+        {
+          "order": 20,
+          "title": "ProgressCircle",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-020-instructure-ui.webp",
+          "url": "https://instructure.design/#ProgressCircle",
+          "labels": {
+            "design_system": [
+              "Instructure-UI"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/xfgY-RU11rFRdd1uYyM8zc_DiOyPcVvCQomwiWnFjv4_2rpcVH.webp"
+        },
+        {
+          "order": 21,
+          "title": "Path",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-021-lightning-design-system.webp",
+          "url": "https://www.lightningdesignsystem.com/components/path/",
+          "labels": {
+            "design_system": [
+              "Lightning Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/4U-WYrfBbUqx7zxgY9KpeERWHaUiWMGl8ur6mYP3mJc_ZrNE64.webp"
+        },
+        {
+          "order": 22,
+          "title": "Progress Indicator",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-022-lightning-design-system.webp",
+          "url": "https://www.lightningdesignsystem.com/components/progress-indicator/",
+          "labels": {
+            "design_system": [
+              "Lightning Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/YH0Oh1mp8zsbT74UOyjxQDgmr76bQgY0-3MEcIg16BU_eGLwm.webp"
+        },
+        {
+          "order": 23,
+          "title": "Stepper",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-023-momentum-design.webp",
+          "url": "https://momentum.design/components/stepper",
+          "labels": {
+            "design_system": [
+              "Momentum Design"
+            ],
+            "tech": [
+              "React",
+              "Web Components"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/cLzS-ihmKp4fXMDGne9Wf_YbSBRUVsRQkWDOPlbOkn8_Z2jlXGW.webp"
+        },
+        {
+          "order": 24,
+          "title": "Stepper",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-024-morningstar-product-system.webp",
+          "url": "https://design.morningstar.com/systems/product/components/stepper",
+          "labels": {
+            "design_system": [
+              "Morningstar Product System"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/x0quk-k4QHZFC7ki0xeyW5OswoLDTuWNXFS8qrfSuB8_ZxaY6C.webp"
+        },
+        {
+          "order": 25,
+          "title": "Progress",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-025-nucleus-design-system.webp",
+          "url": "https://britishgas.design/docs/components/ns-progress",
+          "labels": {
+            "design_system": [
+              "Nucleus Design System"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/KMAzl2lCuGqGcJyBDlVgTzQdGIlrkkLU8P6jDnwKPFc_1b2j1j.webp"
+        },
+        {
+          "order": 26,
+          "title": "Step indicator",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-026-ontario-design-system.webp",
+          "url": "https://designsystem.ontario.ca/components/detail/step-indicator.html",
+          "labels": {
+            "design_system": [
+              "Ontario Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/9kUOatZmEzqsawVZLJ1ExKK6VKET1yrYPBt49yHKFrY_165vLu.webp"
+        },
+        {
+          "order": 27,
+          "title": "Stepper",
+          "note": "",
+          "image": null,
+          "url": "https://design.gitlab.com/components/stepper",
+          "labels": {
+            "design_system": [
+              "Pajamas"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": null
+        },
+        {
+          "order": 28,
+          "title": "Progress stepper",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-028-patternfly.webp",
+          "url": "https://www.patternfly.org/components/progress-stepper",
+          "labels": {
+            "design_system": [
+              "PatternFly"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Tone of voice",
+              "Open source",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/VG5Er2J2ZfEvxxmfqGGn2K84E5Js6400wBoejXVO36o_ZQmsPN.webp"
+        },
+        {
+          "order": 29,
+          "title": "Stepper Horizontal",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-029-porsche-design-system.webp",
+          "url": "https://designsystem.porsche.com/v3/components/stepper-horizontal/examples",
+          "labels": {
+            "design_system": [
+              "Porsche Design System"
+            ],
+            "tech": [
+              "Web Components",
+              "Angular",
+              "React",
+              "Vue"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/kD7x-vzAE2kphPw5zm2fkR9W5I7Bv-3OhVptIixMCe8_Cgapw.webp"
+        },
+        {
+          "order": 30,
+          "title": "Stepper",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-030-quasar-framework.webp",
+          "url": "https://quasar.dev/vue-components/stepper",
+          "labels": {
+            "design_system": [
+              "Quasar Framework"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Accessibility issues",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/SAf049SIqZtaw-W-gUMZNPm8CZwqLcnn6HwH8FBJvCE_Ze44lF.webp"
+        },
+        {
+          "order": 31,
+          "title": "Progress stepper",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-031-red-hat-design-system.webp",
+          "url": "https://ux.redhat.com/elements/progress-stepper/",
+          "labels": {
+            "design_system": [
+              "Red Hat design system"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/tNeJMd7A15KVNpncFkpy-XZOv8ZIQNStvtZItPYaQDY_Z1pXlzR.webp"
+        },
+        {
+          "order": 32,
+          "title": "Progress ring",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-032-shoelace.webp",
+          "url": "https://shoelace.style/components/progress-ring",
+          "labels": {
+            "design_system": [
+              "Shoelace"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/TH8vXK-FPDUv3EARRFcEwfn2NFIkSU595cLq-XWjjcA_ZHQMtO.webp"
+        },
+        {
+          "order": 33,
+          "title": "Meter",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-033-spectrum.webp",
+          "url": "https://spectrum.adobe.com/page/meter/",
+          "labels": {
+            "design_system": [
+              "Spectrum"
+            ],
+            "tech": [
+              "CSS",
+              "Web Components",
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/78EH2OZxowedtqydGwJVyRJm6vyvHOYaRxNLlYqk294_23wdtj.webp"
+        },
+        {
+          "order": 34,
+          "title": "Progress Tracker",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-034-subzero.webp",
+          "url": "https://www.subzero.axis.bank.in/components/progress-tracker",
+          "labels": {
+            "design_system": [
+              "SubZero"
+            ],
+            "tech": [],
+            "features": [
+              "Accessibility issues"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/52HIywkJC7jvXWxeJMqYqTMNtmBFRWo9BwhhMNoJsiU_Z1R9YDa.webp"
+        },
+        {
+          "order": 35,
+          "title": "Progress Navigation",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-035-ustyle.webp",
+          "url": "https://ustyle.guide/pattern-library/components.html#progress_navigation",
+          "labels": {
+            "design_system": [
+              "uStyle"
+            ],
+            "tech": [
+              "Sass"
+            ],
+            "features": [
+              "Tone of voice",
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/0uyyDdIZ2skaz8hXkyi0lpVyp801vfdalyhrGvfVnqA_1cJySG.webp"
+        },
+        {
+          "order": 36,
+          "title": "Progress indicator",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-036-w3c-design-system.webp",
+          "url": "https://design-system.w3.org/styles/forms.html#progress-indicators",
+          "labels": {
+            "design_system": [
+              "W3C design system"
+            ],
+            "tech": [
+              "Sass",
+              "Vanilla JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/6Igr0UnN5PGynGtarARzad8u_jibG3JDgiXH0pBori8_8nyJ.webp"
+        },
+        {
+          "order": 37,
+          "title": "Progress indicator",
+          "note": "",
+          "image": "images/progress-indicator/progress-indicator-037-west-midlands-network-design-system.webp",
+          "url": "https://designsystem.tfwm.org.uk/components/progress-indicator/",
+          "labels": {
+            "design_system": [
+              "West Midlands Network Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Nunjucks",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/XHnN8p4EHJqQ4rOmKCNlA8U96bx1muM9LZbFowhrpMg_EdNoo.webp"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

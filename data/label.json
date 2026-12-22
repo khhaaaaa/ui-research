@@ -1,0 +1,336 @@
+{
+  "topic": "label",
+  "type": "component",
+  "category": "forms",
+  "title": "Label",
+  "summary": "A text label for form inputs.",
+  "fetched_at": "2026-12-22",
+  "collections": [
+    {
+      "id": "label",
+      "title": "Label",
+      "source": "component-gallery",
+      "source_url": "https://component.gallery/components/label/",
+      "platform": "web",
+      "summary": "A text label for form inputs.",
+      "attributes": {
+        "emoji": "🏷",
+        "other_names": [
+          "Form label"
+        ],
+        "og_image": "https://component.gallery/open-graph/label.png"
+      },
+      "items": [
+        {
+          "order": 1,
+          "title": "Form label",
+          "note": "",
+          "image": "images/label/label-001-backpack.webp",
+          "url": "https://www.skyscanner.design/latest/components/form-label/web-1wnCejsA",
+          "labels": {
+            "design_system": [
+              "Backpack"
+            ],
+            "tech": [
+              "Mobile",
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/iUZDIptQtEB6qRWzU2I3vsxUVZofbjfM8Zh5nCtzhYc_2podmo.webp"
+        },
+        {
+          "order": 2,
+          "title": "Label",
+          "note": "",
+          "image": "images/label/label-002-blueprint.webp",
+          "url": "https://blueprintjs.com/docs/#core/components/label",
+          "labels": {
+            "design_system": [
+              "Blueprint"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/9LX3j5JThPg_Ozm__m1gpTNeclzarrxUOPcutOZSFz0_16XbqG.webp"
+        },
+        {
+          "order": 3,
+          "title": "Label",
+          "note": "",
+          "image": "images/label/label-003-duet-design-system.webp",
+          "url": "https://www.duetds.com/components/label/",
+          "labels": {
+            "design_system": [
+              "Duet Design System"
+            ],
+            "tech": [
+              "Angular",
+              "Vue",
+              "React"
+            ],
+            "features": [
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/0DhtE9mETTrPmWi6sF06-ZY3GasqtDdB8s0Z3jR380s_hEVQs.webp"
+        },
+        {
+          "order": 4,
+          "title": "Label",
+          "note": "",
+          "image": "images/label/label-004-fluent-ui.webp",
+          "url": "https://developer.microsoft.com/en-us/fluentui#/controls/web/label",
+          "labels": {
+            "design_system": [
+              "Fluent UI"
+            ],
+            "tech": [
+              "React",
+              "Web Components",
+              "Mobile"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/cVwISKOeEuJZCyR7OBDBaDf31aXao9jShk91zMl6wWE_Z1kzWUP.webp"
+        },
+        {
+          "order": 5,
+          "title": "Label",
+          "note": "",
+          "image": "images/label/label-005-gestalt.webp",
+          "url": "https://gestalt.pinterest.systems/web/label",
+          "labels": {
+            "design_system": [
+              "Gestalt"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/0PnaO8-3AQ2UsvTETQycXUPPSVMNi3KaWir6O1HMFjE_TqAYd.webp"
+        },
+        {
+          "order": 6,
+          "title": "Label",
+          "note": "",
+          "image": "images/label/label-006-ons-design-system.webp",
+          "url": "https://ons-design-system.netlify.app/components/label/",
+          "labels": {
+            "design_system": [
+              "ONS Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Nunjucks",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/gShAE2ErnHBp-Z_pdPaoYMxZuIASVtEQeCKg34oGkyY_uxep.webp"
+        },
+        {
+          "order": 7,
+          "title": "Label",
+          "note": "",
+          "image": "images/label/label-007-ontario-design-system.webp",
+          "url": "https://designsystem.ontario.ca/components/detail/labels.html",
+          "labels": {
+            "design_system": [
+              "Ontario Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/-iJYq73maf7yUwe-r9P0LWoGqWsB_q2oUnMXMpm6b7Y_fNTaW.webp"
+        },
+        {
+          "order": 8,
+          "title": "Label",
+          "note": "",
+          "image": "images/label/label-008-seeds.webp",
+          "url": "https://sproutsocial.com/seeds/components/label",
+          "labels": {
+            "design_system": [
+              "Seeds"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/XjkRphZXdzHU2vWhqSHCu3DNf9CMYRpQQjKPvqXAKb4_Z2fJXll.webp"
+        },
+        {
+          "order": 9,
+          "title": "Field Label",
+          "note": "",
+          "image": "images/label/label-009-seek-style-guide.webp",
+          "url": "https://seek-oss.github.io/seek-style-guide/field-label",
+          "labels": {
+            "design_system": [
+              "Seek style guide"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/hrW7ymJ7FFlvnMaCh3udEUCeJSUtBHvgsxna5S0Eu_A_Z2lbKIA.webp"
+        },
+        {
+          "order": 10,
+          "title": "Label",
+          "note": "",
+          "image": "images/label/label-010-shadcn-ui.webp",
+          "url": "https://ui.shadcn.com/docs/components/label",
+          "labels": {
+            "design_system": [
+              "shadcn/ui"
+            ],
+            "tech": [
+              "React",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/nh0AnfiGarxVzUBpj1NsIo6ptohOZaYYGViwizoWlbM_1RjAtm.webp"
+        },
+        {
+          "order": 11,
+          "title": "Field label",
+          "note": "",
+          "image": "images/label/label-011-spectrum.webp",
+          "url": "https://spectrum.adobe.com/page/field-label/",
+          "labels": {
+            "design_system": [
+              "Spectrum"
+            ],
+            "tech": [
+              "CSS",
+              "Web Components",
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/ddgslC9LYUkW8EDqYMRgzxCsgsWxXoQPk88rK_6kp_Y_Z1wI6qm.webp"
+        },
+        {
+          "order": 12,
+          "title": "Label",
+          "note": "",
+          "image": "images/label/label-012-stacks.webp",
+          "url": "https://stackoverflow.design/product/components/labels",
+          "labels": {
+            "design_system": [
+              "Stacks"
+            ],
+            "tech": [
+              "Stimulus"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/1lKwaXeZ-vu2INNhq1WYe6FB_QbNAj0uDKbfo1vGg6Y_Z5vyxs.webp"
+        },
+        {
+          "order": 13,
+          "title": "Label",
+          "note": "",
+          "image": "images/label/label-013-thumbprint.webp",
+          "url": "https://thumbprint.design/components/label/react/",
+          "labels": {
+            "design_system": [
+              "Thumbprint"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/EA9Xvhna0t97MnCCvs1YCSotasPniQXnIwIw4THsjEw_Z1VHSFj.webp"
+        },
+        {
+          "order": 14,
+          "title": "Form label",
+          "note": "",
+          "image": "images/label/label-014-west-midlands-network-design-system.webp",
+          "url": "https://designsystem.tfwm.org.uk/components/form-label/",
+          "labels": {
+            "design_system": [
+              "West Midlands Network Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Nunjucks",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/tP8hZ5sfl9iJPNi8hWFzZtV3FQsjayNauxLi6rhn5yM_2lTq99.webp"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

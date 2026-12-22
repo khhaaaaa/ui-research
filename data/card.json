@@ -1,0 +1,1600 @@
+{
+  "topic": "card",
+  "type": "component",
+  "category": "content",
+  "title": "Card",
+  "summary": "A container for content representing a single entity. e.g. a contact, article, or task.",
+  "fetched_at": "2026-12-22",
+  "collections": [
+    {
+      "id": "card",
+      "title": "Card",
+      "source": "component-gallery",
+      "source_url": "https://component.gallery/components/card/",
+      "platform": "web",
+      "summary": "A container for content representing a single entity. e.g. a contact, article, or task.",
+      "attributes": {
+        "emoji": "🃏",
+        "other_names": [
+          "Tile"
+        ],
+        "og_image": "https://component.gallery/open-graph/card.png"
+      },
+      "items": [
+        {
+          "order": 1,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-001-a11y-style-guide.webp",
+          "url": "https://a11y-style-guide.com/style-guide/section-cards.html",
+          "labels": {
+            "design_system": [
+              "A11Y Style Guide"
+            ],
+            "tech": [
+              "jQuery"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Unmaintained",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/y8cgE_hJeYk7kOazTmS8uTMGmRJofGhuQH3W96YnU94_Z2dhvbd.webp"
+        },
+        {
+          "order": 2,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-002-ant-design.webp",
+          "url": "https://ant.design/components/card",
+          "labels": {
+            "design_system": [
+              "Ant Design"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility issues",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/lAbGB4G7ZGNcPSWliZIEkFfcUEnFTkLtdOTcdtVurpk_Zo7QhO.webp"
+        },
+        {
+          "order": 3,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-003-auro.webp",
+          "url": "https://auro.alaskaair.com/components/auro/card",
+          "labels": {
+            "design_system": [
+              "Auro"
+            ],
+            "tech": [
+              "Web Components",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/dzNza94HrGqDwBjgeT4PYlDe4ZBlbObVnqzfwQSmliA_1DP5u0.webp"
+        },
+        {
+          "order": 4,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-004-aurora.webp",
+          "url": "https://design.gccollab.ca/component/cards",
+          "labels": {
+            "design_system": [
+              "Aurora"
+            ],
+            "tech": [
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/jJsvoXv960PTVwYbeDHJlrTIAd9ssfdLngom_1W4dSE_MSdQJ.webp"
+        },
+        {
+          "order": 5,
+          "title": "Content card",
+          "note": "",
+          "image": "images/card/card-005-backpack.webp",
+          "url": "https://www.skyscanner.design/latest/components/content-cards/web-n7qSZpec",
+          "labels": {
+            "design_system": [
+              "Backpack"
+            ],
+            "tech": [
+              "Mobile",
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/94yBPsM4xLMQdj2nU-NBSnwD2jMfyxuMT-hwX74MvE8_uuFAE.webp"
+        },
+        {
+          "order": 6,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-006-base-web.webp",
+          "url": "https://baseweb.design/components/card/",
+          "labels": {
+            "design_system": [
+              "Base Web"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/k2sKGG-L-iEzfeE48tyv7R4NaD-M0iKANcv0HeemQj8_2uR4Ra.webp"
+        },
+        {
+          "order": 7,
+          "title": "Message Card",
+          "note": "",
+          "image": "images/card/card-007-base-web.webp",
+          "url": "https://baseweb.design/components/message-card/",
+          "labels": {
+            "design_system": [
+              "Base Web"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/UonF-FWMuoxxoUWa2Av4OYhht3kWSpFPhVhpa56f0Hk_2jboL1.webp"
+        },
+        {
+          "order": 8,
+          "title": "Cards",
+          "note": "",
+          "image": "images/card/card-008-bbc-global-experience-language.webp",
+          "url": "https://www.bbc.co.uk/gel/guidelines/cards",
+          "labels": {
+            "design_system": [
+              "BBC Global Experience Language"
+            ],
+            "tech": [],
+            "features": [
+              "Accessibility",
+              "Usage guidelines",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/AUCPUKqhbOXsV_PZMZTrkaeU4dzKVXjIq2npQ4dqqO0_ZVUIJQ.webp"
+        },
+        {
+          "order": 9,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-009-blueprint.webp",
+          "url": "https://blueprintjs.com/docs/#core/components/card",
+          "labels": {
+            "design_system": [
+              "Blueprint"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/lMbgRIufiFIlV7a_yXJhNgx-WhUZHJvyOCEXc9pRH7w_Z1oMnJF.webp"
+        },
+        {
+          "order": 10,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-010-bolt-design-system.webp",
+          "url": "https://boltdesignsystem.com/pattern-lab/?p=viewall-components-card",
+          "labels": {
+            "design_system": [
+              "Bolt Design System"
+            ],
+            "tech": [
+              "Sass",
+              "Twig",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/kt2rLvpb_cYh6GzpCPzl4pc44G8P-Z2vJLOaN171N8A_kBcY6.webp"
+        },
+        {
+          "order": 11,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-011-bootstrap.webp",
+          "url": "https://getbootstrap.com/docs/4.3/components/card/",
+          "labels": {
+            "design_system": [
+              "Bootstrap"
+            ],
+            "tech": [
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/KBXM6TJgN6nbYrNa3P5eAmDsSv55xsr9aONL2AA8zFM_1AqyJe.webp"
+        },
+        {
+          "order": 12,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-012-bulma.webp",
+          "url": "https://bulma.io/documentation/components/card/",
+          "labels": {
+            "design_system": [
+              "Bulma"
+            ],
+            "tech": [
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility issues",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/BlGupp9xT6EX8sD2yWyapxoWKaFVP4qXf9CskrezD90_Z211qBG.webp"
+        },
+        {
+          "order": 13,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-013-cedar.webp",
+          "url": "https://cedar.rei.com/components/card",
+          "labels": {
+            "design_system": [
+              "Cedar"
+            ],
+            "tech": [
+              "Vue",
+              "Sass",
+              "CSS Modules"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/bpazNiehgvLVujga-D1qNTOrLAIpEnNkkNKyeeiuhck_Z6DWeo.webp"
+        },
+        {
+          "order": 14,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-014-chakra-ui.webp",
+          "url": "https://chakra-ui.com/docs/components/card",
+          "labels": {
+            "design_system": [
+              "Chakra UI"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/R-U4-ppg_iBeVuRcLLld3lZ1uWt537y-WZoN4SGsa5c_ZCD264.webp"
+        },
+        {
+          "order": 15,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-015-clarity-design-system.webp",
+          "url": "https://clarity.design/documentation/card",
+          "labels": {
+            "design_system": [
+              "Clarity Design System"
+            ],
+            "tech": [
+              "CSS",
+              "Angular",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/_b8mvDPSEIdAg3EA90xcbqG24W74nXN38W5VQNtcpIU_1IgUSX.webp"
+        },
+        {
+          "order": 16,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-016-coral.webp",
+          "url": "https://design.talend.com/?path=/docs/layout-card--docs",
+          "labels": {
+            "design_system": [
+              "Coral"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/2oyX2fXiTnMxTqubhNrdEaqJu4i9y5Q28vX5ogFEG-M_Z1K6oEw.webp"
+        },
+        {
+          "order": 17,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-017-decathlon-design-system.webp",
+          "url": "https://www.decathlon.design/726f8c765/p/88fc2b-card/b/51e109",
+          "labels": {
+            "design_system": [
+              "Decathlon Design System"
+            ],
+            "tech": [
+              "CSS",
+              "React",
+              "Svelte",
+              "Vue",
+              "Web Components"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/3957pGYyIzofqhXmWX0TMbw9SY04a0GGNNDHF25lCnU_20gUhR.webp"
+        },
+        {
+          "order": 18,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-018-dell-design-system.webp",
+          "url": "https://www.delldesignsystem.com/components/card/",
+          "labels": {
+            "design_system": [
+              "Dell Design System"
+            ],
+            "tech": [
+              "Vanilla JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/v2HfYCYGXBLZlRCRGIBUc5KX-6GtNK-DO78dsuPssWo_2f51Kh.webp"
+        },
+        {
+          "order": 19,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-019-duet-design-system.webp",
+          "url": "https://www.duetds.com/components/card/",
+          "labels": {
+            "design_system": [
+              "Duet Design System"
+            ],
+            "tech": [
+              "Angular",
+              "Vue",
+              "React"
+            ],
+            "features": [
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/6Fc34ibQc4ypJDyMpTb-8L1v2l1gMQe3OBO7V7UKP84_25HAnp.webp"
+        },
+        {
+          "order": 20,
+          "title": "Tile",
+          "note": "",
+          "image": "images/card/card-020-ebay-mind-patterns.webp",
+          "url": "https://ebay.gitbook.io/mindpatterns/navigation/tile",
+          "labels": {
+            "design_system": [
+              "eBay MIND Patterns"
+            ],
+            "tech": [],
+            "features": [
+              "Accessibility",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/sws6t49DByOQuaeHLij3SJU5vUYexS-D756cMGIdGsw_ZYJOcE.webp"
+        },
+        {
+          "order": 21,
+          "title": "Item tile",
+          "note": "",
+          "image": "images/card/card-021-ebay-playbook.webp",
+          "url": "https://playbook.ebay.com/design-system/components/item-tile",
+          "labels": {
+            "design_system": [
+              "eBay Playbook"
+            ],
+            "tech": [
+              "HTML",
+              "React"
+            ],
+            "features": [
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/ixXMdyz9Lyp4LSoMx6HVvu1n0RRIP1a-sLA1YnlFOzw_Z1HYPxh.webp"
+        },
+        {
+          "order": 22,
+          "title": "Panel",
+          "note": "",
+          "image": "images/card/card-022-elastic-ui-framework.webp",
+          "url": "https://eui.elastic.co/docs/components/containers/panel/",
+          "labels": {
+            "design_system": [
+              "Elastic UI framework"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/YCy_sozk9IrfBnpkDfZeCyfb6pUEM2TzcfEsYQ-Redg_1QJLsC.webp"
+        },
+        {
+          "order": 23,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-023-elastic-ui-framework.webp",
+          "url": "https://eui.elastic.co/docs/components/containers/card/",
+          "labels": {
+            "design_system": [
+              "Elastic UI framework"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/oy6Gt0GWCvOgJqf8-p49ET-tDUYDQW3PPE2JgEDtt48_25OsWd.webp"
+        },
+        {
+          "order": 24,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-024-elisa-design-system.webp",
+          "url": "https://designsystem.elisa.fi/9b207b2c3/p/850b09-card",
+          "labels": {
+            "design_system": [
+              "Elisa Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/7FGeA2MANX_JYFDFyVhACFqKEAYaBFKlzzEaMFj0r_c_Z23kN6u.webp"
+        },
+        {
+          "order": 25,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-025-flowbite.webp",
+          "url": "https://flowbite.com/docs/components/card/",
+          "labels": {
+            "design_system": [
+              "Flowbite"
+            ],
+            "tech": [
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Open source",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/YI8Hk4gu9TTDyuxgZFLRXTozzz1uxwesDTceBVVqRS4_Z1hfQP5.webp"
+        },
+        {
+          "order": 26,
+          "title": "DocumentCard",
+          "note": "",
+          "image": "images/card/card-026-fluent-ui.webp",
+          "url": "https://developer.microsoft.com/en-us/fluentui#/controls/web/documentcard",
+          "labels": {
+            "design_system": [
+              "Fluent UI"
+            ],
+            "tech": [
+              "React",
+              "Web Components",
+              "Mobile"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Zxo4lSdfx97RES9ezgcuq6yy_W9OgZ_65sYufD9zg1k_ZP74mM.webp"
+        },
+        {
+          "order": 27,
+          "title": "Asset card",
+          "note": "",
+          "image": "images/card/card-027-forma-36.webp",
+          "url": "https://f36.contentful.com/components/asset-card",
+          "labels": {
+            "design_system": [
+              "Forma 36"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/uvyY4ofDBXdVbRbVlUryNWkRkirWdFKIeF1ETdFdtLo_23uMhW.webp"
+        },
+        {
+          "order": 28,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-028-forma-36.webp",
+          "url": "https://f36.contentful.com/components/card",
+          "labels": {
+            "design_system": [
+              "Forma 36"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/lSLCRTa1HjX8VAUJxbYgMzGE2AhIhqHIIUkMnpLbpug_Z22Vq9k.webp"
+        },
+        {
+          "order": 29,
+          "title": "Entry card",
+          "note": "",
+          "image": "images/card/card-029-forma-36.webp",
+          "url": "https://f36.contentful.com/components/entry-card",
+          "labels": {
+            "design_system": [
+              "Forma 36"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/wMJ1XT2nhEIDQQttXNdnFUlpH5W03myGjWWI5Dig7I8_vBcdS.webp"
+        },
+        {
+          "order": 30,
+          "title": "ActivationCard",
+          "note": "",
+          "image": "images/card/card-030-gestalt.webp",
+          "url": "https://gestalt.pinterest.systems/web/activationcard",
+          "labels": {
+            "design_system": [
+              "Gestalt"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/vtogbCjL3xrWrJArWi5m-XUycF2bGzauPrWz407k-2A_ZwplJs.webp"
+        },
+        {
+          "order": 31,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-031-giffgaff-design-system.webp",
+          "url": "https://www.giffgaff.design/components/for-web/cards/",
+          "labels": {
+            "design_system": [
+              "giffgaff design system"
+            ],
+            "tech": [],
+            "features": [
+              "Usage guidelines",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/U_oknGzJhm6vAmF5MNMMUBOZyK0UiJnmKIccjxBbz3U_1LttTg.webp"
+        },
+        {
+          "order": 32,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-032-gold-design-system.webp",
+          "url": "https://gold.designsystemau.org/components/card/",
+          "labels": {
+            "design_system": [
+              "GOLD Design System"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/0gAosR8x4Cv5DnaG3mfLuHQP2WvLPy3P5jFdDX1iI6A_1lTWRS.webp"
+        },
+        {
+          "order": 33,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-033-green-design-system.webp",
+          "url": "https://seb.io/component/card",
+          "labels": {
+            "design_system": [
+              "Green Design System"
+            ],
+            "tech": [
+              "React",
+              "Angular",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/xh-sYu5utVFGgIueRjWfViv-6Q9uHuKx3u-pEnNbB5w_ZIi0n3.webp"
+        },
+        {
+          "order": 34,
+          "title": "Segmented card",
+          "note": "",
+          "image": "images/card/card-034-green-design-system.webp",
+          "url": "https://seb.io/component/segmented-card",
+          "labels": {
+            "design_system": [
+              "Green Design System"
+            ],
+            "tech": [
+              "React",
+              "Angular",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/0MNhBZAhfHF0Ivs_FuQSG0IN7AY2Cdei5745GFKXZ_w_6Ppme.webp"
+        },
+        {
+          "order": 35,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-035-helios.webp",
+          "url": "https://helios.hashicorp.design/components/card",
+          "labels": {
+            "design_system": [
+              "Helios"
+            ],
+            "tech": [
+              "Ember",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Y9uuFEtvRORWtKHYkG0KvpkyzG2_-m2PBJXGpVyvAfQ_ZEyC4z.webp"
+        },
+        {
+          "order": 36,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-036-helsinki-design-system.webp",
+          "url": "https://hds.hel.fi/components/card",
+          "labels": {
+            "design_system": [
+              "Helsinki Design System"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/bL62mzX8vSxtCHrr1ZxVDfr9csZDMcZX1RQ-YKi4hr8_Z1w0Abw.webp"
+        },
+        {
+          "order": 37,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-037-heroui.webp",
+          "url": "https://www.heroui.com/docs/components/card",
+          "labels": {
+            "design_system": [
+              "HeroUI"
+            ],
+            "tech": [
+              "React",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/GGv_nwlp9pNy6IoMZXmYWVdFohem_aG3T1Kql0Ef8Dc_9EOeA.webp"
+        },
+        {
+          "order": 38,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-038-inclusive-components.webp",
+          "url": "https://inclusive-components.design/cards/",
+          "labels": {
+            "design_system": [
+              "Inclusive Components"
+            ],
+            "tech": [],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/NjEnXorMo3VvCFFfUsenNCNriDsYxXi5v3j3VgIw0YM_1cGrbn.webp"
+        },
+        {
+          "order": 39,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-039-j-kul-designsystem.webp",
+          "url": "https://jokul.fremtind.no/komponenter/card",
+          "labels": {
+            "design_system": [
+              "Jøkul Designsystem"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/dyDcOEm40pxBofnlabZzyn83yTFmHh3dYErzduAROeY_1XnI7L.webp"
+        },
+        {
+          "order": 40,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-040-lightning-design-system.webp",
+          "url": "https://www.lightningdesignsystem.com/components/cards/",
+          "labels": {
+            "design_system": [
+              "Lightning Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/fugXkSOLylum4PVoDPVtfN5IVtPTcqyRRb1K9D-glYw_YpPWT.webp"
+        },
+        {
+          "order": 41,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-041-material-design.webp",
+          "url": "https://m3.material.io/components/cards/overview",
+          "labels": {
+            "design_system": [
+              "Material Design"
+            ],
+            "tech": [
+              "Mobile",
+              "Web Components",
+              "Sass"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Open source",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/dtX6SIf84qf7zMinpSEhhfKJBjwn635h1wlj1gJH6gA_Z2skpmM.webp"
+        },
+        {
+          "order": 42,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-042-morningstar-product-system.webp",
+          "url": "https://design.morningstar.com/systems/product/components/card",
+          "labels": {
+            "design_system": [
+              "Morningstar Product System"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/-uDBbTkvlvJuHKv27ER0MzieekB8RVjBj_N8dLs00Pg_Z2n7P0S.webp"
+        },
+        {
+          "order": 43,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-043-mozilla-protocol.webp",
+          "url": "https://protocol.mozilla.org/components/detail/card--overview.html",
+          "labels": {
+            "design_system": [
+              "Mozilla Protocol"
+            ],
+            "tech": [
+              "Handlebars",
+              "Sass"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/IXusw-1UY44yldMDfIvP7MFkoEc5ohfHC8F8q7INEa0_1Mc6vF.webp"
+        },
+        {
+          "order": 44,
+          "title": "Tile",
+          "note": "",
+          "image": "images/card/card-044-nessie.webp",
+          "url": "https://design.ns.nl/4a05a30ad/p/26b3c4-tile",
+          "labels": {
+            "design_system": [
+              "Nessie"
+            ],
+            "tech": [
+              "Web Components",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Kb9rWBxaACcCIbTRrYBLav0_6fRFpp3gHCh5c28rmIc_IhnPu.webp"
+        },
+        {
+          "order": 45,
+          "title": "Tile Product",
+          "note": "",
+          "image": "images/card/card-045-nessie.webp",
+          "url": "https://design.ns.nl/4a05a30ad/p/198731-tile-product",
+          "labels": {
+            "design_system": [
+              "Nessie"
+            ],
+            "tech": [
+              "Web Components",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/CsPwWuOiMbP3DRTOovDP-sqFV2mWCSRtBCrHyueuojQ_ZTtHRS.webp"
+        },
+        {
+          "order": 46,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-046-newskit.webp",
+          "url": "https://www.newskit.co.uk/components/card/",
+          "labels": {
+            "design_system": [
+              "NewsKit"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/s-e2fx_czeJNUhEkWXusH_6dFjaHBqhtJ4-eOE9EmPU_Z1Y93Cb.webp"
+        },
+        {
+          "order": 47,
+          "title": "Card Composable",
+          "note": "",
+          "image": "images/card/card-047-newskit.webp",
+          "url": "https://www.newskit.co.uk/components/card-composable/",
+          "labels": {
+            "design_system": [
+              "NewsKit"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/zC5vknNu1FBtWev-erMGEyQ4GiGBhaDRqQAF2vxCh04_Z2lC4Xr.webp"
+        },
+        {
+          "order": 48,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-048-nhs-digital-service-manual.webp",
+          "url": "https://service-manual.nhs.uk/design-system/components/card",
+          "labels": {
+            "design_system": [
+              "NHS Digital service manual"
+            ],
+            "tech": [
+              "Nunjucks"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Research",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/ek8rojVNF2R6Km0D9IeDFqnw24Mw3bpJ5dlFHKjm6gA_1Lta76.webp"
+        },
+        {
+          "order": 49,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-049-nord-design-system.webp",
+          "url": "https://nordhealth.design/components/card/",
+          "labels": {
+            "design_system": [
+              "Nord Design System"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/BIHOp4heJef4lCB633uEjJ2_vPMwWSAnoWmN-gjV9-8_16aek9.webp"
+        },
+        {
+          "order": 50,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-050-nucleus-design-system.webp",
+          "url": "https://britishgas.design/docs/components/ns-card",
+          "labels": {
+            "design_system": [
+              "Nucleus Design System"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/4dUaTHSNNUb6PiaY0EOh5kP8Mc0c8sTouQuUFNJv6BQ_Z26qxJ2.webp"
+        },
+        {
+          "order": 51,
+          "title": "Product card",
+          "note": "",
+          "image": "images/card/card-051-nucleus-design-system.webp",
+          "url": "https://britishgas.design/docs/components/ns-product-card",
+          "labels": {
+            "design_system": [
+              "Nucleus Design System"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/BOyYL94CMsjPpOI0hAUI7WrmP9JQ1iPSRjimYH9Ejx8_Z2IX2D.webp"
+        },
+        {
+          "order": 52,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-052-ons-design-system.webp",
+          "url": "https://ons-design-system.netlify.app/components/card/",
+          "labels": {
+            "design_system": [
+              "ONS Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Nunjucks",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/oOYCkh0lviz4Wmo0kMw_KzZN-jS0ym14ZrHMfdJHKKU_Z2fObg.webp"
+        },
+        {
+          "order": 53,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-053-ontario-design-system.webp",
+          "url": "https://designsystem.ontario.ca/components/detail/cards.html",
+          "labels": {
+            "design_system": [
+              "Ontario Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/uhQrl25EmlideRKUf89yJ76kBCs020qSsZdoa-LwBsQ_Z1iHXjq.webp"
+        },
+        {
+          "order": 54,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-054-pajamas.webp",
+          "url": "https://design.gitlab.com/components/card",
+          "labels": {
+            "design_system": [
+              "Pajamas"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/islAnspU3sssHdxe5MgdCv3WRXokoNIpHiTF7OhGQZE_SAVCA.webp"
+        },
+        {
+          "order": 55,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-055-paste.webp",
+          "url": "https://paste.twilio.design/components/card",
+          "labels": {
+            "design_system": [
+              "Paste"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Tone of voice",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/TAN26tPnkSWjKiCI03sJWuBMlWSkP-C_sA-QpLPAftU_Z2pTYYC.webp"
+        },
+        {
+          "order": 56,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-056-patternfly.webp",
+          "url": "https://www.patternfly.org/components/card",
+          "labels": {
+            "design_system": [
+              "PatternFly"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Tone of voice",
+              "Open source",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/AwR9kSswVnTH8ybLZtfpegwwDrebEdpQ9I9PFg0iSiU_Z13wvAx.webp"
+        },
+        {
+          "order": 57,
+          "title": "Image card",
+          "note": "",
+          "image": "images/card/card-057-pharos.webp",
+          "url": "https://pharos.jstor.org/components/image-card",
+          "labels": {
+            "design_system": [
+              "Pharos"
+            ],
+            "tech": [
+              "Web Components",
+              "Sass"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Open source",
+              "Code examples",
+              "Accessibility",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/5ygtcpGO4Q4ZpmT1xlPagVerg0_DqVaHcPr0KxC7OYM_UX0rO.webp"
+        },
+        {
+          "order": 58,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-058-quasar-framework.webp",
+          "url": "https://quasar.dev/vue-components/card",
+          "labels": {
+            "design_system": [
+              "Quasar Framework"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Accessibility issues",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/5e1WN5LIzElntsCX55w8tVeCgVhWpxKD_d-NyNThbn4_Z1HeK9s.webp"
+        },
+        {
+          "order": 59,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-059-red-hat-design-system.webp",
+          "url": "https://ux.redhat.com/elements/card/",
+          "labels": {
+            "design_system": [
+              "Red Hat design system"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/7Xjd4E2vPAy5Cwkyv-lP1y76g75D0p68g3DVXwDJMUI_1JyWJw.webp"
+        },
+        {
+          "order": 60,
+          "title": "Tile",
+          "note": "",
+          "image": "images/card/card-060-red-hat-design-system.webp",
+          "url": "https://ux.redhat.com/elements/tile/",
+          "labels": {
+            "design_system": [
+              "Red Hat design system"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/xenyMmMPMd3OQm-982H_oGMaPdvjGkI_3u4XRTYfcEM_Z20cJuN.webp"
+        },
+        {
+          "order": 61,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-061-seek-style-guide.webp",
+          "url": "https://seek-oss.github.io/seek-style-guide/card",
+          "labels": {
+            "design_system": [
+              "Seek style guide"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/U7Nyyfs4En34ROkHb1EQQOy6K06ryTXNWN5QleLDF1o_Zp4pB3.webp"
+        },
+        {
+          "order": 62,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-062-shadcn-ui.webp",
+          "url": "https://ui.shadcn.com/docs/components/card",
+          "labels": {
+            "design_system": [
+              "shadcn/ui"
+            ],
+            "tech": [
+              "React",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/2IqkzdZJ9hBmyb_xiXrTeG8qvbPUqcPcK8vrqNQ_9SM_ZgzmY6.webp"
+        },
+        {
+          "order": 63,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-063-shoelace.webp",
+          "url": "https://shoelace.style/components/card",
+          "labels": {
+            "design_system": [
+              "Shoelace"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/IG7DBj89MNLF9vbKTrIsFBlK8NLGTtDQLEFERbhbBhc_Z2fJVzz.webp"
+        },
+        {
+          "order": 64,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-064-spectrum.webp",
+          "url": "https://spectrum.adobe.com/page/cards/",
+          "labels": {
+            "design_system": [
+              "Spectrum"
+            ],
+            "tech": [
+              "CSS",
+              "Web Components",
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/0CPeFR7-xrIkyKz88Yi3ZKgh_dmZs9ijGS-VXLHBOK8_1XRuqH.webp"
+        },
+        {
+          "order": 65,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-065-stacks.webp",
+          "url": "https://stackoverflow.design/product/components/cards",
+          "labels": {
+            "design_system": [
+              "Stacks"
+            ],
+            "tech": [
+              "Stimulus"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/NtgwL6v53LkJVulb2nflAywmfw23GZgs7KXPwKK6Cac_1v3Bv1.webp"
+        },
+        {
+          "order": 66,
+          "title": "Service Card",
+          "note": "",
+          "image": "images/card/card-066-thumbprint.webp",
+          "url": "https://thumbprint.design/components/service-card/usage/",
+          "labels": {
+            "design_system": [
+              "Thumbprint"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/NxVJpWfc6Xr9T2hP0n5JwJBn7146WagP6X7d30crhhY_ZR0sAL.webp"
+        },
+        {
+          "order": 67,
+          "title": "Content card",
+          "note": "",
+          "image": "images/card/card-067-visa-product-design-system.webp",
+          "url": "https://design.visa.com/components/content-card/",
+          "labels": {
+            "design_system": [
+              "Visa Product Design System"
+            ],
+            "tech": [
+              "Angular",
+              "React",
+              "CSS",
+              "Mobile"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/9O8OClnwEVQ2i5HVFa9e27O9OkMxK1bzCgcCGrPNu0U_qHbqb.webp"
+        },
+        {
+          "order": 68,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-068-w3c-design-system.webp",
+          "url": "https://design-system.w3.org/components/cards.html",
+          "labels": {
+            "design_system": [
+              "W3C design system"
+            ],
+            "tech": [
+              "Sass",
+              "Vanilla JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/HxXYQdU_ZEuMA4oC7iKzNRZo2jQ7ln2xa2jBHku3iSw_Z2mhIov.webp"
+        },
+        {
+          "order": 69,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-069-wanda.webp",
+          "url": "https://design.wonderflow.ai/get-started/components/layouts/card",
+          "labels": {
+            "design_system": [
+              "Wanda"
+            ],
+            "tech": [
+              "React",
+              "CSS Modules"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/KSjy16nyHdYMMrWEd3R_OY2uRpSGK0LqYOSS1_qT1-I_Z1phzOs.webp"
+        },
+        {
+          "order": 70,
+          "title": "Product card",
+          "note": "",
+          "image": "images/card/card-070-wanda.webp",
+          "url": "https://design.wonderflow.ai/get-started/components/layouts/product-card",
+          "labels": {
+            "design_system": [
+              "Wanda"
+            ],
+            "tech": [
+              "React",
+              "CSS Modules"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/B9oqOtWPHfKdKBOc1qODDaaicRB9zo-5vC-onLkaxbQ_7h3KT.webp"
+        },
+        {
+          "order": 71,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-071-web-awesome.webp",
+          "url": "https://webawesome.com/docs/components/card/",
+          "labels": {
+            "design_system": [
+              "Web Awesome"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Open source",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/k0SYLA35r_FHjY_omiCnR77ja1D9pPscBlkT6VRH-Mw_Z1T2O2c.webp"
+        },
+        {
+          "order": 72,
+          "title": "Content card",
+          "note": "",
+          "image": "images/card/card-072-west-midlands-network-design-system.webp",
+          "url": "https://designsystem.tfwm.org.uk/components/content-card/",
+          "labels": {
+            "design_system": [
+              "West Midlands Network Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Nunjucks",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/vJkem1xwTTbeQ43UmmVDzdnp1z3cEDt82cRWR-HsFrc_Z1S7Pos.webp"
+        },
+        {
+          "order": 73,
+          "title": "Card",
+          "note": "",
+          "image": "images/card/card-073-workday-canvas-design-system.webp",
+          "url": "https://canvas.workday.com/components/containers/card",
+          "labels": {
+            "design_system": [
+              "Workday Canvas Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Accessibility",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/ii1dxMBDIDzrdmMlOSUajXqB-Jmag-dkbe72jo_n2e0_Z1yJXJN.webp"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

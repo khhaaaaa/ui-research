@@ -1,0 +1,1689 @@
+{
+  "topic": "modal",
+  "type": "component",
+  "category": "overlays",
+  "title": "Modal",
+  "summary": "A modal is an interface element that appears over other content. It requires an interaction from the user before they can return to whatever is underneath.",
+  "fetched_at": "2026-12-22",
+  "collections": [
+    {
+      "id": "modal",
+      "title": "Modal",
+      "source": "component-gallery",
+      "source_url": "https://component.gallery/components/modal/",
+      "platform": "web",
+      "summary": "A modal is an interface element that appears over other content. It requires an interaction from the user before they can return to whatever is underneath.",
+      "attributes": {
+        "emoji": "🪟",
+        "other_names": [
+          "Dialog",
+          "Popup",
+          "Modal window"
+        ],
+        "og_image": "https://component.gallery/open-graph/modal.png"
+      },
+      "items": [
+        {
+          "order": 1,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-001-ant-design.webp",
+          "url": "https://ant.design/components/modal",
+          "labels": {
+            "design_system": [
+              "Ant Design"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility issues",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/u26RqG3Byotk6AA8V2WCMwiPpgIBFNdo0mXs0XZMz_M_ZEjEwq.webp"
+        },
+        {
+          "order": 2,
+          "title": "Dialog",
+          "note": "",
+          "image": "images/modal/modal-002-ariakit.webp",
+          "url": "https://ariakit.org/components/dialog",
+          "labels": {
+            "design_system": [
+              "Ariakit"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Open source",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/1oGT-vo49QB5zWlv9sihpUvw7PiyyUluJ3Zd8omgmDE_Z14Ni5p.webp"
+        },
+        {
+          "order": 3,
+          "title": "Modal dialog",
+          "note": "",
+          "image": "images/modal/modal-003-atlassian-design-system.webp",
+          "url": "https://atlassian.design/components/modal-dialog/examples",
+          "labels": {
+            "design_system": [
+              "Atlassian Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/YM69hZrGIAi4Kkhjd4ceA4xYSz7ezhkGeDY9_b9naqg_1oUBdL.webp"
+        },
+        {
+          "order": 4,
+          "title": "Dialog",
+          "note": "",
+          "image": "images/modal/modal-004-backpack.webp",
+          "url": "https://www.skyscanner.design/latest/components/dialog/android-UEZUoZUT",
+          "labels": {
+            "design_system": [
+              "Backpack"
+            ],
+            "tech": [
+              "Mobile",
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/cuc8ree_5MRCtgmXhrmNQzH2XmhrjQX9oigFpojDTZ8_ZjU58E.webp"
+        },
+        {
+          "order": 5,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-005-backpack.webp",
+          "url": "https://www.skyscanner.design/latest/components/modal/web-T4Oa73RC",
+          "labels": {
+            "design_system": [
+              "Backpack"
+            ],
+            "tech": [
+              "Mobile",
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/upF2XumWkBFr14LFT1JnPVUZQwxTSyOkDk7cjjJn_bU_1wWbK2.webp"
+        },
+        {
+          "order": 6,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-006-base-web.webp",
+          "url": "https://baseweb.design/components/modal/",
+          "labels": {
+            "design_system": [
+              "Base Web"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/b9Va9z23yKY-pCZuuW0Nz-3YQ1fX_UhBU4OoBZdJxfY_97Vs8.webp"
+        },
+        {
+          "order": 7,
+          "title": "Alert",
+          "note": "",
+          "image": "images/modal/modal-007-blueprint.webp",
+          "url": "https://blueprintjs.com/docs/#core/components/alert",
+          "labels": {
+            "design_system": [
+              "Blueprint"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/OU5NlfHitMe5357Od5fJBR3kor6iAYj4eHfBkhyU0sc_4N1Yg.webp"
+        },
+        {
+          "order": 8,
+          "title": "Dialog",
+          "note": "",
+          "image": "images/modal/modal-008-blueprint.webp",
+          "url": "https://blueprintjs.com/docs/#core/components/dialog",
+          "labels": {
+            "design_system": [
+              "Blueprint"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/yv4gSk5gLg2nSZxEtDuNJ_2M6LpPUcod5vd6P-BHep4_10t2Q0.webp"
+        },
+        {
+          "order": 9,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-009-bolt-design-system.webp",
+          "url": "https://boltdesignsystem.com/pattern-lab/?p=viewall-components-modal",
+          "labels": {
+            "design_system": [
+              "Bolt Design System"
+            ],
+            "tech": [
+              "Sass",
+              "Twig",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/EKv_XOtj3Gj_2O7bIzPtwP07swFUsB9Gngi6Q0zmwYQ_ZGLUsO.webp"
+        },
+        {
+          "order": 10,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-010-bootstrap.webp",
+          "url": "https://getbootstrap.com/docs/4.3/components/modal/",
+          "labels": {
+            "design_system": [
+              "Bootstrap"
+            ],
+            "tech": [
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Lic29WFo-i10R0_Ch1jWfvx1bwFy-nSdCmHC_sHlNWI_ZKw4uX.webp"
+        },
+        {
+          "order": 11,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-011-bulma.webp",
+          "url": "https://bulma.io/documentation/components/modal/",
+          "labels": {
+            "design_system": [
+              "Bulma"
+            ],
+            "tech": [
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility issues",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/YlygXxgVKeKnYFTBQ8AOXW8MhjkXJ_QR0Pa5jNkAPRc_Z27s8Dx.webp"
+        },
+        {
+          "order": 12,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-012-carbon-design-system.webp",
+          "url": "https://carbondesignsystem.com/components/modal/usage/",
+          "labels": {
+            "design_system": [
+              "Carbon Design System"
+            ],
+            "tech": [
+              "React",
+              "Vanilla JS",
+              "Angular",
+              "Vue",
+              "Svelte",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/_xsIsFX7HZec6hr_FOd1PficAfVk1qFyBwkCMFF7Vwc_spI5I.webp"
+        },
+        {
+          "order": 13,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-013-cauldron.webp",
+          "url": "https://cauldron.dequelabs.com/components/Modal",
+          "labels": {
+            "design_system": [
+              "Cauldron"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/S2WDBE71MSQjPTy9RpfUYheSxvdhtOnHWbeS9FAYqSw_Zyjjkc.webp"
+        },
+        {
+          "order": 14,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-014-cedar.webp",
+          "url": "https://cedar.rei.com/components/modal",
+          "labels": {
+            "design_system": [
+              "Cedar"
+            ],
+            "tech": [
+              "Vue",
+              "Sass",
+              "CSS Modules"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/I5aj1oLvgIzIbmtWwSgNQFbnuNBhE8zVX0VuRO1SVcI_Z1jDrLN.webp"
+        },
+        {
+          "order": 15,
+          "title": "Dialog",
+          "note": "",
+          "image": "images/modal/modal-015-chakra-ui.webp",
+          "url": "https://chakra-ui.com/docs/components/dialog",
+          "labels": {
+            "design_system": [
+              "Chakra UI"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/DuMgIZrVvngXiYYSsEJDfPq9NdD5kZwrpKSqZiRELfk_Z11RK6K.webp"
+        },
+        {
+          "order": 16,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-016-clarity-design-system.webp",
+          "url": "https://clarity.design/documentation/modal",
+          "labels": {
+            "design_system": [
+              "Clarity Design System"
+            ],
+            "tech": [
+              "CSS",
+              "Angular",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/uIsQ-vUw9muIEVtZ8vAGoF2NnCqhHPgvMKxyuLnKPFM_Z1M5osH.webp"
+        },
+        {
+          "order": 17,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-017-coral.webp",
+          "url": "https://design.talend.com/?path=/docs/layout-modal--docs",
+          "labels": {
+            "design_system": [
+              "Coral"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/HwAY0mYL2TTDEvTljjdxF6GGu9FMjlOKditCoM8uksU_Z2tF0vO.webp"
+        },
+        {
+          "order": 18,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-018-crayons.webp",
+          "url": "https://crayons.freshworks.com/components/core/modal/",
+          "labels": {
+            "design_system": [
+              "Crayons"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/5Yjvvcpqh5r-9CCgMlS9HddEraThD0IUXgwCarMTROk_gl5KL.webp"
+        },
+        {
+          "order": 19,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-019-decathlon-design-system.webp",
+          "url": "https://www.decathlon.design/726f8c765/p/9596dd-modal/b/08a8f6",
+          "labels": {
+            "design_system": [
+              "Decathlon Design System"
+            ],
+            "tech": [
+              "CSS",
+              "React",
+              "Svelte",
+              "Vue",
+              "Web Components"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/6l9dLsz1V8eAJ4htNep6TWJT8kG3MpeEXnhX93X5Ybs_Z1dRcCy.webp"
+        },
+        {
+          "order": 20,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-020-dell-design-system.webp",
+          "url": "https://www.delldesignsystem.com/components/modal/",
+          "labels": {
+            "design_system": [
+              "Dell Design System"
+            ],
+            "tech": [
+              "Vanilla JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/nHwmIq9ivgVTUQD5zB9hriROL6HHTuZ1O-NriUCRfVc_1VgaNa.webp"
+        },
+        {
+          "order": 21,
+          "title": "Alert Dialog",
+          "note": "",
+          "image": null,
+          "url": "https://ebay.gitbook.io/mindpatterns/messaging/alert-dialog",
+          "labels": {
+            "design_system": [
+              "eBay MIND Patterns"
+            ],
+            "tech": [],
+            "features": [
+              "Accessibility",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": null
+        },
+        {
+          "order": 22,
+          "title": "Confirm Dialog",
+          "note": "",
+          "image": "images/modal/modal-022-ebay-mind-patterns.webp",
+          "url": "https://ebay.gitbook.io/mindpatterns/messaging/confirm-dialog",
+          "labels": {
+            "design_system": [
+              "eBay MIND Patterns"
+            ],
+            "tech": [],
+            "features": [
+              "Accessibility",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/SA04tg7KXl8gNL9Jd_NL81fz6k2MIIUxQwMkkq7xXL4_ZIIlEL.webp"
+        },
+        {
+          "order": 23,
+          "title": "Dialog",
+          "note": "",
+          "image": "images/modal/modal-023-ebay-mind-patterns.webp",
+          "url": "https://ebay.gitbook.io/mindpatterns/disclosure/dialog",
+          "labels": {
+            "design_system": [
+              "eBay MIND Patterns"
+            ],
+            "tech": [],
+            "features": [
+              "Accessibility",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/1lS2M8Op0RJ-InMjc7Zk2w76d_Ngt8fWDzDdWMog0aI_lxT3C.webp"
+        },
+        {
+          "order": 24,
+          "title": "Input Dialog",
+          "note": "",
+          "image": "images/modal/modal-024-ebay-mind-patterns.webp",
+          "url": "https://ebay.gitbook.io/mindpatterns/disclosure/prompt-dialog",
+          "labels": {
+            "design_system": [
+              "eBay MIND Patterns"
+            ],
+            "tech": [],
+            "features": [
+              "Accessibility",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/D_awPgUHRBFKYqf6WgYTb3RNKc6mtmKihA0-kLlzO9o_1xc5ga.webp"
+        },
+        {
+          "order": 25,
+          "title": "Dialog",
+          "note": "",
+          "image": "images/modal/modal-025-ebay-playbook.webp",
+          "url": "https://playbook.ebay.com/design-system/components/dialog",
+          "labels": {
+            "design_system": [
+              "eBay Playbook"
+            ],
+            "tech": [
+              "HTML",
+              "React"
+            ],
+            "features": [
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/oMbjF-f43g3EEdHroN4Mj6E0lwY-wx-p0tS3PNF_lcI_iycvU.webp"
+        },
+        {
+          "order": 26,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-026-elastic-ui-framework.webp",
+          "url": "https://eui.elastic.co/docs/containers/modal/",
+          "labels": {
+            "design_system": [
+              "Elastic UI framework"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/53L4K-dAIXbsUpdVZStcmrWx_n7w5vx9SQ_ZsZHfjH4_Z1rhbS1.webp"
+        },
+        {
+          "order": 27,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-027-elisa-design-system.webp",
+          "url": "https://designsystem.elisa.fi/9b207b2c3/p/25ad63-modal",
+          "labels": {
+            "design_system": [
+              "Elisa Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/nhHcHuHURCSJLNNFQpm66UIFr8FhCVVsasAaYUyppqA_Zvlyep.webp"
+        },
+        {
+          "order": 28,
+          "title": "Dialog",
+          "note": "",
+          "image": "images/modal/modal-028-evergreen.webp",
+          "url": "https://evergreen.segment.com/components/dialog",
+          "labels": {
+            "design_system": [
+              "Evergreen"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/zkzhHn3YjNeX-dW7mNPKwOIj8daiok1F60-r0QWOilw_2hzclR.webp"
+        },
+        {
+          "order": 29,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-029-flowbite.webp",
+          "url": "https://flowbite.com/docs/components/modal/",
+          "labels": {
+            "design_system": [
+              "Flowbite"
+            ],
+            "tech": [
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Open source",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/ptcSYg_F0xXsIdBLOnkmOz6Uo6MiZqxxIhJ3qU0mFVk_110IHJ.webp"
+        },
+        {
+          "order": 30,
+          "title": "Dialog",
+          "note": "",
+          "image": "images/modal/modal-030-fluent-ui.webp",
+          "url": "https://developer.microsoft.com/en-us/fluentui#/controls/web/dialog",
+          "labels": {
+            "design_system": [
+              "Fluent UI"
+            ],
+            "tech": [
+              "React",
+              "Web Components",
+              "Mobile"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/cA2MJUs3U9-WIK_Ruhsk8LJl7nKRk8isfWI8t1s73gE_t5YEp.webp"
+        },
+        {
+          "order": 31,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-031-fluent-ui.webp",
+          "url": "https://developer.microsoft.com/en-us/fluentui#/controls/web/modal",
+          "labels": {
+            "design_system": [
+              "Fluent UI"
+            ],
+            "tech": [
+              "React",
+              "Web Components",
+              "Mobile"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/RGRAeeH_v2r38WIhchRzZKqmf2FvIeFBiBw2SSp2BoM_1aw4dL.webp"
+        },
+        {
+          "order": 32,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-032-forma-36.webp",
+          "url": "https://f36.contentful.com/components/modal",
+          "labels": {
+            "design_system": [
+              "Forma 36"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/my9_vc6PwVSGgbBxDCztDOE4fp4s8N6XiGAdFFv5l-o_2jCK9e.webp"
+        },
+        {
+          "order": 33,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-033-geist-design-system.webp",
+          "url": "https://vercel.com/geist/modal",
+          "labels": {
+            "design_system": [
+              "Geist Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/-WQCDPhkos2rygXTW409D0yanHRKyupEHhBLxSvBq0s_Z27NOf5.webp"
+        },
+        {
+          "order": 34,
+          "title": "Dialog",
+          "note": "",
+          "image": "images/modal/modal-034-generic-components.webp",
+          "url": "https://genericcomponents.netlify.app/generic-dialog/demo/index.html",
+          "labels": {
+            "design_system": [
+              "generic-components"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/TnESLFn6Soadk6dRiUtwi8efjWtE8oJ4JBwi-cPbVRk_Z2sTHnS.webp"
+        },
+        {
+          "order": 35,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-035-gestalt.webp",
+          "url": "https://gestalt.pinterest.systems/web/modal",
+          "labels": {
+            "design_system": [
+              "Gestalt"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/YTkut4xykKASIqHp4SQNEYsne3tpo-4ZDyAvTjJFUkA_3yhRG.webp"
+        },
+        {
+          "order": 36,
+          "title": "ModalAlert",
+          "note": "",
+          "image": "images/modal/modal-036-gestalt.webp",
+          "url": "https://gestalt.pinterest.systems/web/modalalert",
+          "labels": {
+            "design_system": [
+              "Gestalt"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/I2fABolmZGMHDh-uw2ApSzTSN2E_dqQRJD8_mYRjPzo_Z21SVKK.webp"
+        },
+        {
+          "order": 37,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-037-giffgaff-design-system.webp",
+          "url": "https://www.giffgaff.design/components/for-web/modal/",
+          "labels": {
+            "design_system": [
+              "giffgaff design system"
+            ],
+            "tech": [],
+            "features": [
+              "Usage guidelines",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/w8BTbnl4mCfWR07KBv0H5jKG_Rus1kdDaN-yjsDIano_O2HE1.webp"
+        },
+        {
+          "order": 38,
+          "title": "Dialog",
+          "note": "",
+          "image": null,
+          "url": "https://seb.io/component/dialog",
+          "labels": {
+            "design_system": [
+              "Green Design System"
+            ],
+            "tech": [
+              "React",
+              "Angular",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": null
+        },
+        {
+          "order": 39,
+          "title": "Dialog",
+          "note": "",
+          "image": "images/modal/modal-039-headless-ui.webp",
+          "url": "https://headlessui.com/react/dialog",
+          "labels": {
+            "design_system": [
+              "Headless UI"
+            ],
+            "tech": [
+              "React",
+              "Vue"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/bd87qD1mCoVSQg1cQQHQqIP9nHSTPDLGVNQckd_VVPU_1SW1Wy.webp"
+        },
+        {
+          "order": 40,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-040-helios.webp",
+          "url": "https://helios.hashicorp.design/components/modal",
+          "labels": {
+            "design_system": [
+              "Helios"
+            ],
+            "tech": [
+              "Ember",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/A_CPGodf11QE4PimX68yu2OeonV79HYVWw2YDe3w61Q_1mMDqj.webp"
+        },
+        {
+          "order": 41,
+          "title": "Dialog",
+          "note": "",
+          "image": "images/modal/modal-041-helsinki-design-system.webp",
+          "url": "https://hds.hel.fi/components/dialog",
+          "labels": {
+            "design_system": [
+              "Helsinki Design System"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/BDFglfrkFc4R9UPW-WJMgtJlRPs3T2jHgD_U3w-vMXw_2tzOgM.webp"
+        },
+        {
+          "order": 42,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-042-heroui.webp",
+          "url": "https://www.heroui.com/docs/components/modal",
+          "labels": {
+            "design_system": [
+              "HeroUI"
+            ],
+            "tech": [
+              "React",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/x-3n_kcCoNAputjmB6u0fNMwUoYjGpA7lk8lDCtiVII_1X4tPf.webp"
+        },
+        {
+          "order": 43,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-043-instructure-ui.webp",
+          "url": "https://instructure.design/#Modal",
+          "labels": {
+            "design_system": [
+              "Instructure-UI"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/qhOoH8m-np78ZZYPEa5Li4OPa_nX6mcmFXT5ChhF-JQ_140mLu.webp"
+        },
+        {
+          "order": 44,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-044-lightning-design-system.webp",
+          "url": "https://www.lightningdesignsystem.com/components/modals/",
+          "labels": {
+            "design_system": [
+              "Lightning Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/UaIgJKRTqfN1lraMLZ2kjEymJ3u1wHs7Q5nEqwOqzLI_Z8Nf2U.webp"
+        },
+        {
+          "order": 45,
+          "title": "Prompt",
+          "note": "",
+          "image": "images/modal/modal-045-lightning-design-system.webp",
+          "url": "https://www.lightningdesignsystem.com/components/prompt/",
+          "labels": {
+            "design_system": [
+              "Lightning Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/drzNmAEgvy2Jid7OFP_GyjhMFLjSKavKOAqszGzMDz8_1uJMKK.webp"
+        },
+        {
+          "order": 46,
+          "title": "Dialog",
+          "note": "",
+          "image": "images/modal/modal-046-material-design.webp",
+          "url": "https://m3.material.io/components/dialogs/overview",
+          "labels": {
+            "design_system": [
+              "Material Design"
+            ],
+            "tech": [
+              "Mobile",
+              "Web Components",
+              "Sass"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Open source",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/fNDTMhemAFcYDDGXX8fhmkXIyNUKKwRNNL87uZF0Kvw_1QJVFi.webp"
+        },
+        {
+          "order": 47,
+          "title": "Dialog",
+          "note": "",
+          "image": "images/modal/modal-047-momentum-design.webp",
+          "url": "https://momentum.design/components/dialog",
+          "labels": {
+            "design_system": [
+              "Momentum Design"
+            ],
+            "tech": [
+              "React",
+              "Web Components"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/5xkFEGomCKD30zQZ-xI9RRIDbXbtpVlT5hyKFREZwQA_1W62oB.webp"
+        },
+        {
+          "order": 48,
+          "title": "Dialog",
+          "note": "",
+          "image": "images/modal/modal-048-morningstar-product-system.webp",
+          "url": "https://design.morningstar.com/systems/product/components/dialog",
+          "labels": {
+            "design_system": [
+              "Morningstar Product System"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/tn1NbvIInuMkqHDjsiZHaTSweTLyOCZRP_9hDCGbLQI_iXY5b.webp"
+        },
+        {
+          "order": 49,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-049-morningstar-product-system.webp",
+          "url": "https://design.morningstar.com/systems/product/components/modal",
+          "labels": {
+            "design_system": [
+              "Morningstar Product System"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/-sDMp2e7_25QupxKU2G92Uvq5iP141_Y_P-lWSwgG3Y_2apzI.webp"
+        },
+        {
+          "order": 50,
+          "title": "Notification",
+          "note": "",
+          "image": "images/modal/modal-050-morningstar-product-system.webp",
+          "url": "https://design.morningstar.com/systems/product/components/notification",
+          "labels": {
+            "design_system": [
+              "Morningstar Product System"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/AB1NQ6tuhHNO2Ij6-VYPDEElcLIROUKt0R14DDTATfc_29FeuM.webp"
+        },
+        {
+          "order": 51,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-051-mozilla-protocol.webp",
+          "url": "https://protocol.mozilla.org/components/detail/modal.html",
+          "labels": {
+            "design_system": [
+              "Mozilla Protocol"
+            ],
+            "tech": [
+              "Handlebars",
+              "Sass"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/5LS5uUTyqRHyOWPxZRggx-Abqc5FTq5DUrMwdzkgCno_Z2pgfsV.webp"
+        },
+        {
+          "order": 52,
+          "title": "Dialog",
+          "note": "",
+          "image": "images/modal/modal-052-nessie.webp",
+          "url": "https://design.ns.nl/4a05a30ad/p/62bb46-dialog",
+          "labels": {
+            "design_system": [
+              "Nessie"
+            ],
+            "tech": [
+              "Web Components",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/AbM9nATgeFlHDihz-y8FTauFpfWBE0GLl6I8EtK-tkQ_Z1Xrcim.webp"
+        },
+        {
+          "order": 53,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-053-newskit.webp",
+          "url": "https://www.newskit.co.uk/components/modal/",
+          "labels": {
+            "design_system": [
+              "NewsKit"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/HaNkx5ZcGFVfaVtykpP-XfXCriOTCprQl8kFzR24omA_25vTdO.webp"
+        },
+        {
+          "order": 54,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-054-nord-design-system.webp",
+          "url": "https://nordhealth.design/components/modal/",
+          "labels": {
+            "design_system": [
+              "Nord Design System"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/QfBo9NAAuJgLRz5Tdj_VNMUp5cHPV0ypdvP3egz_rrc_Z11iAMV.webp"
+        },
+        {
+          "order": 55,
+          "title": "Timeout modal",
+          "note": "",
+          "image": "images/modal/modal-055-ons-design-system.webp",
+          "url": "https://ons-design-system.netlify.app/components/timeout-modal/",
+          "labels": {
+            "design_system": [
+              "ONS Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Nunjucks",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/XCwhZK1zXA9IjlY21RjeQmCo7mZ6r8iweO_LC7Zzj6E_1HfETe.webp"
+        },
+        {
+          "order": 56,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-056-ontario-design-system.webp",
+          "url": "https://designsystem.ontario.ca/components/detail/modals.html",
+          "labels": {
+            "design_system": [
+              "Ontario Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/IvlXhNVR4L3dZEVNxAZKQLhj5SUK7IvcZHZdqcyG5yE_RFXFS.webp"
+        },
+        {
+          "order": 57,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-057-pajamas.webp",
+          "url": "https://design.gitlab.com/components/modal",
+          "labels": {
+            "design_system": [
+              "Pajamas"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/B65514U9rMHqiiqzIdmrG22DC_258O0HbxeWMbSBINc_ZAul9k.webp"
+        },
+        {
+          "order": 58,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-058-paste.webp",
+          "url": "https://paste.twilio.design/components/modal",
+          "labels": {
+            "design_system": [
+              "Paste"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Tone of voice",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/InGgyEH_e0LsNLYGR6WZlkkzl4Io01aiOZqcDf_Ytfc_Z2ab2Ef.webp"
+        },
+        {
+          "order": 59,
+          "title": "About modal",
+          "note": "",
+          "image": "images/modal/modal-059-patternfly.webp",
+          "url": "https://www.patternfly.org/components/about-modal",
+          "labels": {
+            "design_system": [
+              "PatternFly"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Tone of voice",
+              "Open source",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/J8_EEYjpHtUgaSbNHSkYAcEAYzivEvD0RblH4II0ULA_Z1Xocr8.webp"
+        },
+        {
+          "order": 60,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-060-patternfly.webp",
+          "url": "https://www.patternfly.org/components/modal",
+          "labels": {
+            "design_system": [
+              "PatternFly"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Tone of voice",
+              "Open source",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/I5PB8t1vEfaD1rmS1328xBhN58yndljXCiu40apun9w_ZH8GfB.webp"
+        },
+        {
+          "order": 61,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-061-pharos.webp",
+          "url": "https://pharos.jstor.org/components/modal",
+          "labels": {
+            "design_system": [
+              "Pharos"
+            ],
+            "tech": [
+              "Web Components",
+              "Sass"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Open source",
+              "Code examples",
+              "Accessibility",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Dfx3befJYtvSIpkUc-V7qVfRCy-dUDVzv8PLqAJBI6o_2nWgqE.webp"
+        },
+        {
+          "order": 62,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-062-polaris.webp",
+          "url": "https://shopify.dev/docs/api/app-home/web-components/overlays/modal",
+          "labels": {
+            "design_system": [
+              "Polaris"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/5Bg30oaVv0z5Zo2SPMr9EAb-C0tr7gQq4m-nxcZ5YJs_ZQthpD.webp"
+        },
+        {
+          "order": 63,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-063-porsche-design-system.webp",
+          "url": "https://designsystem.porsche.com/v3/components/modal/examples",
+          "labels": {
+            "design_system": [
+              "Porsche Design System"
+            ],
+            "tech": [
+              "Web Components",
+              "Angular",
+              "React",
+              "Vue"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/ArbMFBo_0NKbgOmQdhWoFL-VAjDNr3A7ijzNNUk8cnk_Z1olQsm.webp"
+        },
+        {
+          "order": 64,
+          "title": "Dialog",
+          "note": "",
+          "image": "images/modal/modal-064-primer.webp",
+          "url": "https://primer.style/design/components/dialog",
+          "labels": {
+            "design_system": [
+              "Primer"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/C5ESVpbn06uJbbkFKwkfWHDnKRZH1zER8kZ6KLVA6Mg_Z2nXQ1J.webp"
+        },
+        {
+          "order": 65,
+          "title": "Dialog",
+          "note": "",
+          "image": "images/modal/modal-065-quasar-framework.webp",
+          "url": "https://quasar.dev/vue-components/dialog",
+          "labels": {
+            "design_system": [
+              "Quasar Framework"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Accessibility issues",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Qjr13kzX6rpdjCzHRno9OBlKykc-sNwWuCuA5tyuud0_Z6o58M.webp"
+        },
+        {
+          "order": 66,
+          "title": "Alert Dialog",
+          "note": "",
+          "image": "images/modal/modal-066-radix-primitives.webp",
+          "url": "https://radix-ui.com/primitives/docs/components/alert-dialog",
+          "labels": {
+            "design_system": [
+              "Radix Primitives"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/aoSeVCHMxQQv8NR8MbpizBFau8SDeJU7Jqq0ODkz6eo_Z2m6o9A.webp"
+        },
+        {
+          "order": 67,
+          "title": "Dialog",
+          "note": "",
+          "image": "images/modal/modal-067-radix-primitives.webp",
+          "url": "https://radix-ui.com/primitives/docs/components/dialog",
+          "labels": {
+            "design_system": [
+              "Radix Primitives"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/5Kf89MLIBuNGfOpfh1huIHk6Hhj7p_2iuBaP0Ap3yHE_Z26ihGn.webp"
+        },
+        {
+          "order": 68,
+          "title": "Dialog",
+          "note": "",
+          "image": "images/modal/modal-068-red-hat-design-system.webp",
+          "url": "https://ux.redhat.com/elements/dialog/",
+          "labels": {
+            "design_system": [
+              "Red Hat design system"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/mG5skUqEFPBqhOP2efXyvrWsiAtR-w5xCxKc7KfdPi8_1UEgvR.webp"
+        },
+        {
+          "order": 69,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-069-seeds.webp",
+          "url": "https://sproutsocial.com/seeds/components/modal",
+          "labels": {
+            "design_system": [
+              "Seeds"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/dEeZWbP4G9M1uJXEOJXMe2eX4YXY_4V1dJrNLLnoAYI_Z1vaefU.webp"
+        },
+        {
+          "order": 70,
+          "title": "Alert Dialog",
+          "note": "",
+          "image": "images/modal/modal-070-shadcn-ui.webp",
+          "url": "https://ui.shadcn.com/docs/components/alert-dialog",
+          "labels": {
+            "design_system": [
+              "shadcn/ui"
+            ],
+            "tech": [
+              "React",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/GjFJkrPPss09sG4d0r7mwqTQZ62D_6tPAqJWOXIexvU_1NFX6X.webp"
+        },
+        {
+          "order": 71,
+          "title": "Dialog",
+          "note": "",
+          "image": "images/modal/modal-071-shadcn-ui.webp",
+          "url": "https://ui.shadcn.com/docs/components/dialog",
+          "labels": {
+            "design_system": [
+              "shadcn/ui"
+            ],
+            "tech": [
+              "React",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/mRcneSZwRtqkI9dUukByDuHLESb0QLWNBZk30jyLSAk_1aX0G5.webp"
+        },
+        {
+          "order": 72,
+          "title": "Dialog",
+          "note": "",
+          "image": "images/modal/modal-072-shoelace.webp",
+          "url": "https://shoelace.style/components/dialog",
+          "labels": {
+            "design_system": [
+              "Shoelace"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/L_X_HW6XuaOc9V6N_jWbRElGqYFBnggOJlt_A3t6gRQ_Z1npYiq.webp"
+        },
+        {
+          "order": 73,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-073-stacks.webp",
+          "url": "https://stackoverflow.design/product/components/modals",
+          "labels": {
+            "design_system": [
+              "Stacks"
+            ],
+            "tech": [
+              "Stimulus"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/sTd4jjEKlmZhymElEtEL1_w8kZGdrJ_7VzzPRNYFUwc_1sbuu6.webp"
+        },
+        {
+          "order": 74,
+          "title": "Dialog",
+          "note": "",
+          "image": "images/modal/modal-074-subzero.webp",
+          "url": "https://www.subzero.axis.bank.in/components/dialog",
+          "labels": {
+            "design_system": [
+              "SubZero"
+            ],
+            "tech": [],
+            "features": [
+              "Accessibility issues"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/AsNXy5QAZNCa9zrINZRZ8dps2aiC9MNmSwf5-7ebFOQ_6EltB.webp"
+        },
+        {
+          "order": 75,
+          "title": "Web Dialog",
+          "note": "",
+          "image": "images/modal/modal-075-subzero.webp",
+          "url": "https://www.subzero.axis.bank.in/components/web-dialog",
+          "labels": {
+            "design_system": [
+              "SubZero"
+            ],
+            "tech": [],
+            "features": [
+              "Accessibility issues"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/KLX-2drQrULhFUz6vAHPTezhGRLJ35q6TUhnsCY6zbE_Z28ek9g.webp"
+        },
+        {
+          "order": 76,
+          "title": "Dialog",
+          "note": "",
+          "image": "images/modal/modal-076-visa-product-design-system.webp",
+          "url": "https://design.visa.com/components/dialog/",
+          "labels": {
+            "design_system": [
+              "Visa Product Design System"
+            ],
+            "tech": [
+              "Angular",
+              "React",
+              "CSS",
+              "Mobile"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/vLydWA6zg9tSWGFu0GvZgMz-IGk0jkEp2KkDfecmRQ8_ZNQuR8.webp"
+        },
+        {
+          "order": 77,
+          "title": "Dialog",
+          "note": "",
+          "image": "images/modal/modal-077-web-awesome.webp",
+          "url": "https://webawesome.com/docs/components/dialog/",
+          "labels": {
+            "design_system": [
+              "Web Awesome"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Open source",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/qMOrFPVLyVqsn6euXcxgbOaaLwmxmR5XGzs7YyIGfns_Z1lmzR9.webp"
+        },
+        {
+          "order": 78,
+          "title": "Modal",
+          "note": "",
+          "image": "images/modal/modal-078-wise-design.webp",
+          "url": "https://wise.design/components/modal",
+          "labels": {
+            "design_system": [
+              "Wise Design"
+            ],
+            "tech": [
+              "Mobile"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/n9_rYqUhhnEZPBq3U4815opOzXpFISmgtpsv0f2X0_E_Z2cMQQG.webp"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

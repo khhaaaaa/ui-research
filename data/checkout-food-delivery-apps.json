@@ -1,0 +1,545 @@
+{
+  "topic": "checkout-food-delivery-apps",
+  "type": "flow",
+  "category": "checkout",
+  "title": "Checkout: DoorDash vs Uber Eats",
+  "summary": "So sánh flow đặt đồ ăn giao tận nơi, từ giỏ hàng tới lúc theo dõi đơn, của DoorDash và Uber Eats trên iOS.",
+  "fetched_at": "2026-12-22",
+  "collections": [
+    {
+      "id": "doordash-checkout",
+      "title": "DoorDash · Placing an order",
+      "source": "mobbin",
+      "source_url": "https://mobbin.com/flows/dd5c1ed4-eed8-467a-b6b1-99c6a3d3c897?tab=screens",
+      "platform": "ios",
+      "summary": "Menu → Giỏ hàng + gợi ý mua thêm → Giao hàng → Phí, tip, thẻ → Đang xử lý → Theo dõi đơn",
+      "attributes": {
+        "app": "DoorDash",
+        "mobbin_flow_id": "dd5c1ed4-eed8-467a-b6b1-99c6a3d3c897",
+        "mobbin_flow_name": "Placing an order",
+        "query": "DoorDash checkout"
+      },
+      "items": [
+        {
+          "order": 1,
+          "source_id": "fb40d829-c8e0-40b7-a3aa-41bc9a1db1f5",
+          "title": "Menu cửa hàng",
+          "note": "Trang Subway, tab \"Most Ordered\", món đã thêm có nhãn \"1×\". Thanh giỏ nổi \"Subway\" với giá gạch, dải \"Add $6.62 to get a $8 off deal\".",
+          "image": "images/checkout-food-delivery-apps/doordash-checkout-01.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "browse"
+            ]
+          }
+        },
+        {
+          "order": 2,
+          "source_id": "6e326bd3-60c6-4b1e-a982-9a1a27903fa7",
+          "title": "Giỏ hàng",
+          "note": "Món đã chọn, tab Delivery / Pickup, \"Add more items\", dải gợi ý \"Complement your cart\", thanh \"Save on orders above $12\", nút \"Continue\".",
+          "image": "images/checkout-food-delivery-apps/doordash-checkout-02.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "cart"
+            ]
+          }
+        },
+        {
+          "order": 3,
+          "source_id": "6ebfe722-5960-48cc-850d-5c1601092d8c",
+          "title": "Sheet gợi ý mua thêm",
+          "note": "Sheet \"Save on orders above $12\" với \"Here are some recommended items\" và nút \"Close\".",
+          "image": "images/checkout-food-delivery-apps/doordash-checkout-03.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "cart"
+            ]
+          }
+        },
+        {
+          "order": 4,
+          "source_id": "a0171881-6ce0-4665-bb62-9024dad8a5f9",
+          "title": "Đã áp khuyến mãi",
+          "note": "Banner \"Promo successfully applied\", sheet đổi tiêu đề thành \"Saving $4.00 with DashPass\".",
+          "image": "images/checkout-food-delivery-apps/doordash-checkout-04.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "cart"
+            ]
+          }
+        },
+        {
+          "order": 5,
+          "source_id": "ef91d789-3440-4e08-9b48-1bceba6855ed",
+          "title": "Giỏ hàng đã thêm món",
+          "note": "Đã thêm \"Chocolate Milk\", thanh tiến trình \"Add $0.04 to save with DashPass\", nút \"Continue\".",
+          "image": "images/checkout-food-delivery-apps/doordash-checkout-05.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "cart"
+            ]
+          }
+        },
+        {
+          "order": 6,
+          "source_id": "85e47483-f648-40c3-8d89-ec4e77240217",
+          "title": "Địa chỉ và thời gian giao",
+          "note": "\"Checkout\": bản đồ có \"Adjust Pin\", chọn \"Standard\" / \"Schedule Ahead\", cảnh báo vàng \"You seem far away from this address.\", chỉ dẫn giao, \"Send as a gift\", nút \"Next\".",
+          "image": "images/checkout-food-delivery-apps/doordash-checkout-06.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "delivery"
+            ]
+          }
+        },
+        {
+          "order": 7,
+          "source_id": "d500450a-873c-4ef2-a2a5-49ad7d076d63",
+          "title": "Phí, tiền tip và thẻ",
+          "note": "\"Summary\": từng khoản phí có icon (i), tip US$1 / 2 / 3 / Other, \"100% of the tip goes to your Dasher.\", khung \"You're saving $2.99\", thẻ có \"Change\", nút \"Place Order\".",
+          "image": "images/checkout-food-delivery-apps/doordash-checkout-07.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "payment"
+            ]
+          }
+        },
+        {
+          "order": 8,
+          "source_id": "165d473e-3f42-4313-864a-f12e4c57fee9",
+          "title": "Đang xử lý đơn",
+          "note": "Minh hoạ người giao hàng đi xe máy, thẻ \"Processing Order...\" kèm địa chỉ và món đã đặt.",
+          "image": "images/checkout-food-delivery-apps/doordash-checkout-08.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "placing"
+            ]
+          }
+        },
+        {
+          "order": 9,
+          "source_id": "50d7ca75-b5c2-47a5-bfd0-d30f54172dbe",
+          "title": "Đang chuẩn bị đơn",
+          "note": "\"Preparing your order\", giờ đến dự kiến, thanh 4 bước. Bên dưới gợi ý mua thêm ở cửa hàng khác (\"DoubleDash\").",
+          "image": "images/checkout-food-delivery-apps/doordash-checkout-09.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "tracking"
+            ]
+          }
+        },
+        {
+          "order": 10,
+          "source_id": "fdd0b708-af32-4297-9cb9-e92ce3b0c18a",
+          "title": "Chi tiết đơn",
+          "note": "Mở \"Order details\": món, bảng phí, thanh toán và địa chỉ giao.",
+          "image": "images/checkout-food-delivery-apps/doordash-checkout-10.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "tracking"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "uber-eats-checkout",
+      "title": "Uber Eats · Placing an order",
+      "source": "mobbin",
+      "source_url": "https://mobbin.com/flows/0a32edf0-4053-4dc7-97e3-a1439e5750b7?tab=screens",
+      "platform": "ios",
+      "summary": "Giao hàng → Tóm tắt + phí → Tiền tip → Xác nhận có đếm ngược → Đang đặt → Đã nhận đơn",
+      "attributes": {
+        "app": "Uber Eats",
+        "mobbin_flow_id": "0a32edf0-4053-4dc7-97e3-a1439e5750b7",
+        "mobbin_flow_name": "Placing an order",
+        "query": "Uber Eats checkout"
+      },
+      "items": [
+        {
+          "order": 1,
+          "source_id": "0f9f8eac-6cc0-4285-981b-35f202ea2b2e",
+          "title": "Địa chỉ và thời gian giao",
+          "note": "\"Checkout\": tab Delivery / Pickup (\"Lower fees\"), bản đồ \"Edit pin\", \"Meet at my door\", chọn \"Priority\" (+$2.99) / \"Standard\" / \"Schedule\", dải \"Add $8.77 to save with Uber One\".",
+          "image": "images/checkout-food-delivery-apps/uber-eats-checkout-01.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "delivery"
+            ]
+          }
+        },
+        {
+          "order": 2,
+          "source_id": "d989fe8c-dfdc-41d1-bde0-0293b4c5aeaf",
+          "title": "Tóm tắt đơn và phí",
+          "note": "\"Order summary\", \"Send as a gift\", \"Add promo code\", các khoản phí có icon (i), \"Total\", thẻ thanh toán, dòng nhỏ về \"Commission\", nút \"Next\".",
+          "image": "images/checkout-food-delivery-apps/uber-eats-checkout-02.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "payment"
+            ]
+          }
+        },
+        {
+          "order": 3,
+          "source_id": "0266db21-22ac-4b21-a042-902b58b4c5ae",
+          "title": "Chọn tiền tip",
+          "note": "Màn riêng \"Add a tip\" có minh hoạ, giải thích tip tính trên tổng $13.20, mức $2–$5 (đang chọn $3.00) hoặc \"Edit\", nút \"Place order\".",
+          "image": "images/checkout-food-delivery-apps/uber-eats-checkout-03.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "payment"
+            ]
+          }
+        },
+        {
+          "order": 4,
+          "source_id": "334e49f4-1244-4f38-9be5-b15f6516422c",
+          "title": "Xác nhận lần cuối",
+          "note": "\"Placing order...\": giờ giao, món, thẻ. Nút \"Looks good (0:02)\" đếm ngược và \"Go back\" để quay lại.",
+          "image": "images/checkout-food-delivery-apps/uber-eats-checkout-04.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "placing"
+            ]
+          }
+        },
+        {
+          "order": 5,
+          "source_id": "f6430dbb-f829-46f1-8612-90b1305af478",
+          "title": "Đang đặt đơn",
+          "note": "\"Hang tight...\": nút chính thành vòng quay, \"Go back\" bị mờ.",
+          "image": "images/checkout-food-delivery-apps/uber-eats-checkout-05.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "placing"
+            ]
+          }
+        },
+        {
+          "order": 6,
+          "source_id": "1539f7ef-c221-49e4-afb6-9cf626221a4d",
+          "title": "Đã nhận đơn",
+          "note": "\"Order received\", giờ đến, bản đồ, \"Delivery PIN\", tooltip \"See all delivery details\", quảng cáo Hulu dưới \"While you wait\".",
+          "image": "images/checkout-food-delivery-apps/uber-eats-checkout-06.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "tracking"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "report": {
+    "purpose": "Biến giỏ hàng thành một đơn đã trả tiền: chốt địa chỉ và giờ giao, cho thấy đủ các khoản phí, nhận tiền tip, rồi xác nhận và chuyển sang theo dõi đơn. Với app giao đồ ăn, đây cũng là chỗ bán thêm món và bán gói thành viên, nên mỗi màn vừa phải nhanh vừa phải rõ tiền.",
+    "differences": [
+      {
+        "title": "Có hay không có bước giỏ hàng",
+        "note": "DoorDash đi qua 4 màn giỏ có gợi ý mua thêm. Uber Eats bắt đầu thẳng ở Checkout.",
+        "refs": [
+          "doordash-checkout#2",
+          "doordash-checkout#3",
+          "doordash-checkout#5",
+          "uber-eats-checkout#1"
+        ]
+      },
+      {
+        "title": "Tip chung màn phí hay màn riêng",
+        "note": "DoorDash đặt tip ngay trong bảng phí. Uber Eats dành một màn riêng cho tip, ngay trước nút đặt.",
+        "refs": [
+          "doordash-checkout#7",
+          "uber-eats-checkout#3"
+        ]
+      },
+      {
+        "title": "Có cửa sổ huỷ hay đặt ngay",
+        "note": "Uber Eats cho 2 giây để quay lại. DoorDash chuyển thẳng sang xử lý đơn.",
+        "refs": [
+          "uber-eats-checkout#4",
+          "doordash-checkout#7",
+          "doordash-checkout#8"
+        ]
+      },
+      {
+        "title": "Cách bán tốc độ giao",
+        "note": "Uber Eats bán \"Priority\" +$2.99. DoorDash chỉ có \"Standard\" và \"Schedule Ahead\" trong flow này.",
+        "refs": [
+          "uber-eats-checkout#1",
+          "doordash-checkout#6"
+        ]
+      },
+      {
+        "title": "Màn sau khi đặt dùng để làm gì",
+        "note": "DoorDash hiện tiến trình rồi gợi ý mua thêm. Uber Eats hiện PIN giao hàng rồi chèn quảng cáo.",
+        "refs": [
+          "doordash-checkout#9",
+          "uber-eats-checkout#6"
+        ]
+      }
+    ],
+    "states": [
+      {
+        "title": "Gợi ý mua thêm bật lên",
+        "note": "Sheet gợi ý món khi đơn gần mốc khuyến mãi, đóng bằng \"Close\".",
+        "refs": [
+          "doordash-checkout#3"
+        ]
+      },
+      {
+        "title": "Khuyến mãi vừa được áp",
+        "note": "Banner đỏ \"Promo successfully applied\", số tiền tiết kiệm cập nhật ngay.",
+        "refs": [
+          "doordash-checkout#4",
+          "doordash-checkout#5"
+        ]
+      },
+      {
+        "title": "Cảnh báo địa chỉ",
+        "note": "Dòng vàng \"You seem far away from this address.\". Lỗi thẻ hay hết món không có trong cả hai flow.",
+        "refs": [
+          "doordash-checkout#6"
+        ]
+      },
+      {
+        "title": "Đếm ngược trước khi gửi đơn",
+        "note": "Nút \"Looks good (0:02)\" chạy hết thì đơn đi. \"Go back\" còn bấm được trong lúc đếm.",
+        "refs": [
+          "uber-eats-checkout#4"
+        ]
+      },
+      {
+        "title": "Đang xử lý",
+        "note": "Vòng quay hoặc minh hoạ, nút quay lại bị khoá.",
+        "refs": [
+          "uber-eats-checkout#5",
+          "doordash-checkout#8"
+        ]
+      },
+      {
+        "title": "Theo dõi đơn",
+        "note": "Thanh 4 bước hoặc bản đồ, kèm giờ đến dự kiến.",
+        "refs": [
+          "doordash-checkout#9",
+          "uber-eats-checkout#6"
+        ]
+      }
+    ],
+    "naming": [
+      {
+        "title": "Nút chính đổi chữ ở bước cuối",
+        "note": "\"Continue\" / \"Next\" cho các bước giữa, chỉ bước cuối mới là \"Place Order\". Người dùng biết lúc nào thật sự trả tiền.",
+        "refs": [
+          "doordash-checkout#2",
+          "doordash-checkout#6",
+          "doordash-checkout#7",
+          "uber-eats-checkout#1",
+          "uber-eats-checkout#3"
+        ]
+      },
+      {
+        "title": "Tiết kiệm nói bằng số tiền",
+        "note": "\"You're saving $2.99\", \"Saving $4.00 with DashPass\", \"Add $8.77 to save with Uber One\".",
+        "refs": [
+          "doordash-checkout#7",
+          "doordash-checkout#4",
+          "uber-eats-checkout#1"
+        ]
+      },
+      {
+        "title": "Màn chờ nói như người",
+        "note": "\"Processing Order...\", \"Placing order...\", \"Hang tight...\".",
+        "refs": [
+          "doordash-checkout#8",
+          "uber-eats-checkout#4",
+          "uber-eats-checkout#5"
+        ]
+      },
+      {
+        "title": "Tip nói rõ ai nhận",
+        "note": "\"100% of the tip goes to your Dasher\" và \"100% of your tip goes to your courier\".",
+        "refs": [
+          "doordash-checkout#7",
+          "uber-eats-checkout#3"
+        ]
+      }
+    ],
+    "do": [
+      {
+        "title": "Cho vài giây để huỷ sau khi bấm đặt",
+        "note": "Tóm tắt đơn hiện lại cùng nút đếm ngược, bấm nhầm vẫn kịp quay lại.",
+        "refs": [
+          "uber-eats-checkout#4"
+        ]
+      },
+      {
+        "title": "Cho thấy còn bao nhiêu tiền tới mốc khuyến mãi",
+        "note": "Thanh tiến trình kèm số tiền cụ thể dễ hiểu hơn một dòng điều kiện.",
+        "refs": [
+          "doordash-checkout#1",
+          "doordash-checkout#5"
+        ]
+      },
+      {
+        "title": "Cảnh báo địa chỉ trước khi đặt",
+        "note": "Bắt lỗi giao sai ngay ở bước giao hàng, không đợi tới khi đơn đã đi.",
+        "refs": [
+          "doordash-checkout#6"
+        ]
+      },
+      {
+        "title": "Giải thích từng khoản phí",
+        "note": "Icon (i) cạnh mỗi phí, tip ghi rõ người giao nhận 100%.",
+        "refs": [
+          "doordash-checkout#7",
+          "uber-eats-checkout#2",
+          "uber-eats-checkout#3"
+        ]
+      },
+      {
+        "title": "Sau khi đặt: giờ đến và các bước",
+        "note": "Người dùng biết đơn đang ở đâu mà không phải hỏi.",
+        "refs": [
+          "doordash-checkout#9",
+          "uber-eats-checkout#6"
+        ]
+      }
+    ],
+    "avoid": [
+      {
+        "title": "Bán thêm nhiều lớp trước checkout",
+        "note": "4 màn giỏ, 2 sheet gợi ý: mỗi lớp là một lần phải đóng hoặc lướt qua trước khi trả tiền.",
+        "refs": [
+          "doordash-checkout#2",
+          "doordash-checkout#3",
+          "doordash-checkout#4",
+          "doordash-checkout#5"
+        ]
+      },
+      {
+        "title": "Đặt ngay, không có bước xem lại",
+        "note": "Bấm \"Place Order\" là đơn đi, bấm nhầm thì không có lối quay lại trong flow.",
+        "refs": [
+          "doordash-checkout#7",
+          "doordash-checkout#8"
+        ]
+      },
+      {
+        "title": "Chọn sẵn tiền tip ngay trước nút đặt",
+        "note": "$3.00 đã được chọn, người vội sẽ bấm \"Place order\" mà không để ý.",
+        "refs": [
+          "uber-eats-checkout#3"
+        ]
+      },
+      {
+        "title": "Quảng cáo bên thứ ba ở màn đã nhận đơn",
+        "note": "Quảng cáo Hulu chiếm chỗ ngay dưới thông tin giao hàng, lúc người dùng cần xem đơn.",
+        "refs": [
+          "uber-eats-checkout#6"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobbin: DoorDash · Placing an order (iOS, 10 màn)",
+        "url": "https://mobbin.com/flows/dd5c1ed4-eed8-467a-b6b1-99c6a3d3c897?tab=screens"
+      },
+      {
+        "label": "Mobbin: Uber Eats · Placing an order (iOS, 6 màn)",
+        "url": "https://mobbin.com/flows/0a32edf0-4053-4dc7-97e3-a1439e5750b7?tab=screens"
+      }
+    ]
+  },
+  "comparison": {
+    "rows": [
+      {
+        "dimension": "Giỏ hàng & gợi ý mua thêm",
+        "values": {
+          "doordash-checkout": "4 màn giỏ: dải gợi ý món, sheet \"recommended items\" bật lên khi gần mốc khuyến mãi.",
+          "uber-eats-checkout": "Flow bắt đầu thẳng ở Checkout, không có màn giỏ hàng."
+        }
+      },
+      {
+        "dimension": "Giao hàng / tự lấy",
+        "values": {
+          "doordash-checkout": "Tab Delivery / Pickup ở giỏ. \"Standard\" hoặc \"Schedule Ahead\", cảnh báo khi địa chỉ xa.",
+          "uber-eats-checkout": "Tab Delivery / Pickup ghi \"Lower fees\". \"Priority\" (+$2.99), \"Standard\", \"Schedule\"."
+        }
+      },
+      {
+        "dimension": "Phí & tiền tip",
+        "values": {
+          "doordash-checkout": "Phí và tip cùng một màn, tip US$1 / 2 / 3 / Other.",
+          "uber-eats-checkout": "Phí ở màn tóm tắt, tip là màn riêng $2–$5, chọn sẵn $3.00."
+        }
+      },
+      {
+        "dimension": "Khuyến mãi / gói thành viên",
+        "values": {
+          "doordash-checkout": "DashPass: thanh tiến trình tới mốc $12, banner \"Promo successfully applied\", khung \"You're saving $2.99\".",
+          "uber-eats-checkout": "Uber One: dải \"Add $8.77 to save with Uber One\", ô \"Add promo code\"."
+        }
+      },
+      {
+        "dimension": "Xác nhận trước khi đặt",
+        "values": {
+          "doordash-checkout": "Không có: bấm \"Place Order\" là đặt ngay.",
+          "uber-eats-checkout": "Màn \"Placing order...\" với nút \"Looks good\" đếm ngược 2 giây và \"Go back\"."
+        }
+      },
+      {
+        "dimension": "Màn sau khi đặt",
+        "values": {
+          "doordash-checkout": "\"Preparing your order\" + thanh 4 bước, rồi gợi ý mua thêm (\"DoubleDash\").",
+          "uber-eats-checkout": "\"Order received\" + bản đồ, Delivery PIN, quảng cáo Hulu."
+        }
+      }
+    ]
+  },
+  "insights": [
+    {
+      "title": "DoorDash: bán thêm ở mọi bước",
+      "points": [
+        "Giỏ hàng có tới 4 màn, gợi ý món ở dải ngang lẫn sheet bật lên.",
+        "Thanh tiến trình nói rõ còn thiếu bao nhiêu tiền để được giảm giá.",
+        "Phí, tip và thẻ gom vào một màn, bấm \"Place Order\" là xong.",
+        "Sau khi đặt vẫn gợi ý mua thêm ở cửa hàng khác."
+      ]
+    },
+    {
+      "title": "Uber Eats: chia nhỏ, có đường lui",
+      "points": [
+        "Bỏ qua giỏ hàng, vào thẳng Checkout.",
+        "Tip có màn riêng, giải thích tip tính trên tổng bao nhiêu.",
+        "Màn \"Looks good\" đếm ngược 2 giây cho phép quay lại trước khi đơn đi.",
+        "Màn đã nhận đơn có Delivery PIN nhưng cũng chèn quảng cáo Hulu."
+      ]
+    },
+    {
+      "title": "Điểm đáng thử cho app của mình",
+      "points": [
+        "Thêm vài giây để huỷ ngay sau khi bấm đặt.",
+        "Hiện tiến trình tới mốc khuyến mãi bằng số tiền cụ thể.",
+        "Cảnh báo địa chỉ bất thường trước khi đặt, không phải sau.",
+        "Giữ màn sau khi đặt tập trung vào đơn hàng."
+      ]
+    }
+  ],
+  "notes": []
+}

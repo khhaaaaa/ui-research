@@ -1,0 +1,8 @@
+# Ảnh và bản thô lấy từ Mobbin / component.gallery: nguồn chỉ cho dùng để tham khảo,
+# không đăng lại công khai. Tạo lại trên máy bằng các skill (xem README → "Ảnh không có trong repo").
+data/images/
+cache/
+
+__pycache__/
+*.pyc
+.DS_Store

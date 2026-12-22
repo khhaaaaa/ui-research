@@ -1,0 +1,635 @@
+{
+  "topic": "heading",
+  "type": "component",
+  "category": "content",
+  "title": "Heading",
+  "summary": "A title or caption used to introduce a new section.",
+  "fetched_at": "2026-12-22",
+  "collections": [
+    {
+      "id": "heading",
+      "title": "Heading",
+      "source": "component-gallery",
+      "source_url": "https://component.gallery/components/heading/",
+      "platform": "web",
+      "summary": "A title or caption used to introduce a new section.",
+      "attributes": {
+        "emoji": "undefined",
+        "other_names": [],
+        "og_image": "https://component.gallery/open-graph/heading.png"
+      },
+      "items": [
+        {
+          "order": 1,
+          "title": "Heading",
+          "note": "",
+          "image": "images/heading/heading-001-a11y-style-guide.webp",
+          "url": "https://a11y-style-guide.com/style-guide/section-structure.html#kssref-structure-headings",
+          "labels": {
+            "design_system": [
+              "A11Y Style Guide"
+            ],
+            "tech": [
+              "jQuery"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Unmaintained",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Y6icquuYCuwpDYROGECnMAURNQK6l3yzQPuc1F6vaUU_Zce4DW.webp"
+        },
+        {
+          "order": 2,
+          "title": "Heading",
+          "note": "",
+          "image": "images/heading/heading-002-ariakit.webp",
+          "url": "https://ariakit.org/components/heading",
+          "labels": {
+            "design_system": [
+              "Ariakit"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Open source",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Go3H5I2k6nw-xf0VkCLT0_v2S77ai5JoAVTPUviR50g_2s1BLn.webp"
+        },
+        {
+          "order": 3,
+          "title": "Header",
+          "note": "",
+          "image": "images/heading/heading-003-auro.webp",
+          "url": "https://auro.alaskaair.com/components/auro/header",
+          "labels": {
+            "design_system": [
+              "Auro"
+            ],
+            "tech": [
+              "Web Components",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/VV5dDp6igCYc3oKzT9rJ-ofq0jkgoyWV6y562rVAn9Q_1xh6hc.webp"
+        },
+        {
+          "order": 4,
+          "title": "Heading",
+          "note": "",
+          "image": "images/heading/heading-004-base-web.webp",
+          "url": "https://baseweb.design/components/heading/",
+          "labels": {
+            "design_system": [
+              "Base Web"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/gT-WpSl5quhfbAIdy1Z-ZAqJ0W4wB7tDT9fGyaLo6lI_1p2vMG.webp"
+        },
+        {
+          "order": 5,
+          "title": "Headline",
+          "note": "",
+          "image": "images/heading/heading-005-bolt-design-system.webp",
+          "url": "https://boltdesignsystem.com/pattern-lab/?p=viewall-components-headline",
+          "labels": {
+            "design_system": [
+              "Bolt Design System"
+            ],
+            "tech": [
+              "Sass",
+              "Twig",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/i31QfcD02IoV0OUjc5bX2mLwWqUkz6uA3vWPY6ont-M_iYosT.webp"
+        },
+        {
+          "order": 6,
+          "title": "Title",
+          "note": "",
+          "image": "images/heading/heading-006-bulma.webp",
+          "url": "https://bulma.io/documentation/elements/title/",
+          "labels": {
+            "design_system": [
+              "Bulma"
+            ],
+            "tech": [
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility issues",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/3SCkg2CyKNkfOzbkR57uiH8QINYdFhV5G0RVwXbuiW4_ArXmm.webp"
+        },
+        {
+          "order": 7,
+          "title": "Heading",
+          "note": "",
+          "image": "images/heading/heading-007-chakra-ui.webp",
+          "url": "https://chakra-ui.com/docs/components/heading",
+          "labels": {
+            "design_system": [
+              "Chakra UI"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/E8KrtTdxGMjqlUPtug1cModUWtwQkEfbEfCWsgW41vQ_Z2i58tr.webp"
+        },
+        {
+          "order": 8,
+          "title": "Heading",
+          "note": "",
+          "image": "images/heading/heading-008-duet-design-system.webp",
+          "url": "https://www.duetds.com/components/heading/",
+          "labels": {
+            "design_system": [
+              "Duet Design System"
+            ],
+            "tech": [
+              "Angular",
+              "Vue",
+              "React"
+            ],
+            "features": [
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/011WgH5ykzpCHJ1miDZ79i_x4uYjUOg3RqVYDmjyt8g_Z1hu2mT.webp"
+        },
+        {
+          "order": 9,
+          "title": "Heading",
+          "note": "",
+          "image": null,
+          "url": "https://ebay.gitbook.io/mindpatterns/structure/heading",
+          "labels": {
+            "design_system": [
+              "eBay MIND Patterns"
+            ],
+            "tech": [],
+            "features": [
+              "Accessibility",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": null
+        },
+        {
+          "order": 10,
+          "title": "Title",
+          "note": "",
+          "image": "images/heading/heading-010-elastic-ui-framework.webp",
+          "url": "https://eui.elastic.co/docs/components/display/title/",
+          "labels": {
+            "design_system": [
+              "Elastic UI framework"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/ravJIqpi--YQYHvTuVzBZ81ZKpjyrgh3jvzHwylf-mw_Z1cELWN.webp"
+        },
+        {
+          "order": 11,
+          "title": "Heading",
+          "note": "",
+          "image": "images/heading/heading-011-flowbite.webp",
+          "url": "https://flowbite.com/docs/typography/headings/",
+          "labels": {
+            "design_system": [
+              "Flowbite"
+            ],
+            "tech": [
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Open source",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/f_OAd6h087X5qx_lYDT689XByqHihYFkcQFE8a-ons8_15TsXh.webp"
+        },
+        {
+          "order": 12,
+          "title": "Heading",
+          "note": "",
+          "image": "images/heading/heading-012-forma-36.webp",
+          "url": "https://f36.contentful.com/components/heading",
+          "labels": {
+            "design_system": [
+              "Forma 36"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/3eHttmbTQt-3uryy7PxBUusjtqz4eyDKuChod71Npvc_ZGLTen.webp"
+        },
+        {
+          "order": 13,
+          "title": "Section heading",
+          "note": "",
+          "image": "images/heading/heading-013-forma-36.webp",
+          "url": "https://f36.contentful.com/components/section-heading",
+          "labels": {
+            "design_system": [
+              "Forma 36"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/7U0f_UDEuWDoqN9WeHdl6I8p-rKmKhB8Opijn3hipl8_1fgR70.webp"
+        },
+        {
+          "order": 14,
+          "title": "Subheading",
+          "note": "",
+          "image": "images/heading/heading-014-forma-36.webp",
+          "url": "https://f36.contentful.com/components/subheading",
+          "labels": {
+            "design_system": [
+              "Forma 36"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/zS21IuSayCVNhtFlucGRRmbTe3rv56M71HY0SUgUsLs_Zz7wIN.webp"
+        },
+        {
+          "order": 15,
+          "title": "Heading",
+          "note": "",
+          "image": "images/heading/heading-015-gestalt.webp",
+          "url": "https://gestalt.pinterest.systems/web/heading",
+          "labels": {
+            "design_system": [
+              "Gestalt"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/UaOJsRkiU7qz5H98pdqhpZjMyHnpewB-IbvNqiLtbmc_Z1jQ4Cx.webp"
+        },
+        {
+          "order": 16,
+          "title": "Heading",
+          "note": "",
+          "image": "images/heading/heading-016-gold-design-system.webp",
+          "url": "https://gold.designsystemau.org/components/headings/",
+          "labels": {
+            "design_system": [
+              "GOLD Design System"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/NBaKXYpPM2BGEtu2R-B1jly58Nn0upMRTL0PvqvVxF4_1yv10.webp"
+        },
+        {
+          "order": 17,
+          "title": "Heading",
+          "note": "",
+          "image": "images/heading/heading-017-grommet.webp",
+          "url": "https://v2.grommet.io/heading",
+          "labels": {
+            "design_system": [
+              "Grommet"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/t5GZqeWGPTKPTq6aGpRTOHlDW8WrxM3DNJkXxDQ8oOI_2eJnWG.webp"
+        },
+        {
+          "order": 18,
+          "title": "Heading",
+          "note": "",
+          "image": "images/heading/heading-018-instructure-ui.webp",
+          "url": "https://instructure.design/#Heading",
+          "labels": {
+            "design_system": [
+              "Instructure-UI"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/BXyyXBav4U_ANyftlmcY6SLvAgWD8BkkJ0BO9yrM8O8_Z2tJ3u5.webp"
+        },
+        {
+          "order": 19,
+          "title": "Headings",
+          "note": "",
+          "image": "images/heading/heading-019-mozilla-protocol.webp",
+          "url": "https://protocol.mozilla.org/components/detail/headings.html",
+          "labels": {
+            "design_system": [
+              "Mozilla Protocol"
+            ],
+            "tech": [
+              "Handlebars",
+              "Sass"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/UaQc6ouycGUvs9YXSjWzTA3ffOD1h0E_mIgAcBc3vjA_1zuRkl.webp"
+        },
+        {
+          "order": 20,
+          "title": "Section heading",
+          "note": "",
+          "image": "images/heading/heading-020-mozilla-protocol.webp",
+          "url": "https://protocol.mozilla.org/components/detail/section-heading.html",
+          "labels": {
+            "design_system": [
+              "Mozilla Protocol"
+            ],
+            "tech": [
+              "Handlebars",
+              "Sass"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/hN25GCy6nMpUSXJJEJ9MAfzQn1a3FadC6BMmxHD94-4_Z18VoIJ.webp"
+        },
+        {
+          "order": 21,
+          "title": "Heading",
+          "note": "",
+          "image": "images/heading/heading-021-paste.webp",
+          "url": "https://paste.twilio.design/components/heading",
+          "labels": {
+            "design_system": [
+              "Paste"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Tone of voice",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/3O9qw1bkBgrYZkN8xu2G6dhFnDwv1zmcILJdWHQVae0_8AwD2.webp"
+        },
+        {
+          "order": 22,
+          "title": "Title",
+          "note": "",
+          "image": "images/heading/heading-022-patternfly.webp",
+          "url": "https://www.patternfly.org/components/title",
+          "labels": {
+            "design_system": [
+              "PatternFly"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Tone of voice",
+              "Open source",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/MNro-lYTvc3X7LVnzK7jv5YnTY5UZ8UBuBf1Xz4--rM_ZzTDo1.webp"
+        },
+        {
+          "order": 23,
+          "title": "Heading",
+          "note": "",
+          "image": "images/heading/heading-023-pharos.webp",
+          "url": "https://pharos.jstor.org/components/heading",
+          "labels": {
+            "design_system": [
+              "Pharos"
+            ],
+            "tech": [
+              "Web Components",
+              "Sass"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Open source",
+              "Code examples",
+              "Accessibility",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/l51DsJqH2vPZTkcGRUK3556bGtZuYdghDKAlq91y_tA_Z1Ed2tq.webp"
+        },
+        {
+          "order": 24,
+          "title": "Heading",
+          "note": "",
+          "image": "images/heading/heading-024-polaris.webp",
+          "url": "https://shopify.dev/docs/api/app-home/web-components/typography-and-content/heading",
+          "labels": {
+            "design_system": [
+              "Polaris"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/sLMLkvx1NHBMWOKRxiuFDUIdaoDFa4pDDIhFPr4z73g_ZJ5HvA.webp"
+        },
+        {
+          "order": 25,
+          "title": "Heading",
+          "note": "",
+          "image": "images/heading/heading-025-porsche-design-system.webp",
+          "url": "https://designsystem.porsche.com/v3/components/heading/examples",
+          "labels": {
+            "design_system": [
+              "Porsche Design System"
+            ],
+            "tech": [
+              "Web Components",
+              "Angular",
+              "React",
+              "Vue"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/R6043AWH0dZDJXAxF2PRE0HZyUV3nn11WIn24heWm4E_Z2e8JVM.webp"
+        },
+        {
+          "order": 26,
+          "title": "Heading",
+          "note": "",
+          "image": "images/heading/heading-026-primer.webp",
+          "url": "https://primer.style/design/components/heading",
+          "labels": {
+            "design_system": [
+              "Primer"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/zWK_RxyrtUAYXw2wpc-dhnP_WDqA_HRLC31Gg-pOndw_snoIF.webp"
+        },
+        {
+          "order": 27,
+          "title": "Heading",
+          "note": "",
+          "image": "images/heading/heading-027-spectrum.webp",
+          "url": "https://spectrum.adobe.com/page/heading/",
+          "labels": {
+            "design_system": [
+              "Spectrum"
+            ],
+            "tech": [
+              "CSS",
+              "Web Components",
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/KkdWqKCPxhb8BiFjtOacdcxYKMcGo0DzLNfrIEqf7VQ_ZrpGsJ.webp"
+        },
+        {
+          "order": 28,
+          "title": "Heading",
+          "note": "",
+          "image": "images/heading/heading-028-ustyle.webp",
+          "url": "https://ustyle.guide/pattern-library/typography.html#headings",
+          "labels": {
+            "design_system": [
+              "uStyle"
+            ],
+            "tech": [
+              "Sass"
+            ],
+            "features": [
+              "Tone of voice",
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Cmzvs9AeylrVU7v0r-Kn3Cyu7TWEKzgalzie3e1DQDY_28LLO0.webp"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,630 @@
+{
+  "topic": "fieldset",
+  "type": "component",
+  "category": "forms",
+  "title": "Fieldset",
+  "summary": "A wrapper for related form fields.",
+  "fetched_at": "2026-12-22",
+  "collections": [
+    {
+      "id": "fieldset",
+      "title": "Fieldset",
+      "source": "component-gallery",
+      "source_url": "https://component.gallery/components/fieldset/",
+      "platform": "web",
+      "summary": "A wrapper for related form fields.",
+      "attributes": {
+        "emoji": "🚜",
+        "other_names": [],
+        "og_image": "https://component.gallery/open-graph/fieldset.png"
+      },
+      "items": [
+        {
+          "order": 1,
+          "title": "GroupBox",
+          "note": "",
+          "image": "images/fieldset/fieldset-001-98-css.webp",
+          "url": "https://jdan.github.io/98.css/#group-box",
+          "labels": {
+            "design_system": [
+              "98.css"
+            ],
+            "tech": [
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/-jPXI1Cmvp2-pgWoZiolA3y4PIWM_cYUE_ACLlhVU1s_1v5Ay8.webp"
+        },
+        {
+          "order": 2,
+          "title": "Field set",
+          "note": "",
+          "image": "images/fieldset/fieldset-002-backpack.webp",
+          "url": "https://www.skyscanner.design/latest/components/field-set/compose-b0tyPVtG",
+          "labels": {
+            "design_system": [
+              "Backpack"
+            ],
+            "tech": [
+              "Mobile",
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/O7fQ_xfwMjKpD66RfVX3ugpWzvfNWihFead2CxLs3wE_1CYCF0.webp"
+        },
+        {
+          "order": 3,
+          "title": "Form group",
+          "note": "",
+          "image": "images/fieldset/fieldset-003-blueprint.webp",
+          "url": "https://blueprintjs.com/docs/#core/components/form-group",
+          "labels": {
+            "design_system": [
+              "Blueprint"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/3qUn-Qb7A9oEBo44Ab3d0g9UGPiAQB0FCtmkWnlFvzY_Z15dbLq.webp"
+        },
+        {
+          "order": 4,
+          "title": "Input group",
+          "note": "",
+          "image": "images/fieldset/fieldset-004-bootstrap.webp",
+          "url": "https://getbootstrap.com/docs/4.3/components/input-group/",
+          "labels": {
+            "design_system": [
+              "Bootstrap"
+            ],
+            "tech": [
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/r98lznhSJcHBTyjPSJ3pa0pw4Z9KbzefqotlLYvhc4o_E5uG.webp"
+        },
+        {
+          "order": 5,
+          "title": "Form group",
+          "note": "",
+          "image": "images/fieldset/fieldset-005-cedar.webp",
+          "url": "https://cedar.rei.com/components/form-group",
+          "labels": {
+            "design_system": [
+              "Cedar"
+            ],
+            "tech": [
+              "Vue",
+              "Sass",
+              "CSS Modules"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/LGfSr1C5b7OLpFnPkEHDycu2pNBwJ9maEnQPcerbFTs_Z13p9p2.webp"
+        },
+        {
+          "order": 6,
+          "title": "Fieldset",
+          "note": "",
+          "image": "images/fieldset/fieldset-006-chakra-ui.webp",
+          "url": "https://chakra-ui.com/docs/components/fieldset",
+          "labels": {
+            "design_system": [
+              "Chakra UI"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/wbGZoLk33RGWrEV9FpI_3aSj7nkv85EwV3N1ECWkOgI_ZIGq0x.webp"
+        },
+        {
+          "order": 7,
+          "title": "Form fieldset",
+          "note": "",
+          "image": "images/fieldset/fieldset-007-coral.webp",
+          "url": "https://design.talend.com/?path=/docs/form-fieldset--docs",
+          "labels": {
+            "design_system": [
+              "Coral"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/uQskt4ik9ASyr97jf1skEBLGNLu5YI2Uz1y0uiXMRLE_eCCzV.webp"
+        },
+        {
+          "order": 8,
+          "title": "InputGroup",
+          "note": "",
+          "image": "images/fieldset/fieldset-008-elisa-design-system.webp",
+          "url": "https://designsystem.elisa.fi/9b207b2c3/p/1574e1-inputgroup",
+          "labels": {
+            "design_system": [
+              "Elisa Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/A-uqwAvdUQY8VxL8wpG05um1uhBauuQPY9AvMmk9_Fc_Z217Aav.webp"
+        },
+        {
+          "order": 9,
+          "title": "ChoiceGroup",
+          "note": "",
+          "image": "images/fieldset/fieldset-009-fluent-ui.webp",
+          "url": "https://developer.microsoft.com/en-us/fluentui#/controls/web/choicegroup",
+          "labels": {
+            "design_system": [
+              "Fluent UI"
+            ],
+            "tech": [
+              "React",
+              "Web Components",
+              "Mobile"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/lwYY77NpdR-kWX5iELR54BvzpGjQffyvUIN4BQqm6Xk_Z2vvGoO.webp"
+        },
+        {
+          "order": 10,
+          "title": "Fieldset",
+          "note": "",
+          "image": "images/fieldset/fieldset-010-gestalt.webp",
+          "url": "https://gestalt.pinterest.systems/web/fieldset",
+          "labels": {
+            "design_system": [
+              "Gestalt"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/-Ye4gyILkAGJhVFR61MV8AN3vCV6Ho23i0Tb2mnPmbI_3ielm.webp"
+        },
+        {
+          "order": 11,
+          "title": "Fieldset",
+          "note": "",
+          "image": "images/fieldset/fieldset-011-gov-uk-design-system.webp",
+          "url": "https://design-system.service.gov.uk/components/fieldset/",
+          "labels": {
+            "design_system": [
+              "GOV.UK Design System"
+            ],
+            "tech": [
+              "Nunjucks"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Research",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/tSRSyUUrHKIpnwB1NFKOOICrL2UfIKkKATbFHoMvA-w_ZDybPs.webp"
+        },
+        {
+          "order": 12,
+          "title": "Fieldset",
+          "note": "",
+          "image": "images/fieldset/fieldset-012-headless-ui.webp",
+          "url": "https://headlessui.com/react/fieldset",
+          "labels": {
+            "design_system": [
+              "Headless UI"
+            ],
+            "tech": [
+              "React",
+              "Vue"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/HyibqYY_GvbdZP9PO4rPTjVeA22oQklEAN4QdXmJ-KA_ZKbqcV.webp"
+        },
+        {
+          "order": 13,
+          "title": "Selection group",
+          "note": "",
+          "image": "images/fieldset/fieldset-013-helsinki-design-system.webp",
+          "url": "https://hds.hel.fi/components/selection-group",
+          "labels": {
+            "design_system": [
+              "Helsinki Design System"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/XrF0dEpP5TboicuF6FJsXNls-F_HockRY-tL-KK-U7I_Z2wIoiM.webp"
+        },
+        {
+          "order": 14,
+          "title": "Checkbox group",
+          "note": "",
+          "image": "images/fieldset/fieldset-014-heroui.webp",
+          "url": "https://www.heroui.com/docs/components/checkbox-group",
+          "labels": {
+            "design_system": [
+              "HeroUI"
+            ],
+            "tech": [
+              "React",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/EB6yAnRWyq9N9hlvL-jW0Sigd3D6FzDolbkLZkHMo9U_Z1MqKeY.webp"
+        },
+        {
+          "order": 15,
+          "title": "FormFieldGroup",
+          "note": "",
+          "image": "images/fieldset/fieldset-015-instructure-ui.webp",
+          "url": "https://instructure.design/#FormFieldGroup",
+          "labels": {
+            "design_system": [
+              "Instructure-UI"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/CWgo-6upkGsLpqn-hS5LWaVfwh-8l77FezODPxDW7nM_1gGi5V.webp"
+        },
+        {
+          "order": 16,
+          "title": "Fieldset",
+          "note": "",
+          "image": "images/fieldset/fieldset-016-morningstar-product-system.webp",
+          "url": "https://design.morningstar.com/systems/product/components/fieldset",
+          "labels": {
+            "design_system": [
+              "Morningstar Product System"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/0Vr3T3VqS9rmzsubeGO1e5UA6W77BGMv5OibL6EDEbA_Z1dspFF.webp"
+        },
+        {
+          "order": 17,
+          "title": "Field Set",
+          "note": "",
+          "image": "images/fieldset/fieldset-017-mozilla-protocol.webp",
+          "url": "https://protocol.mozilla.org/components/detail/field-set.html",
+          "labels": {
+            "design_system": [
+              "Mozilla Protocol"
+            ],
+            "tech": [
+              "Handlebars",
+              "Sass"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/EoazwTZ1L3Ap6L93zSxtBs0E8b7EY9glqQ5ye5B53SE_njhTE.webp"
+        },
+        {
+          "order": 18,
+          "title": "Fieldset",
+          "note": "",
+          "image": "images/fieldset/fieldset-018-nessie.webp",
+          "url": "https://design.ns.nl/4a05a30ad/p/240c55-fieldset",
+          "labels": {
+            "design_system": [
+              "Nessie"
+            ],
+            "tech": [
+              "Web Components",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/1auEHpDFYUrRq7BHiThAgQyyCvyTEQsgiLZUO2tgEX0_1Dpl6K.webp"
+        },
+        {
+          "order": 19,
+          "title": "Fieldset",
+          "note": "",
+          "image": "images/fieldset/fieldset-019-newskit.webp",
+          "url": "https://www.newskit.co.uk/components/fieldset/",
+          "labels": {
+            "design_system": [
+              "NewsKit"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/twSdK0l3DeUySF1bVJ7mIhK7Vg8zorHM9U_enUoADeI_Z16oDmO.webp"
+        },
+        {
+          "order": 20,
+          "title": "Fieldset",
+          "note": "",
+          "image": "images/fieldset/fieldset-020-nhs-digital-service-manual.webp",
+          "url": "https://service-manual.nhs.uk/design-system/components/fieldset",
+          "labels": {
+            "design_system": [
+              "NHS Digital service manual"
+            ],
+            "tech": [
+              "Nunjucks"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Research",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/IcRu_qd7YFCKY9XBUGEqDCEda6vhz4qYkr5yWfI12ao_ZW237w.webp"
+        },
+        {
+          "order": 21,
+          "title": "Fieldset",
+          "note": "",
+          "image": "images/fieldset/fieldset-021-nord-design-system.webp",
+          "url": "https://nordhealth.design/components/fieldset/",
+          "labels": {
+            "design_system": [
+              "Nord Design System"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/AQydvasKd2X6NFjSU0Tf36xAfY6nJfyIB7MbzWZHvbI_2dW6xS.webp"
+        },
+        {
+          "order": 22,
+          "title": "Fieldset",
+          "note": "",
+          "image": "images/fieldset/fieldset-022-nucleus-design-system.webp",
+          "url": "https://britishgas.design/docs/components/ns-fieldset",
+          "labels": {
+            "design_system": [
+              "Nucleus Design System"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/9vasgACUkFh5R3JF-ncTdxBQXeMHfeB_m-BUnXLKF68_Zs3ueq.webp"
+        },
+        {
+          "order": 23,
+          "title": "Fieldset",
+          "note": "",
+          "image": "images/fieldset/fieldset-023-ons-design-system.webp",
+          "url": "https://ons-design-system.netlify.app/components/fieldset/",
+          "labels": {
+            "design_system": [
+              "ONS Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Nunjucks",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/IdXSlNcQm4Ps98hLrDwOajjLbC1UoX88v_4xH6rkrT4_2dqy7N.webp"
+        },
+        {
+          "order": 24,
+          "title": "Fieldset",
+          "note": "",
+          "image": null,
+          "url": "https://designsystem.ontario.ca/components/detail/fieldsets.html",
+          "labels": {
+            "design_system": [
+              "Ontario Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility"
+            ]
+          },
+          "source_image": null
+        },
+        {
+          "order": 25,
+          "title": "Choice list",
+          "note": "",
+          "image": "images/fieldset/fieldset-025-polaris.webp",
+          "url": "https://shopify.dev/docs/api/app-home/web-components/forms/choice-list",
+          "labels": {
+            "design_system": [
+              "Polaris"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/9hXNTGmSpofFk33SHBmBbVoH0GL2jFrXTFQnzGc7nGA_Z9PfsT.webp"
+        },
+        {
+          "order": 26,
+          "title": "Fieldset",
+          "note": "",
+          "image": "images/fieldset/fieldset-026-porsche-design-system.webp",
+          "url": "https://designsystem.porsche.com/v3/components/fieldset/examples",
+          "labels": {
+            "design_system": [
+              "Porsche Design System"
+            ],
+            "tech": [
+              "Web Components",
+              "Angular",
+              "React",
+              "Vue"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/chzjQrnO6MA7k04DCSzpgUT7R-__qZIurOp8NFHncVA_8qJik.webp"
+        },
+        {
+          "order": 27,
+          "title": "Option group",
+          "note": "",
+          "image": "images/fieldset/fieldset-027-quasar-framework.webp",
+          "url": "https://quasar.dev/vue-components/option-group",
+          "labels": {
+            "design_system": [
+              "Quasar Framework"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Accessibility issues",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/lW3-Nu9gZu19DFi_KdPeLIesOPn6ARMiZbtubdanTJ8_Zl6Pku.webp"
+        },
+        {
+          "order": 28,
+          "title": "Fieldset",
+          "note": "",
+          "image": "images/fieldset/fieldset-028-seeds.webp",
+          "url": "https://sproutsocial.com/seeds/components/fieldset",
+          "labels": {
+            "design_system": [
+              "Seeds"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/uAxWud1HRL_95GIxB3YtVKbmzNPKVesFniOI6qw_R8Y_2UfOd.webp"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

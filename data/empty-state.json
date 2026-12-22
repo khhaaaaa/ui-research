@@ -1,0 +1,338 @@
+{
+  "topic": "empty-state",
+  "type": "component",
+  "category": "feedback",
+  "title": "Empty state",
+  "summary": "An indication to the user that there is no data to display in the current view; it often includes an alternative action (e.g. try a different search term).",
+  "fetched_at": "2026-12-22",
+  "collections": [
+    {
+      "id": "empty-state",
+      "title": "Empty state",
+      "source": "component-gallery",
+      "source_url": "https://component.gallery/components/empty-state/",
+      "platform": "web",
+      "summary": "An indication to the user that there is no data to display in the current view; it often includes an alternative action (e.g. try a different search term).",
+      "attributes": {
+        "emoji": "📭",
+        "other_names": [],
+        "og_image": "https://component.gallery/open-graph/empty-state.png"
+      },
+      "items": [
+        {
+          "order": 1,
+          "title": "Empty",
+          "note": "",
+          "image": "images/empty-state/empty-state-001-ant-design.webp",
+          "url": "https://ant.design/components/empty",
+          "labels": {
+            "design_system": [
+              "Ant Design"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility issues",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/m5Tq27S7sRX0hDLod0p5g5vFekDh9qp0F7-huFUP8Fg_ZQy446.webp"
+        },
+        {
+          "order": 2,
+          "title": "Empty state",
+          "note": "",
+          "image": "images/empty-state/empty-state-002-atlassian-design-system.webp",
+          "url": "https://atlassian.design/components/empty-state/examples",
+          "labels": {
+            "design_system": [
+              "Atlassian Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/c6_RsnxPTcomu7rViLna2fXPJEY-7buAZq1j7DcGix8_2wW69U.webp"
+        },
+        {
+          "order": 3,
+          "title": "Empty State",
+          "note": "",
+          "image": "images/empty-state/empty-state-003-base-web.webp",
+          "url": "https://baseweb.design/components/empty-state/",
+          "labels": {
+            "design_system": [
+              "Base Web"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/wzMmB82X5eKsrNudGtKsLwNbsRn_c4T6JXlEE2NSaTk_1T8Qb3.webp"
+        },
+        {
+          "order": 4,
+          "title": "Non-ideal state",
+          "note": "",
+          "image": "images/empty-state/empty-state-004-blueprint.webp",
+          "url": "https://blueprintjs.com/docs/#core/components/non-ideal-state",
+          "labels": {
+            "design_system": [
+              "Blueprint"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/xpC8q8o9YABsI_1ClXBwFb_dgRuy6-sdhsD9BC9CAZc_ZDFObI.webp"
+        },
+        {
+          "order": 5,
+          "title": "Empty State",
+          "note": "",
+          "image": "images/empty-state/empty-state-005-chakra-ui.webp",
+          "url": "https://chakra-ui.com/docs/components/empty-state",
+          "labels": {
+            "design_system": [
+              "Chakra UI"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/bzYi1tUOkS9R3hk2Zhq4JcP7UTm6IBvf8F0vdskvKkY_68ipf.webp"
+        },
+        {
+          "order": 6,
+          "title": "Empty state",
+          "note": "",
+          "image": "images/empty-state/empty-state-006-coral.webp",
+          "url": "https://design.talend.com/?path=/docs/feedback-emptystate--docs",
+          "labels": {
+            "design_system": [
+              "Coral"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/LMjMldsUPM-pvR9xWIHHjY5Y92UtwHzDSCWrdwyCNzo_15NBAd.webp"
+        },
+        {
+          "order": 7,
+          "title": "Empty prompt",
+          "note": "",
+          "image": "images/empty-state/empty-state-007-elastic-ui-framework.webp",
+          "url": "https://eui.elastic.co/docs/components/display/empty-prompt/",
+          "labels": {
+            "design_system": [
+              "Elastic UI framework"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/JKKpQWwP0mAcwbrB7_QYD2CKV5AmlB5NAEutUDs3ghc_Zz9Cm.webp"
+        },
+        {
+          "order": 8,
+          "title": "Empty State",
+          "note": "",
+          "image": "images/empty-state/empty-state-008-geist-design-system.webp",
+          "url": "https://vercel.com/geist/empty-state",
+          "labels": {
+            "design_system": [
+              "Geist Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/WdvcZNF-passJ77nH_qITzYFQpBUzKbKnQ_tYarj3Sk_2gRFfK.webp"
+        },
+        {
+          "order": 9,
+          "title": "Empty state",
+          "note": "",
+          "image": "images/empty-state/empty-state-009-morningstar-product-system.webp",
+          "url": "https://design.morningstar.com/systems/product/components/empty-state",
+          "labels": {
+            "design_system": [
+              "Morningstar Product System"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/gTSkC2sze_FCD4e1tYTVgzHZhpmTpSuP_mbCJ2Kx8PM_Z9v4pj.webp"
+        },
+        {
+          "order": 10,
+          "title": "Empty State",
+          "note": "",
+          "image": "images/empty-state/empty-state-010-nessie.webp",
+          "url": "https://design.ns.nl/4a05a30ad/p/477879-empty-state",
+          "labels": {
+            "design_system": [
+              "Nessie"
+            ],
+            "tech": [
+              "Web Components",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/f90xOCUFWjZTKLUYlUjEpX12EOd90w2M3RIvGldCWKk_Z1l1FbI.webp"
+        },
+        {
+          "order": 11,
+          "title": "Empty state",
+          "note": "",
+          "image": "images/empty-state/empty-state-011-nord-design-system.webp",
+          "url": "https://nordhealth.design/components/empty-state/",
+          "labels": {
+            "design_system": [
+              "Nord Design System"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/N6YkzUUspWi3XTyQAmdFKEJ9KIaHkDx0ICQ4xZu8-BA_11gCVL.webp"
+        },
+        {
+          "order": 12,
+          "title": "Empty state",
+          "note": "",
+          "image": "images/empty-state/empty-state-012-patternfly.webp",
+          "url": "https://www.patternfly.org/components/empty-state",
+          "labels": {
+            "design_system": [
+              "PatternFly"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Tone of voice",
+              "Open source",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/vfviU4yjs3KWl18NVdHj_tmjhytqDM1wwiRAHbfovoU_Z240FrK.webp"
+        },
+        {
+          "order": 13,
+          "title": "Blankslate",
+          "note": "",
+          "image": "images/empty-state/empty-state-013-primer.webp",
+          "url": "https://primer.style/design/components/blankslate",
+          "labels": {
+            "design_system": [
+              "Primer"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/8ZIb3DbMwRhDbUWQlZ-gbWdh3VFO8bdFnsEF-1FXRwI_Z1NfGmy.webp"
+        },
+        {
+          "order": 14,
+          "title": "Empty State",
+          "note": "",
+          "image": "images/empty-state/empty-state-014-seeds.webp",
+          "url": "https://sproutsocial.com/seeds/components/empty-state",
+          "labels": {
+            "design_system": [
+              "Seeds"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/mHn4C1KV3p-TqVTWC6q9G1AuaGo3xa4Mkzn8YlpOH5A_Z2d84oo.webp"
+        },
+        {
+          "order": 15,
+          "title": "Empty state",
+          "note": "",
+          "image": "images/empty-state/empty-state-015-stacks.webp",
+          "url": "https://stackoverflow.design/product/components/empty-states",
+          "labels": {
+            "design_system": [
+              "Stacks"
+            ],
+            "tech": [
+              "Stimulus"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/NJBBZs21WwLRyvQAQjdg1cxAXR3Op7k585WzIBn6in8_jOGV0.webp"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

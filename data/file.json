@@ -1,0 +1,151 @@
+{
+  "topic": "file",
+  "type": "component",
+  "category": "content",
+  "title": "File",
+  "summary": "A representation of a file such as an uploaded attachment or a downloadable PDF.",
+  "fetched_at": "2026-12-22",
+  "collections": [
+    {
+      "id": "file",
+      "title": "File",
+      "source": "component-gallery",
+      "source_url": "https://component.gallery/components/file/",
+      "platform": "web",
+      "summary": "A representation of a file such as an uploaded attachment or a downloadable PDF.",
+      "attributes": {
+        "emoji": "📑",
+        "other_names": [
+          "Attachment",
+          "Download"
+        ],
+        "og_image": "https://component.gallery/open-graph/file.png"
+      },
+      "items": [
+        {
+          "order": 1,
+          "title": "Download",
+          "note": "",
+          "image": "images/file/file-001-brighton-hove-city-council-website-pattern-library.webp",
+          "url": "http://design.brighton-hove.gov.uk/website-pattern-library.php?p=downloads-page",
+          "labels": {
+            "design_system": [
+              "Brighton & Hove City Council Website pattern library"
+            ],
+            "tech": [],
+            "features": [
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/RGlAmTdl_Ayn_alaoHb9hCvY-btHmxQPm4dehTYlbzA_2bC706.webp"
+        },
+        {
+          "order": 2,
+          "title": "Related documents",
+          "note": "",
+          "image": "images/file/file-002-brighton-hove-city-council-website-pattern-library.webp",
+          "url": "http://design.brighton-hove.gov.uk/website-pattern-library.php?p=supporting-content-documents",
+          "labels": {
+            "design_system": [
+              "Brighton & Hove City Council Website pattern library"
+            ],
+            "tech": [],
+            "features": [
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/42uCgvfzvrPKhoWH3prZE5HXagygYeO1DCFwKi8Nsac_ZCp72v.webp"
+        },
+        {
+          "order": 3,
+          "title": "File",
+          "note": "",
+          "image": "images/file/file-003-lightning-design-system.webp",
+          "url": "https://www.lightningdesignsystem.com/components/files/",
+          "labels": {
+            "design_system": [
+              "Lightning Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/SMnBJ6FQJPxZnUaBln8ovoDpVSyegxmofeNnCd8brPA_20l9xb.webp"
+        },
+        {
+          "order": 4,
+          "title": "Download",
+          "note": "",
+          "image": "images/file/file-004-nucleus-design-system.webp",
+          "url": "https://britishgas.design/docs/components/ns-download",
+          "labels": {
+            "design_system": [
+              "Nucleus Design System"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/_ztAuZFIVCmcwP-pyQngJTbIEeszWwcxls3vsTHyaE8_6BWAg.webp"
+        },
+        {
+          "order": 5,
+          "title": "Document list",
+          "note": "",
+          "image": "images/file/file-005-ons-design-system.webp",
+          "url": "https://ons-design-system.netlify.app/components/document-list/",
+          "labels": {
+            "design_system": [
+              "ONS Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Nunjucks",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/_z7prRIo32MKqVZ1cwUQTl650xaL8eB1QVUuz5BFhjw_1xxeCO.webp"
+        },
+        {
+          "order": 6,
+          "title": "File download",
+          "note": "",
+          "image": "images/file/file-006-west-midlands-network-design-system.webp",
+          "url": "https://designsystem.tfwm.org.uk/components/file-download/",
+          "labels": {
+            "design_system": [
+              "West Midlands Network Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Nunjucks",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/0CbVGQ1UOU3SiYFFQDxex5ihlofFrzG80P_ARNCKv7s_1yUaW.webp"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,221 @@
+{
+  "topic": "hero",
+  "type": "component",
+  "category": "content",
+  "title": "Hero",
+  "summary": "A large banner, usually appearing as one of the first items on a page; it often contains a full-width image.",
+  "fetched_at": "2026-12-22",
+  "collections": [
+    {
+      "id": "hero",
+      "title": "Hero",
+      "source": "component-gallery",
+      "source_url": "https://component.gallery/components/hero/",
+      "platform": "web",
+      "summary": "A large banner, usually appearing as one of the first items on a page; it often contains a full-width image.",
+      "attributes": {
+        "emoji": "🦸🏻‍♂️",
+        "other_names": [
+          "Jumbotron",
+          "Banner"
+        ],
+        "og_image": "https://component.gallery/open-graph/hero.png"
+      },
+      "items": [
+        {
+          "order": 1,
+          "title": "Hero",
+          "note": "",
+          "image": "images/hero/hero-001-bulma.webp",
+          "url": "https://bulma.io/documentation/layout/hero/",
+          "labels": {
+            "design_system": [
+              "Bulma"
+            ],
+            "tech": [
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility issues",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/q8XBZZopP5SgoD7GBifztcvlq6isdOVA2bX4jXHnxzw_1VftVq.webp"
+        },
+        {
+          "order": 2,
+          "title": "Hero Area",
+          "note": "",
+          "image": "images/hero/hero-002-duet-design-system.webp",
+          "url": "https://www.duetds.com/components/hero/",
+          "labels": {
+            "design_system": [
+              "Duet Design System"
+            ],
+            "tech": [
+              "Angular",
+              "Vue",
+              "React"
+            ],
+            "features": [
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Pjo2ZyX1xgBVmClyKxTd-e58uYB8_QFYs3shlRgTdpE_Z1InhIJ.webp"
+        },
+        {
+          "order": 3,
+          "title": "Hero",
+          "note": "",
+          "image": "images/hero/hero-003-elisa-design-system.webp",
+          "url": "https://designsystem.elisa.fi/9b207b2c3/p/2044c3-hero",
+          "labels": {
+            "design_system": [
+              "Elisa Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/K92e2j2Y4A_Sapae7MH5mlhJZ7QELFWoZnueDT2tSGA_ZVuKTm.webp"
+        },
+        {
+          "order": 4,
+          "title": "Jumbotron",
+          "note": "",
+          "image": "images/hero/hero-004-flowbite.webp",
+          "url": "https://flowbite.com/docs/components/jumbotron/",
+          "labels": {
+            "design_system": [
+              "Flowbite"
+            ],
+            "tech": [
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Open source",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/1SbeUXDT2vJPep8kGJ6Qk0jNjyXcucCqsUWzFelZzDo_Z1vMcoP.webp"
+        },
+        {
+          "order": 5,
+          "title": "Masthead",
+          "note": "",
+          "image": "images/hero/hero-005-giffgaff-design-system.webp",
+          "url": "https://www.giffgaff.design/components/for-web/masthead/",
+          "labels": {
+            "design_system": [
+              "giffgaff design system"
+            ],
+            "tech": [],
+            "features": [
+              "Usage guidelines",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/owTOijckBR1rWWFxUR3xDwIfxsLTC35p_hVZ3vNZcsY_2AMaD.webp"
+        },
+        {
+          "order": 6,
+          "title": "Hero",
+          "note": "",
+          "image": "images/hero/hero-006-nessie.webp",
+          "url": "https://design.ns.nl/4a05a30ad/p/853b22-hero",
+          "labels": {
+            "design_system": [
+              "Nessie"
+            ],
+            "tech": [
+              "Web Components",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/qWX4MukGliP9GoHWkfPkqpQREgvGS08lJkj5HQNpydQ_Z1y8Xiq.webp"
+        },
+        {
+          "order": 7,
+          "title": "Hero",
+          "note": "",
+          "image": "images/hero/hero-007-ons-design-system.webp",
+          "url": "https://ons-design-system.netlify.app/components/hero/",
+          "labels": {
+            "design_system": [
+              "ONS Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Nunjucks",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/GSSJCygmktYqhyU4oV6JIxjM5tkBvJIJ98vZef1FGE0_194Gu7.webp"
+        },
+        {
+          "order": 8,
+          "title": "Hero",
+          "note": "",
+          "image": "images/hero/hero-008-ustyle.webp",
+          "url": "https://ustyle.guide/pattern-library/components.html#hero",
+          "labels": {
+            "design_system": [
+              "uStyle"
+            ],
+            "tech": [
+              "Sass"
+            ],
+            "features": [
+              "Tone of voice",
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/qYmzSA3BGQNeIi34t3IB0YOEApA5mex987NWbQ7AMqs_Z2kWUak.webp"
+        },
+        {
+          "order": 9,
+          "title": "Hero",
+          "note": "",
+          "image": "images/hero/hero-009-w3c-design-system.webp",
+          "url": "https://design-system.w3.org/components/hero.html",
+          "labels": {
+            "design_system": [
+              "W3C design system"
+            ],
+            "tech": [
+              "Sass",
+              "Vanilla JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/yt9TcgEFti_BtmsS197xsFrU7cjGNYV_xiUPeunJlpc_1cvA7Q.webp"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

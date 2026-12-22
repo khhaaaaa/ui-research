@@ -1,0 +1,696 @@
+{
+  "topic": "onboarding-todo-apps",
+  "type": "flow",
+  "category": "onboarding",
+  "title": "Onboarding: Todoist vs TickTick",
+  "summary": "2 app quản lý công việc cá nhân trên iOS, từ lúc mở app lần đầu tới màn chính.",
+  "fetched_at": "2026-12-22",
+  "collections": [
+    {
+      "id": "todoist-onboarding",
+      "title": "Todoist · Onboarding",
+      "source": "mobbin",
+      "source_url": "https://mobbin.com/flows/820b97fa-9f23-4a77-a43f-a09b857f477f?tab=screens",
+      "platform": "ios",
+      "summary": "Đăng ký → 1 câu hỏi mục đích sử dụng → hồ sơ → bật thông báo → vào màn Today.",
+      "attributes": {
+        "app": "Todoist",
+        "mobbin_flow_id": "820b97fa-9f23-4a77-a43f-a09b857f477f",
+        "mobbin_flow_name": "Onboarding",
+        "query": "Todoist onboarding",
+        "brand_color": "#e44332"
+      },
+      "items": [
+        {
+          "order": 1,
+          "source_id": "4d70a3b4-0760-4c07-8bd8-7af152f283bd",
+          "title": "Splash",
+          "note": "Logo trên nền trắng.",
+          "image": "images/onboarding-todo-apps/todoist-onboarding-01.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "splash"
+            ]
+          }
+        },
+        {
+          "order": 2,
+          "source_id": "ba71705b-58d7-4538-96bc-009879bde2f2",
+          "title": "Màn chào + chọn cách đăng nhập",
+          "note": "Tagline \"Organize your work and life, finally.\" kèm minh hoạ. 3 nút: Apple, Google, Email.",
+          "image": "images/onboarding-todo-apps/todoist-onboarding-02.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "auth"
+            ]
+          }
+        },
+        {
+          "order": 3,
+          "source_id": "8a8279aa-41b7-4862-a122-edbb85c9d045",
+          "title": "Chọn Email",
+          "note": "Bấm Email mở menu nhỏ: Log in with Email / Sign up with Email.",
+          "image": "images/onboarding-todo-apps/todoist-onboarding-03.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "auth"
+            ]
+          }
+        },
+        {
+          "order": 4,
+          "source_id": "4dd65e2f-e9f7-4517-ab82-9e8556cba97f",
+          "title": "Form đăng ký",
+          "note": "Email và mật khẩu trên cùng 1 màn, bàn phím gợi ý email sẵn.",
+          "image": "images/onboarding-todo-apps/todoist-onboarding-04.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "auth"
+            ]
+          }
+        },
+        {
+          "order": 5,
+          "source_id": "e8ac0156-0e54-4c0e-b5a6-fc4e7a2100cf",
+          "title": "Form đã điền",
+          "note": "Nút Sign Up sáng lên khi đủ thông tin.",
+          "image": "images/onboarding-todo-apps/todoist-onboarding-05.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "auth"
+            ]
+          }
+        },
+        {
+          "order": 6,
+          "source_id": "bbb4c7bf-22f3-4bac-85b6-23b2d83fea31",
+          "title": "Dùng Todoist để làm gì?",
+          "note": "Chọn nhiều: Personal, Work, Education. Nút Continue mờ khi chưa chọn.",
+          "image": "images/onboarding-todo-apps/todoist-onboarding-06.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "personalization"
+            ]
+          }
+        },
+        {
+          "order": 7,
+          "source_id": "ff3bba57-c7c8-4599-b2c1-ae9c76027709",
+          "title": "Đã chọn",
+          "note": "Chọn cả 3, Continue bật.",
+          "image": "images/onboarding-todo-apps/todoist-onboarding-07.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "personalization"
+            ]
+          }
+        },
+        {
+          "order": 8,
+          "source_id": "27c10bbd-b16b-4590-8470-d065db9190e6",
+          "title": "Hồ sơ",
+          "note": "\"Thanks for your answers 🎉\". Avatar chữ cái đầu, tên lấy từ email.",
+          "image": "images/onboarding-todo-apps/todoist-onboarding-08.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "profile"
+            ]
+          }
+        },
+        {
+          "order": 9,
+          "source_id": "4f3b79ea-b21a-45d7-a3e8-5f730321a4a2",
+          "title": "Tải ảnh",
+          "note": "Action sheet: Take Photo / Choose from Photos.",
+          "image": "images/onboarding-todo-apps/todoist-onboarding-09.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "profile"
+            ]
+          }
+        },
+        {
+          "order": 10,
+          "source_id": "639f1e2a-41ec-4688-b0fd-9afac9f862ff",
+          "title": "Ảnh đã lên",
+          "note": "Avatar có thêm hoạ tiết trang trí.",
+          "image": "images/onboarding-todo-apps/todoist-onboarding-10.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "profile"
+            ]
+          }
+        },
+        {
+          "order": 11,
+          "source_id": "28057b65-38be-4d42-9820-dc442e594bc2",
+          "title": "Sửa tên",
+          "note": "Đổi tên hiển thị, rồi bấm Launch Todoist.",
+          "image": "images/onboarding-todo-apps/todoist-onboarding-11.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "profile"
+            ]
+          }
+        },
+        {
+          "order": 12,
+          "source_id": "86ede5c0-0389-4242-a05d-ad2bbe34c86f",
+          "title": "Support healthy habits",
+          "note": "Màn tự thiết kế trước popup hệ thống: Morning overview, Evening review, Onboarding assistant. Nút Enable góc trên.",
+          "image": "images/onboarding-todo-apps/todoist-onboarding-12.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "permission"
+            ]
+          }
+        },
+        {
+          "order": 13,
+          "source_id": "9c6d6e3e-ceed-4157-aaad-22c49ddcf930",
+          "title": "Đã bật thông báo",
+          "note": "Cả 3 công tắc bật.",
+          "image": "images/onboarding-todo-apps/todoist-onboarding-13.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "permission"
+            ]
+          }
+        },
+        {
+          "order": 14,
+          "source_id": "1dc84f25-fcc6-4d5c-96ac-26b1ccfe725d",
+          "title": "Today trống",
+          "note": "\"You're all done for today! #TodoistZero\" + nút + để thêm task.",
+          "image": "images/onboarding-todo-apps/todoist-onboarding-14.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "home"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ticktick-onboarding",
+      "title": "TickTick · Onboarding",
+      "source": "mobbin",
+      "source_url": "https://mobbin.com/flows/ba7ff605-09f2-4d6d-b18e-0593572cc126?tab=screens",
+      "platform": "ios",
+      "summary": "Giới thiệu → đăng ký → chọn tính năng, list, theme (có preview) → paywall dùng thử → list Welcome có task hướng dẫn.",
+      "attributes": {
+        "app": "TickTick",
+        "mobbin_flow_id": "ba7ff605-09f2-4d6d-b18e-0593572cc126",
+        "mobbin_flow_name": "Onboarding",
+        "query": "TickTick onboarding",
+        "brand_color": "#4772fa"
+      },
+      "items": [
+        {
+          "order": 1,
+          "source_id": "e75d9cce-3ae7-4154-b204-c75d65993a87",
+          "title": "Splash",
+          "note": "Logo dấu tick.",
+          "image": "images/onboarding-todo-apps/ticktick-onboarding-01.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "splash"
+            ]
+          }
+        },
+        {
+          "order": 2,
+          "source_id": "36876fe3-8fed-4b43-83c3-c3a5f1ff9b23",
+          "title": "Giới thiệu giá trị",
+          "note": "Checklist tự gạch dần từng việc, \"Quick task capture · Stay organized\". Có Skip.",
+          "image": "images/onboarding-todo-apps/ticktick-onboarding-02.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "value-prop"
+            ]
+          }
+        },
+        {
+          "order": 3,
+          "source_id": "0841df6d-4d23-434f-9a62-f0237486b085",
+          "title": "Chọn cách đăng nhập",
+          "note": "Google, Email (nút chính), Apple, More.",
+          "image": "images/onboarding-todo-apps/ticktick-onboarding-03.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "auth"
+            ]
+          }
+        },
+        {
+          "order": 4,
+          "source_id": "8d71cea0-4d5b-47a7-bc29-53e5ad588ce1",
+          "title": "Nhập email",
+          "note": "\"Sign in / Sign up\" gộp chung, chỉ 1 ô email.",
+          "image": "images/onboarding-todo-apps/ticktick-onboarding-04.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "auth"
+            ]
+          }
+        },
+        {
+          "order": 5,
+          "source_id": "17d958fe-5f5a-4a50-b744-c501134e4827",
+          "title": "Email đã điền",
+          "note": "Bấm Next để hệ thống tự biết là đăng nhập hay đăng ký.",
+          "image": "images/onboarding-todo-apps/ticktick-onboarding-05.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "auth"
+            ]
+          }
+        },
+        {
+          "order": 6,
+          "source_id": "5d80deec-ff45-4f60-8b56-641e8b7a3bee",
+          "title": "Tạo mật khẩu",
+          "note": "Màn Sign Up riêng cho mật khẩu, hiện lại email đã nhập.",
+          "image": "images/onboarding-todo-apps/ticktick-onboarding-06.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "auth"
+            ]
+          }
+        },
+        {
+          "order": 7,
+          "source_id": "5c80340f-eb87-4f6e-b091-3feff1202aeb",
+          "title": "Mật khẩu đã điền",
+          "note": "Bấm Sign Up.",
+          "image": "images/onboarding-todo-apps/ticktick-onboarding-07.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "auth"
+            ]
+          }
+        },
+        {
+          "order": 8,
+          "source_id": "56c1074a-5dff-4035-9db0-b97de3a7893d",
+          "title": "Chọn tính năng",
+          "note": "Task, Calendar, Eisenhower Matrix, Pomodoro, Habit Tracker, Countdown. Phía trên là preview tab bar.",
+          "image": "images/onboarding-todo-apps/ticktick-onboarding-08.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "personalization"
+            ]
+          }
+        },
+        {
+          "order": 9,
+          "source_id": "3f4051e1-55dc-4a29-bf9a-65c3436f4f78",
+          "title": "Tính năng đã chọn",
+          "note": "Chọn thêm thì tab bar trong preview có thêm icon.",
+          "image": "images/onboarding-todo-apps/ticktick-onboarding-09.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "personalization"
+            ]
+          }
+        },
+        {
+          "order": 10,
+          "source_id": "b86d8fbb-baee-440c-87cc-b959750edaee",
+          "title": "Chọn list",
+          "note": "Work, Personal, Shopping, Learning, Wish List, Fitness. Preview sidebar đổi theo.",
+          "image": "images/onboarding-todo-apps/ticktick-onboarding-10.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "personalization"
+            ]
+          }
+        },
+        {
+          "order": 11,
+          "source_id": "177d2430-24c8-46a2-ab4d-211c47fe5208",
+          "title": "Chọn màu theme",
+          "note": "Dải màu, preview lịch đổi màu ngay.",
+          "image": "images/onboarding-todo-apps/ticktick-onboarding-11.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "personalization"
+            ]
+          }
+        },
+        {
+          "order": 12,
+          "source_id": "c9c33f95-cf5c-405d-bb99-2bab00544ddc",
+          "title": "Paywall",
+          "note": "Nền tối, huy hiệu giải thưởng, \"TickTick Premium 7-Day Free Trial\", $35.99/năm, công tắc nhắc trước khi hết trial, nút Try it Free. Có nút X đóng.",
+          "image": "images/onboarding-todo-apps/ticktick-onboarding-12.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "paywall"
+            ]
+          }
+        },
+        {
+          "order": 13,
+          "source_id": "16cbb39b-d8fa-44b3-941d-8e71064bae44",
+          "title": "List Welcome",
+          "note": "Task mẫu: Getting Started, Key Features, Explore More. Học cách dùng bằng chính task.",
+          "image": "images/onboarding-todo-apps/ticktick-onboarding-13.jpg",
+          "url": null,
+          "labels": {
+            "stage": [
+              "home"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "report": {
+    "purpose": "Đưa người mới từ lúc mở app tới lúc sẵn sàng thêm việc: tạo tài khoản, cho app biết mình dùng vào việc gì, rồi vào màn chính. Hai app cùng mục tiêu nhưng đặt trọng tâm khác nhau: Todoist giữ ngắn và làm tài khoản thành của mình, TickTick dùng onboarding để cấu hình app và bán gói Premium.",
+    "differences": [
+      {
+        "title": "Màn giới thiệu riêng hay ghép vào đăng nhập",
+        "note": "TickTick có 1 màn riêng (checklist tự gạch, có Skip). Todoist chỉ để 1 câu tagline trên màn chọn cách đăng nhập.",
+        "refs": [
+          "ticktick-onboarding#2",
+          "todoist-onboarding#2"
+        ]
+      },
+      {
+        "title": "Đăng ký email: 1 màn hay 2 màn",
+        "note": "Todoist hỏi email và mật khẩu cùng lúc. TickTick hỏi email trước, tự biết là đăng nhập hay đăng ký, rồi mới hỏi mật khẩu.",
+        "refs": [
+          "todoist-onboarding#4",
+          "ticktick-onboarding#4",
+          "ticktick-onboarding#6"
+        ]
+      },
+      {
+        "title": "Cá nhân hoá: hỏi để biết hay để cấu hình",
+        "note": "Todoist hỏi 1 câu (Personal / Work / Education). TickTick cho chọn tính năng, list, màu, và preview app đổi ngay.",
+        "refs": [
+          "todoist-onboarding#6",
+          "ticktick-onboarding#8",
+          "ticktick-onboarding#10",
+          "ticktick-onboarding#11"
+        ]
+      },
+      {
+        "title": "Đoạn cuối: thông báo hay paywall",
+        "note": "Todoist dành 4 màn cho hồ sơ rồi xin thông báo. TickTick bỏ hồ sơ, kết thúc bằng paywall dùng thử 7 ngày.",
+        "refs": [
+          "todoist-onboarding#8",
+          "todoist-onboarding#12",
+          "ticktick-onboarding#12"
+        ]
+      },
+      {
+        "title": "Màn đầu tiên: trống hay có sẵn việc",
+        "note": "Todoist mở Today trống. TickTick mở list \"Welcome\" có task hướng dẫn.",
+        "refs": [
+          "todoist-onboarding#14",
+          "ticktick-onboarding#13"
+        ]
+      }
+    ],
+    "states": [
+      {
+        "title": "Nút bị khoá tới khi đủ dữ liệu",
+        "note": "Continue / Sign Up mờ, sáng lên khi đã điền hoặc đã chọn.",
+        "refs": [
+          "todoist-onboarding#6",
+          "todoist-onboarding#7",
+          "todoist-onboarding#5",
+          "ticktick-onboarding#5"
+        ]
+      },
+      {
+        "title": "Form đã điền",
+        "note": "Mỗi app có màn riêng cho lúc form đã đủ, nút chính được bật.",
+        "refs": [
+          "todoist-onboarding#5",
+          "ticktick-onboarding#5",
+          "ticktick-onboarding#7"
+        ]
+      },
+      {
+        "title": "Lựa chọn đang được áp dụng",
+        "note": "Chọn thêm tính năng thì tab bar trong preview thêm icon, đổi màu thì lịch đổi màu ngay.",
+        "refs": [
+          "ticktick-onboarding#9",
+          "ticktick-onboarding#11"
+        ]
+      },
+      {
+        "title": "Xin quyền thông báo",
+        "note": "Màn tự thiết kế với 3 công tắc, chuyển sang trạng thái đã bật.",
+        "refs": [
+          "todoist-onboarding#12",
+          "todoist-onboarding#13"
+        ]
+      },
+      {
+        "title": "Paywall dùng thử",
+        "note": "Giá, thời hạn trial, công tắc nhắc trước khi hết trial, nút X để đóng.",
+        "refs": [
+          "ticktick-onboarding#12"
+        ]
+      },
+      {
+        "title": "Trống và không trống",
+        "note": "Todoist: Today trống với lời khen \"#TodoistZero\". TickTick: list có sẵn task. Cả hai flow không có màn lỗi hay đang tải.",
+        "refs": [
+          "todoist-onboarding#14",
+          "ticktick-onboarding#13"
+        ]
+      }
+    ],
+    "naming": [
+      {
+        "title": "Nút cuối nói việc sắp xảy ra",
+        "note": "\"Launch Todoist\", \"Try it Free\": động từ + lợi ích, không dùng \"Next\" chung chung.",
+        "refs": [
+          "todoist-onboarding#11",
+          "ticktick-onboarding#12"
+        ]
+      },
+      {
+        "title": "Gộp hay tách đăng nhập / đăng ký",
+        "note": "TickTick ghi chung \"Sign in / Sign up\". Todoist tách \"Log in with Email\" và \"Sign up with Email\" trong một menu.",
+        "refs": [
+          "ticktick-onboarding#4",
+          "todoist-onboarding#3"
+        ]
+      },
+      {
+        "title": "Tiêu đề xin quyền nói lợi ích",
+        "note": "Todoist đặt tên màn là \"Support healthy habits\" thay vì nhắc tới thông báo.",
+        "refs": [
+          "todoist-onboarding#12"
+        ]
+      },
+      {
+        "title": "Giọng thân thiện, có cảm xúc",
+        "note": "\"Thanks for your answers 🎉\", \"You're all done for today! #TodoistZero\".",
+        "refs": [
+          "todoist-onboarding#8",
+          "todoist-onboarding#14"
+        ]
+      }
+    ],
+    "do": [
+      {
+        "title": "Cho thấy ngay kết quả của mỗi lựa chọn",
+        "note": "Preview đổi theo từng lựa chọn giúp người dùng hiểu vì sao app hỏi, và thấy app đã thành của mình.",
+        "refs": [
+          "ticktick-onboarding#9",
+          "ticktick-onboarding#10",
+          "ticktick-onboarding#11"
+        ]
+      },
+      {
+        "title": "Xin quyền bằng màn tự thiết kế",
+        "note": "Gắn với thói quen cụ thể, nói rõ sẽ nhận gì (tổng quan buổi sáng, review buổi tối) trước khi hiện popup hệ thống.",
+        "refs": [
+          "todoist-onboarding#12"
+        ]
+      },
+      {
+        "title": "Hỏi email trước, tự nhận biết tài khoản",
+        "note": "Người dùng không phải nhớ mình đã có tài khoản hay chưa.",
+        "refs": [
+          "ticktick-onboarding#4",
+          "ticktick-onboarding#5"
+        ]
+      },
+      {
+        "title": "Thay màn trống bằng task mẫu",
+        "note": "Task hướng dẫn vừa dạy cách dùng, vừa cho tick xong việc đầu tiên ngay.",
+        "refs": [
+          "ticktick-onboarding#13"
+        ]
+      },
+      {
+        "title": "Paywall có công tắc nhắc trước khi hết trial",
+        "note": "Giảm nỗi lo bị trừ tiền nên người dùng dễ bấm dùng thử hơn.",
+        "refs": [
+          "ticktick-onboarding#12"
+        ]
+      }
+    ],
+    "avoid": [
+      {
+        "title": "Hỏi mà không dùng câu trả lời",
+        "note": "Câu hỏi Personal / Work / Education không đổi gì thấy được trong flow, chỉ thêm một bước.",
+        "refs": [
+          "todoist-onboarding#6",
+          "todoist-onboarding#7"
+        ]
+      },
+      {
+        "title": "Hồ sơ dài trong onboarding",
+        "note": "4 màn tên và ảnh đại diện trước khi người dùng thấy app. Có thể để sau.",
+        "refs": [
+          "todoist-onboarding#8",
+          "todoist-onboarding#9",
+          "todoist-onboarding#10",
+          "todoist-onboarding#11"
+        ]
+      },
+      {
+        "title": "Kết thúc ở màn trống",
+        "note": "Người mới phải tự nghĩ task đầu tiên, dễ thoát ngay sau onboarding.",
+        "refs": [
+          "todoist-onboarding#14"
+        ]
+      },
+      {
+        "title": "Chặn bằng paywall trước khi thấy app",
+        "note": "Paywall là màn cuối trước khi vào app. Nút X có nhưng nhỏ ở góc.",
+        "refs": [
+          "ticktick-onboarding#12"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobbin: Todoist · Onboarding (iOS, 14 màn)",
+        "url": "https://mobbin.com/flows/820b97fa-9f23-4a77-a43f-a09b857f477f?tab=screens"
+      },
+      {
+        "label": "Mobbin: TickTick · Onboarding (iOS, 13 màn)",
+        "url": "https://mobbin.com/flows/ba7ff605-09f2-4d6d-b18e-0593572cc126?tab=screens"
+      }
+    ]
+  },
+  "comparison": {
+    "rows": [
+      {
+        "dimension": "Giới thiệu giá trị trước đăng ký",
+        "values": {
+          "todoist-onboarding": "Không có màn riêng: 1 câu tagline + minh hoạ ngay trên màn đăng nhập",
+          "ticktick-onboarding": "Có 1 màn riêng (checklist tự tick dần, \"Quick task capture\") có nút Skip"
+        }
+      },
+      {
+        "dimension": "Đăng ký",
+        "values": {
+          "todoist-onboarding": "Apple / Google / Email. Email: form gộp email + mật khẩu trên 1 màn",
+          "ticktick-onboarding": "Google / Email / Apple. Email: nhập email trước, mật khẩu ở màn sau (gộp Sign in / Sign up)"
+        }
+      },
+      {
+        "dimension": "Cá nhân hoá",
+        "values": {
+          "todoist-onboarding": "1 câu hỏi: dùng cho Personal / Work / Education (chọn nhiều)",
+          "ticktick-onboarding": "3 bước cấu hình thật: chọn tính năng → chọn list → chọn màu theme, có preview app phía trên đổi theo lựa chọn"
+        }
+      },
+      {
+        "dimension": "Hồ sơ",
+        "values": {
+          "todoist-onboarding": "Có: tên điền sẵn từ email, cho tải ảnh đại diện",
+          "ticktick-onboarding": "Không"
+        }
+      },
+      {
+        "dimension": "Xin thông báo / quyền",
+        "values": {
+          "todoist-onboarding": "Có màn riêng trước khi hỏi quyền hệ thống: bật Morning overview, Evening review, Onboarding assistant",
+          "ticktick-onboarding": "Không có trong flow"
+        }
+      },
+      {
+        "dimension": "Paywall",
+        "values": {
+          "todoist-onboarding": "Không",
+          "ticktick-onboarding": "Có, ở cuối: Premium dùng thử 7 ngày, $35.99/năm, có công tắc \"nhắc trước khi hết trial\""
+        }
+      },
+      {
+        "dimension": "Màn đầu tiên sau onboarding",
+        "values": {
+          "todoist-onboarding": "Today trống (\"You're all done for today! #TodoistZero\")",
+          "ticktick-onboarding": "List \"Welcome\" có sẵn các task hướng dẫn (Getting Started, Key Features)"
+        }
+      }
+    ]
+  },
+  "insights": [
+    {
+      "title": "Todoist: nhẹ, đi thẳng vào việc",
+      "points": [
+        "Chỉ hỏi 1 câu cá nhân hoá, không bắt cấu hình gì nhiều.",
+        "Bước hồ sơ tạo cảm giác \"đây là tài khoản của mình\", nhưng không ảnh hưởng gì tới sản phẩm.",
+        "Xin thông báo bằng màn tự thiết kế, nói rõ lợi ích (tổng quan buổi sáng, review buổi tối) trước khi hiện popup hệ thống.",
+        "Kết thúc ở màn Today trống: sạch sẽ, nhưng người mới phải tự nghĩ task đầu tiên."
+      ]
+    },
+    {
+      "title": "TickTick: cấu hình nhiều, kết thúc bằng paywall",
+      "points": [
+        "Lựa chọn trong onboarding đổi thẳng giao diện app (tab bar, list, màu), có preview nên người dùng thấy ngay kết quả.",
+        "Giới thiệu nhiều tính năng (Pomodoro, Habit, Eisenhower...), hợp với app có nhiều module.",
+        "Paywall đặt ngay sau phần cá nhân hoá, lúc người dùng vừa \"đầu tư\" công sức cấu hình.",
+        "Không để màn trống: list Welcome có task hướng dẫn, vừa dạy cách dùng vừa cho cảm giác tick xong việc đầu tiên."
+      ]
+    },
+    {
+      "title": "Điểm đáng thử cho app của mình",
+      "points": [
+        "Câu hỏi cá nhân hoá nên đổi thứ gì đó thấy được trong app (như TickTick), không chỉ để thu dữ liệu.",
+        "Màn xin thông báo kiểu Todoist: gắn với 1 thói quen cụ thể thay vì \"Cho phép thông báo\".",
+        "Thay màn trống bằng task mẫu / checklist làm quen.",
+        "Cả 2 app đều không cho tạo task thật trong onboarding: có thể thử 1 bước \"nhập việc đầu tiên\"."
+      ]
+    }
+  ],
+  "notes": []
+}

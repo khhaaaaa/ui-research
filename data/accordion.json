@@ -1,0 +1,2044 @@
+{
+  "topic": "accordion",
+  "type": "component",
+  "category": "content",
+  "title": "Accordion",
+  "summary": "An accordion is a vertical stack of interactive headings used to toggle the display of further information; each item can be 'collapsed' with just a short label visible or 'expanded' to show the full content.",
+  "fetched_at": "2026-12-22",
+  "collections": [
+    {
+      "id": "accordion",
+      "title": "Accordion",
+      "source": "component-gallery",
+      "source_url": "https://component.gallery/components/accordion/",
+      "platform": "web",
+      "summary": "An accordion is a vertical stack of interactive headings used to toggle the display of further information; each item can be 'collapsed' with just a short label visible or 'expanded' to show the full content.",
+      "attributes": {
+        "emoji": "🪗",
+        "other_names": [
+          "Arrow toggle",
+          "Collapse",
+          "Collapsible sections",
+          "Collapsible",
+          "Details",
+          "Disclosure",
+          "Expandable",
+          "Expander",
+          "ShowyHideyThing"
+        ],
+        "og_image": "https://component.gallery/open-graph/accordion.png"
+      },
+      "items": [
+        {
+          "order": 1,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-001-a11y-style-guide.webp",
+          "url": "https://a11y-style-guide.com/style-guide/section-navigation.html#kssref-navigation-accordion",
+          "labels": {
+            "design_system": [
+              "A11Y Style Guide"
+            ],
+            "tech": [
+              "jQuery"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Unmaintained",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/PBBsStNuxTOIQ1bcw5fiQ-XkOp_ZMEBbOmsAa7NXbyQ_ZfDkrQ.webp"
+        },
+        {
+          "order": 2,
+          "title": "Collapse",
+          "note": "",
+          "image": "images/accordion/accordion-002-ant-design.webp",
+          "url": "https://ant.design/components/collapse",
+          "labels": {
+            "design_system": [
+              "Ant Design"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility issues",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/vLvZflS1Q3S-Jg0LKf0Ugz3epEsC7vw9gu53RVTvX2k_Z1dfcmB.webp"
+        },
+        {
+          "order": 3,
+          "title": "Disclosure",
+          "note": "",
+          "image": "images/accordion/accordion-003-ariakit.webp",
+          "url": "https://ariakit.org/components/disclosure",
+          "labels": {
+            "design_system": [
+              "Ariakit"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Open source",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/YYwS463AmqFeU1LH8F0lczhsVSQpqTMj7nIAPummtBk_Z20Lh6i.webp"
+        },
+        {
+          "order": 4,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-004-auro.webp",
+          "url": "https://auro.alaskaair.com/components/auro/accordion",
+          "labels": {
+            "design_system": [
+              "Auro"
+            ],
+            "tech": [
+              "Web Components",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/VgUCiorv-mR9aBvXVC0pGofukdBncznv9mnz49OUwMk_ZofGVi.webp"
+        },
+        {
+          "order": 5,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-005-backpack.webp",
+          "url": "https://www.skyscanner.design/latest/components/accordion/web-sEshz9Z5",
+          "labels": {
+            "design_system": [
+              "Backpack"
+            ],
+            "tech": [
+              "Mobile",
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/wwjFyzNCV1drFUbP6tSPvjk0avJnwavRNPtvSNG2IEA_2oFLX5.webp"
+        },
+        {
+          "order": 6,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-006-base-web.webp",
+          "url": "https://baseweb.design/components/accordion/",
+          "labels": {
+            "design_system": [
+              "Base Web"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/qUzjR6EN1QOtomVpGtx-WoNMtaAQYwNpaZUjjTl47L0_1A5VrM.webp"
+        },
+        {
+          "order": 7,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-007-bbc-global-experience-language.webp",
+          "url": "https://www.bbc.co.uk/gel/guidelines/accordion",
+          "labels": {
+            "design_system": [
+              "BBC Global Experience Language"
+            ],
+            "tech": [],
+            "features": [
+              "Accessibility",
+              "Usage guidelines",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/ookCEQbcgWd7q571FRq6bFhW5uUUvbcf0qsq6aWeotc_5ia7I.webp"
+        },
+        {
+          "order": 8,
+          "title": "Collapse",
+          "note": "",
+          "image": "images/accordion/accordion-008-blueprint.webp",
+          "url": "https://blueprintjs.com/docs/#core/components/collapse",
+          "labels": {
+            "design_system": [
+              "Blueprint"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/u8gDdtQCmXbj-morIhKhm4EPHB8BJGgymnl7l8pAiWc_ErCq6.webp"
+        },
+        {
+          "order": 9,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-009-bolt-design-system.webp",
+          "url": "https://boltdesignsystem.com/pattern-lab/?p=viewall-components-accordion",
+          "labels": {
+            "design_system": [
+              "Bolt Design System"
+            ],
+            "tech": [
+              "Sass",
+              "Twig",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/E3YzFqUHtTQ8gbcTQYsXX8M4ElBAwV-lDk9k1sVMDwo_Z2wJ9XO.webp"
+        },
+        {
+          "order": 10,
+          "title": "Collapse",
+          "note": "",
+          "image": "images/accordion/accordion-010-bootstrap.webp",
+          "url": "https://getbootstrap.com/docs/4.3/components/collapse/",
+          "labels": {
+            "design_system": [
+              "Bootstrap"
+            ],
+            "tech": [
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/UDJz7p5ZDuvQe3Stbt0pLG1zw0R6DUN-AUbI1CfRJOQ_Z1uW9XN.webp"
+        },
+        {
+          "order": 11,
+          "title": "Expandable helper",
+          "note": "",
+          "image": "images/accordion/accordion-011-brighton-hove-city-council-website-pattern-library.webp",
+          "url": "http://design.brighton-hove.gov.uk/website-pattern-library.php?p=expandable-helper#/",
+          "labels": {
+            "design_system": [
+              "Brighton & Hove City Council Website pattern library"
+            ],
+            "tech": [],
+            "features": [
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/mhft3I4aRgnTanGSekHK1DrqaQGBknX-N0sUWw53xiA_Z1KWRTq.webp"
+        },
+        {
+          "order": 12,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-012-carbon-design-system.webp",
+          "url": "https://carbondesignsystem.com/components/accordion/usage/",
+          "labels": {
+            "design_system": [
+              "Carbon Design System"
+            ],
+            "tech": [
+              "React",
+              "Vanilla JS",
+              "Angular",
+              "Vue",
+              "Svelte",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/zdeEgLe5yUo7zdrA8v48a1srUhiW1tQKg4XndpP62n8_Z274wfG.webp"
+        },
+        {
+          "order": 13,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-013-cauldron.webp",
+          "url": "https://cauldron.dequelabs.com/components/Accordion",
+          "labels": {
+            "design_system": [
+              "Cauldron"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/bRFnD119lhihmhaaQxfA6e6btr7mNdF5fvzmT_KG2tY_Z3ojgH.webp"
+        },
+        {
+          "order": 14,
+          "title": "ExpandCollapsePanel",
+          "note": "",
+          "image": "images/accordion/accordion-014-cauldron.webp",
+          "url": "https://cauldron.dequelabs.com/components/ExpandCollapsePanel",
+          "labels": {
+            "design_system": [
+              "Cauldron"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/cpnQYQ_1NzrElHuOtUVGjLfxLhMLfxvfZtiBAMfm8mU_2ewQHG.webp"
+        },
+        {
+          "order": 15,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-015-cedar.webp",
+          "url": "https://cedar.rei.com/components/accordion",
+          "labels": {
+            "design_system": [
+              "Cedar"
+            ],
+            "tech": [
+              "Vue",
+              "Sass",
+              "CSS Modules"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/QlSHCjhaK_hJ_6mNh1YCuPBLHjHE5Rvza9WUetb9Yu0_Z29KLJb.webp"
+        },
+        {
+          "order": 16,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-016-chakra-ui.webp",
+          "url": "https://chakra-ui.com/docs/components/accordion",
+          "labels": {
+            "design_system": [
+              "Chakra UI"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/SLCwcm7O02aPk-KwXJbopvCxpaq3YIETOp28R-10V0U_Z23saM5.webp"
+        },
+        {
+          "order": 17,
+          "title": "Collapsible",
+          "note": "",
+          "image": "images/accordion/accordion-017-chakra-ui.webp",
+          "url": "https://chakra-ui.com/docs/components/collapsible",
+          "labels": {
+            "design_system": [
+              "Chakra UI"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/2fbSPuxF80vXG-1SWSnpppMGfNAnDJaOMnaZUEJ6UDU_2m3BIo.webp"
+        },
+        {
+          "order": 18,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-018-clarity-design-system.webp",
+          "url": "https://clarity.design/documentation/accordion",
+          "labels": {
+            "design_system": [
+              "Clarity Design System"
+            ],
+            "tech": [
+              "CSS",
+              "Angular",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/EEVvkzYM2gFVwi_CATWHNkP4M3dlvvQ2nzTdbAuaKY0_Zqrefs.webp"
+        },
+        {
+          "order": 19,
+          "title": "Stack View",
+          "note": "",
+          "image": "images/accordion/accordion-019-clarity-design-system.webp",
+          "url": "https://clarity.design/documentation/stack-view",
+          "labels": {
+            "design_system": [
+              "Clarity Design System"
+            ],
+            "tech": [
+              "CSS",
+              "Angular",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/DRqbZLlCw9nXzA9AOieX9AVjyPcQk-bMNdbb2MbP-og_2wTj7d.webp"
+        },
+        {
+          "order": 20,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-020-coral.webp",
+          "url": "https://design.talend.com/?path=/docs/navigation-accordion--docs",
+          "labels": {
+            "design_system": [
+              "Coral"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/73bV5XPfbq8h-3yiLKMOXweAHtwNMwVSwW5H94cHHTc_Z2py8ak.webp"
+        },
+        {
+          "order": 21,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-021-crayons.webp",
+          "url": "https://crayons.freshworks.com/components/core/accordion/",
+          "labels": {
+            "design_system": [
+              "Crayons"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/LVsYkpwoXs40ErBw1QBoAoSNz2zK-Zhn42LZv2-K_4s_Z1GVl7d.webp"
+        },
+        {
+          "order": 22,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-022-decathlon-design-system.webp",
+          "url": "https://www.decathlon.design/726f8c765/p/04348b-accordion/b/228a62",
+          "labels": {
+            "design_system": [
+              "Decathlon Design System"
+            ],
+            "tech": [
+              "CSS",
+              "React",
+              "Svelte",
+              "Vue",
+              "Web Components"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/uHEr6q_1OIYf3_0etf4ZRO4-8lvgpG6AFnQ0c0Hfbd8_1NUnOt.webp"
+        },
+        {
+          "order": 23,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-023-dell-design-system.webp",
+          "url": "https://www.delldesignsystem.com/components/accordion/",
+          "labels": {
+            "design_system": [
+              "Dell Design System"
+            ],
+            "tech": [
+              "Vanilla JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/kBaKjlrjUyXptJUYOe3FDVa6FQ6Mlcfq57i36sa1STU_2oxLnN.webp"
+        },
+        {
+          "order": 24,
+          "title": "View More/Less",
+          "note": "",
+          "image": "images/accordion/accordion-024-dell-design-system.webp",
+          "url": "https://vanilla.delldesignsystem.com/2.17.1/index.html?path=/docs/components-view-more-less--related",
+          "labels": {
+            "design_system": [
+              "Dell Design System"
+            ],
+            "tech": [
+              "Vanilla JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/fjE0VWWjwAtnL3s41lP6fRDlHY0zbh8mkTfh0j2tiUc_Z2c3L45.webp"
+        },
+        {
+          "order": 25,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-025-ebay-mind-patterns.webp",
+          "url": "https://ebay.gitbook.io/mindpatterns/disclosure/accordion",
+          "labels": {
+            "design_system": [
+              "eBay MIND Patterns"
+            ],
+            "tech": [],
+            "features": [
+              "Accessibility",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/c5yjBH-3j6TxNFSHua7pe2CRxpYOaG-niJu8DyGMIug_1UtVaK.webp"
+        },
+        {
+          "order": 26,
+          "title": "Details",
+          "note": "",
+          "image": "images/accordion/accordion-026-ebay-mind-patterns.webp",
+          "url": "https://ebay.gitbook.io/mindpatterns/disclosure/details",
+          "labels": {
+            "design_system": [
+              "eBay MIND Patterns"
+            ],
+            "tech": [],
+            "features": [
+              "Accessibility",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/bK5tErc-tQh4ccpqTJAOa8sJ-ksZ9VppJ88q-n1yzzs_y8Tet.webp"
+        },
+        {
+          "order": 27,
+          "title": "Expansion",
+          "note": "",
+          "image": "images/accordion/accordion-027-ebay-playbook.webp",
+          "url": "https://playbook.ebay.com/design-system/components/expansion",
+          "labels": {
+            "design_system": [
+              "eBay Playbook"
+            ],
+            "tech": [
+              "HTML",
+              "React"
+            ],
+            "features": [
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/-NfTypl_oteLNk9NOIyQGBAakg_JQYql3ePq_KvUbSI_Z1dwso1.webp"
+        },
+        {
+          "order": 28,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-028-elastic-ui-framework.webp",
+          "url": "https://eui.elastic.co/docs/components/containers/accordion/",
+          "labels": {
+            "design_system": [
+              "Elastic UI framework"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/V0_BCZQHf8nsn4TESO5brJSMcPewsIMQqTfYnOSxQ3E_2ji4QM.webp"
+        },
+        {
+          "order": 29,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-029-elisa-design-system.webp",
+          "url": "https://designsystem.elisa.fi/9b207b2c3/p/418ae1-accordion",
+          "labels": {
+            "design_system": [
+              "Elisa Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Lv-eJt3ikdXQH3_gwNdcqaFN339A1vtCvaB1dLpb7LI_2tVls8.webp"
+        },
+        {
+          "order": 30,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-030-flowbite.webp",
+          "url": "https://flowbite.com/docs/components/accordion/",
+          "labels": {
+            "design_system": [
+              "Flowbite"
+            ],
+            "tech": [
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Open source",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/RyY_LuITmjsHpc8-7KX-GFGd2yD0m68f9zA02fisB68_1teMSp.webp"
+        },
+        {
+          "order": 31,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-031-forma-36.webp",
+          "url": "https://f36.contentful.com/components/accordion",
+          "labels": {
+            "design_system": [
+              "Forma 36"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/5FnsVF9YfLQm2EmHvAaDzHzCoo02PiQoRbA6RWmlenk_Z1ApAM4.webp"
+        },
+        {
+          "order": 32,
+          "title": "Collapse",
+          "note": "",
+          "image": "images/accordion/accordion-032-geist-design-system.webp",
+          "url": "https://vercel.com/geist/collapse",
+          "labels": {
+            "design_system": [
+              "Geist Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/GJGr2HX9sm3o9nXpdTPTzksE1xcclQHJbLId7MGR1Jg_Z1BHmDF.webp"
+        },
+        {
+          "order": 33,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-033-generic-components.webp",
+          "url": "https://genericcomponents.netlify.app/generic-accordion/demo/index.html",
+          "labels": {
+            "design_system": [
+              "generic-components"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/IFL7aVYygmmr_E1bxgZRBCCqIFtChQfP6_6UnZZyl-g_1HQoI9.webp"
+        },
+        {
+          "order": 34,
+          "title": "Disclosure",
+          "note": "",
+          "image": "images/accordion/accordion-034-generic-components.webp",
+          "url": "https://genericcomponents.netlify.app/generic-disclosure/demo/index.html",
+          "labels": {
+            "design_system": [
+              "generic-components"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/bFiOS38R3pMGquwg6Fl8cJzIuDIZTzjOpfv_kZ7vkTI_ZVov4i.webp"
+        },
+        {
+          "order": 35,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-035-gestalt.webp",
+          "url": "https://gestalt.pinterest.systems/web/accordion",
+          "labels": {
+            "design_system": [
+              "Gestalt"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/cFP7r63IE5RpF6GSnco_DTz4covANQg82zAOL57Qo5E_1GRKtq.webp"
+        },
+        {
+          "order": 36,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-036-giffgaff-design-system.webp",
+          "url": "https://www.giffgaff.design/components/for-web/accordion/",
+          "labels": {
+            "design_system": [
+              "giffgaff design system"
+            ],
+            "tech": [],
+            "features": [
+              "Usage guidelines",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/M6VIz-F2nEEYny1QJBKUv1R0cMEwBrTbCMDbTyvxmuY_Z2h9mDU.webp"
+        },
+        {
+          "order": 37,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-037-gold-design-system.webp",
+          "url": "https://gold.designsystemau.org/components/accordion/",
+          "labels": {
+            "design_system": [
+              "GOLD Design System"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/5LpIxFaeApS5IiIPklUkQu4JndNRkSU0vMcZA3F47oQ_Z2mVBFc.webp"
+        },
+        {
+          "order": 38,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-038-gov-uk-design-system.webp",
+          "url": "https://design-system.service.gov.uk/components/accordion/",
+          "labels": {
+            "design_system": [
+              "GOV.UK Design System"
+            ],
+            "tech": [
+              "Nunjucks"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Research",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/2acbqgK4MCwSg-zdordPKKt-xnYCElKTvLKdnHvCq_4_1fJUYw.webp"
+        },
+        {
+          "order": 39,
+          "title": "Details",
+          "note": "",
+          "image": "images/accordion/accordion-039-gov-uk-design-system.webp",
+          "url": "https://design-system.service.gov.uk/components/details/",
+          "labels": {
+            "design_system": [
+              "GOV.UK Design System"
+            ],
+            "tech": [
+              "Nunjucks"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Research",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/ah5lgVLW_p5S2xXunjO8mWEr3VerSx5Vr71CLRe9U-4_Z1K3SKE.webp"
+        },
+        {
+          "order": 40,
+          "title": "Details",
+          "note": "",
+          "image": "images/accordion/accordion-040-green-design-system.webp",
+          "url": "https://seb.io/component/details",
+          "labels": {
+            "design_system": [
+              "Green Design System"
+            ],
+            "tech": [
+              "React",
+              "Angular",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/f0IlGrIKTrRGBJfA1z-i3bPivPnrGb1pZ0w32t7UazA_Z2qhrES.webp"
+        },
+        {
+          "order": 41,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-041-grommet.webp",
+          "url": "https://v2.grommet.io/accordion",
+          "labels": {
+            "design_system": [
+              "Grommet"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Vd_QFkHwW9W1odmfcsc0hNhgeoT69QycZG8lPZYxodA_2tpD54.webp"
+        },
+        {
+          "order": 42,
+          "title": "Disclosure",
+          "note": "",
+          "image": "images/accordion/accordion-042-headless-ui.webp",
+          "url": "https://headlessui.com/react/disclosure",
+          "labels": {
+            "design_system": [
+              "Headless UI"
+            ],
+            "tech": [
+              "React",
+              "Vue"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/yOY4cx-Z7l2_pRwCl6uLhJWdbEk1TCMRHBxeKASbkX4_Z1Ij7LJ.webp"
+        },
+        {
+          "order": 43,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-043-helsinki-design-system.webp",
+          "url": "https://hds.hel.fi/components/accordion",
+          "labels": {
+            "design_system": [
+              "Helsinki Design System"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/IeJxHrjEzyd_v3zF5xU6JlIHYqbmw4GjFPkYJyImUls_Z2pAaol.webp"
+        },
+        {
+          "order": 44,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-044-heroui.webp",
+          "url": "https://www.heroui.com/docs/components/accordion",
+          "labels": {
+            "design_system": [
+              "HeroUI"
+            ],
+            "tech": [
+              "React",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/EvPjviWqxodpsGCUhG5cNxTMaMJssibghcUkE6JfKXk_ZLcjgw.webp"
+        },
+        {
+          "order": 45,
+          "title": "Collapsible sections",
+          "note": "",
+          "image": "images/accordion/accordion-045-inclusive-components.webp",
+          "url": "https://inclusive-components.design/collapsible-sections/",
+          "labels": {
+            "design_system": [
+              "Inclusive Components"
+            ],
+            "tech": [],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/waM7I5DCKiQ5q0AyV9FuZjR7jfVvdG9gWV4WW7AVJjw_2vsGR5.webp"
+        },
+        {
+          "order": 46,
+          "title": "ToggleDetails",
+          "note": "",
+          "image": "images/accordion/accordion-046-instructure-ui.webp",
+          "url": "https://instructure.design/#ToggleDetails",
+          "labels": {
+            "design_system": [
+              "Instructure-UI"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/8BYu8Nsn-a2yZ146rCSVOZRcLG5cawzkj5cihBU9cgw_Z16GY8S.webp"
+        },
+        {
+          "order": 47,
+          "title": "ToggleGroup",
+          "note": "",
+          "image": "images/accordion/accordion-047-instructure-ui.webp",
+          "url": "https://instructure.design/#ToggleGroup",
+          "labels": {
+            "design_system": [
+              "Instructure-UI"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/UfYe9DGmS7Pjr63te8XuJnDDp7XzjOEK88_8di4hgVs_2gtAmS.webp"
+        },
+        {
+          "order": 48,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-048-j-kul-designsystem.webp",
+          "url": "https://jokul.fremtind.no/komponenter/accordion",
+          "labels": {
+            "design_system": [
+              "Jøkul Designsystem"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/RSNEaccgTPk_7ZOCVXH1DOTT2uwqE9Ou6EJP7yOHimY_1u5YnV.webp"
+        },
+        {
+          "order": 49,
+          "title": "ExpandButton",
+          "note": "",
+          "image": "images/accordion/accordion-049-j-kul-designsystem.webp",
+          "url": "https://jokul.fremtind.no/komponenter/expandbutton",
+          "labels": {
+            "design_system": [
+              "Jøkul Designsystem"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/IMqqCSOoiEduGWnRUxlC_L5QBl-gzD5kiQp2wYBA5tY_zOIbi.webp"
+        },
+        {
+          "order": 50,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-050-lightning-design-system.webp",
+          "url": "https://www.lightningdesignsystem.com/components/accordion/",
+          "labels": {
+            "design_system": [
+              "Lightning Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/w0kqPPiXLX5Vj4OzwVzMas7OcHqWeibhCqCa8eJ3CzQ_1xoH2Y.webp"
+        },
+        {
+          "order": 51,
+          "title": "Expandable Section",
+          "note": "",
+          "image": "images/accordion/accordion-051-lightning-design-system.webp",
+          "url": "https://www.lightningdesignsystem.com/components/expandable-section/",
+          "labels": {
+            "design_system": [
+              "Lightning Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/nVzKoCGix3EBeVTjg6Jhij4_lOsstTmwcwzT-03aE0g_Zp1VCu.webp"
+        },
+        {
+          "order": 52,
+          "title": "Summary Detail",
+          "note": "",
+          "image": "images/accordion/accordion-052-lightning-design-system.webp",
+          "url": "https://www.lightningdesignsystem.com/components/summary-detail/",
+          "labels": {
+            "design_system": [
+              "Lightning Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/ZPuqVzsmpWgy1jPd_LvnTnyx5eGLZr6n7poUsW7YANI_ZgRxhN.webp"
+        },
+        {
+          "order": 53,
+          "title": "Details",
+          "note": "",
+          "image": "images/accordion/accordion-053-mozilla-protocol.webp",
+          "url": "https://protocol.mozilla.org/components/detail/details.html",
+          "labels": {
+            "design_system": [
+              "Mozilla Protocol"
+            ],
+            "tech": [
+              "Handlebars",
+              "Sass"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/kmzSDbTRGZnHAiNRt7z46cHYcTjzow8lCl_t5hkI6aE_ZUJbC5.webp"
+        },
+        {
+          "order": 54,
+          "title": "Details component",
+          "note": "",
+          "image": "images/accordion/accordion-054-mozilla-protocol.webp",
+          "url": "https://protocol.mozilla.org/components/detail/details-component--default.html",
+          "labels": {
+            "design_system": [
+              "Mozilla Protocol"
+            ],
+            "tech": [
+              "Handlebars",
+              "Sass"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/xxl0hjH82VC8j-Mw63By1WyKAVQH65X5yKqz5SGOQkI_Z1wY4kF.webp"
+        },
+        {
+          "order": 55,
+          "title": "Expandable",
+          "note": "",
+          "image": "images/accordion/accordion-055-nessie.webp",
+          "url": "https://design.ns.nl/4a05a30ad/p/54d9a8-expandable",
+          "labels": {
+            "design_system": [
+              "Nessie"
+            ],
+            "tech": [
+              "Web Components",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/4Bl-GJm44e_Ffvz0Uny9gNWGtsCiAOfMxkV6KTgPgP8_Z26E8TS.webp"
+        },
+        {
+          "order": 56,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-056-newskit.webp",
+          "url": "https://www.newskit.co.uk/components/accordion/",
+          "labels": {
+            "design_system": [
+              "NewsKit"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/rtte9zE3ukwec4osMNMfiFDwstb7K4vnGbMFXTFklv8_Z2mPleO.webp"
+        },
+        {
+          "order": 57,
+          "title": "Expander",
+          "note": "",
+          "image": "images/accordion/accordion-057-nhs-digital-service-manual.webp",
+          "url": "https://service-manual.nhs.uk/design-system/components/expander",
+          "labels": {
+            "design_system": [
+              "NHS Digital service manual"
+            ],
+            "tech": [
+              "Nunjucks"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Research",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/XTbW1GVNiXRbBKRrInRUpEsL_38ud5k76DdOSkJr3pw_ZvJWzs.webp"
+        },
+        {
+          "order": 58,
+          "title": "Details",
+          "note": "",
+          "image": "images/accordion/accordion-058-nhs-digital-service-manual.webp",
+          "url": "https://service-manual.nhs.uk/design-system/components/details",
+          "labels": {
+            "design_system": [
+              "NHS Digital service manual"
+            ],
+            "tech": [
+              "Nunjucks"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Research",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/1Ye6LVQr9ADgjZfliylDHnvd5OyV7JYriJ7zV17iW2U_Z278lNp.webp"
+        },
+        {
+          "order": 59,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-059-nucleus-design-system.webp",
+          "url": "https://britishgas.design/docs/components/ns-accordion",
+          "labels": {
+            "design_system": [
+              "Nucleus Design System"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/v4dPY7CjcOzbFEgk7mHmQEA9BMODKrydzRukcLmCIfQ_Z1OY6vB.webp"
+        },
+        {
+          "order": 60,
+          "title": "Expander",
+          "note": "",
+          "image": "images/accordion/accordion-060-nucleus-design-system.webp",
+          "url": "https://britishgas.design/docs/components/ns-expander",
+          "labels": {
+            "design_system": [
+              "Nucleus Design System"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/zlIM1bKriEGliOOF5wpHzZoh7lLo2uwSD-hflTe--MM_ZoYCJ3.webp"
+        },
+        {
+          "order": 61,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-061-ons-design-system.webp",
+          "url": "https://ons-design-system.netlify.app/components/accordion/",
+          "labels": {
+            "design_system": [
+              "ONS Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Nunjucks",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/mbUhsuR-gOhtQrfwyrWDxT3BtuTnUzgY9J_6uGjzHSM_NJkWz.webp"
+        },
+        {
+          "order": 62,
+          "title": "Details",
+          "note": "",
+          "image": "images/accordion/accordion-062-ons-design-system.webp",
+          "url": "https://ons-design-system.netlify.app/components/details/",
+          "labels": {
+            "design_system": [
+              "ONS Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Nunjucks",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/NKcrtg6A-GrBCB0Z3gv5ZSVDxzlt9kowvZrqiNq3okY_1GDwcw.webp"
+        },
+        {
+          "order": 63,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-063-ontario-design-system.webp",
+          "url": "https://designsystem.ontario.ca/components/detail/accordions.html",
+          "labels": {
+            "design_system": [
+              "Ontario Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/S3aiJl6U8ytB653ASzP7QC4WtoK1yv1RHCr7CSaV2K0_Z1v4uK.webp"
+        },
+        {
+          "order": 64,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-064-pajamas.webp",
+          "url": "https://design.gitlab.com/components/accordion",
+          "labels": {
+            "design_system": [
+              "Pajamas"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/LqVIWA8NfU8TC8U3tI-hisXLkp2swGPh2MeCaOOL05s_Z21l93Y.webp"
+        },
+        {
+          "order": 65,
+          "title": "Disclosure",
+          "note": "",
+          "image": "images/accordion/accordion-065-paste.webp",
+          "url": "https://paste.twilio.design/components/disclosure",
+          "labels": {
+            "design_system": [
+              "Paste"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Tone of voice",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/NW8ZN7r_QjEpCUe1VlZZcYKiCZhJmQfFETwmixS7iTg_1Ltqul.webp"
+        },
+        {
+          "order": 66,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-066-patternfly.webp",
+          "url": "https://www.patternfly.org/components/accordion",
+          "labels": {
+            "design_system": [
+              "PatternFly"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Tone of voice",
+              "Open source",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/UZ5UpB7YKstDLTFaO47mxxYS93oBVlH-QBJI65l1KqM_Z1Y98m9.webp"
+        },
+        {
+          "order": 67,
+          "title": "Expandable section",
+          "note": "",
+          "image": "images/accordion/accordion-067-patternfly.webp",
+          "url": "https://www.patternfly.org/components/expandable-section",
+          "labels": {
+            "design_system": [
+              "PatternFly"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Tone of voice",
+              "Open source",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/9vmocBAfRQ4TDRW6DNReosufemBBnvX7wf2edwt_Dv4_Z1rMSXH.webp"
+        },
+        {
+          "order": 68,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-068-porsche-design-system.webp",
+          "url": "https://designsystem.porsche.com/v3/components/accordion/examples",
+          "labels": {
+            "design_system": [
+              "Porsche Design System"
+            ],
+            "tech": [
+              "Web Components",
+              "Angular",
+              "React",
+              "Vue"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/7PuBE71d6u-1IHrH6gJABFOid7YNKh8SMAhuhYsKTJw_Z2s7fLw.webp"
+        },
+        {
+          "order": 69,
+          "title": "Details",
+          "note": "",
+          "image": "images/accordion/accordion-069-primer.webp",
+          "url": "https://primer.style/design/components/details",
+          "labels": {
+            "design_system": [
+              "Primer"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Y5IE1DlrilS5rGfQt15W_jeGJeer0upXt7qQKnPuGRQ_ZNCx6V.webp"
+        },
+        {
+          "order": 70,
+          "title": "Expansion Item",
+          "note": "",
+          "image": "images/accordion/accordion-070-quasar-framework.webp",
+          "url": "https://quasar.dev/vue-components/expansion-item",
+          "labels": {
+            "design_system": [
+              "Quasar Framework"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Accessibility issues",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/tD0jwSvQxQRF3Ud0MEjCx1ZjzkL3iZamez5F_5buPdo_Z1K5rmG.webp"
+        },
+        {
+          "order": 71,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-071-radix-primitives.webp",
+          "url": "https://radix-ui.com/primitives/docs/components/accordion",
+          "labels": {
+            "design_system": [
+              "Radix Primitives"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/GLd-9-EVyArU-vRDCvjFzbLAgLontAlFl2RnkAbONMM_1N03X5.webp"
+        },
+        {
+          "order": 72,
+          "title": "Collapsible",
+          "note": "",
+          "image": "images/accordion/accordion-072-radix-primitives.webp",
+          "url": "https://radix-ui.com/primitives/docs/components/collapsible",
+          "labels": {
+            "design_system": [
+              "Radix Primitives"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/lWRItQ5xfQNLBWpWDkatd_6dnGYXpNW9wk1nWlq-NrI_11xmd1.webp"
+        },
+        {
+          "order": 73,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-073-red-hat-design-system.webp",
+          "url": "https://ux.redhat.com/elements/accordion/",
+          "labels": {
+            "design_system": [
+              "Red Hat design system"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/b-HfnAnV7yKgy4uZY4htbKkONysAb1ciTWKt2kT6s2U_ZUyeo4.webp"
+        },
+        {
+          "order": 74,
+          "title": "Disclosure",
+          "note": "",
+          "image": "images/accordion/accordion-074-red-hat-design-system.webp",
+          "url": "https://ux.redhat.com/elements/disclosure/",
+          "labels": {
+            "design_system": [
+              "Red Hat design system"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Ck1pTH79GiUT0Kf4CK5lHujnlFRaSfkwynrmFMHUnEU_1lB06E.webp"
+        },
+        {
+          "order": 75,
+          "title": "Collapsible",
+          "note": "",
+          "image": "images/accordion/accordion-075-seeds.webp",
+          "url": "https://sproutsocial.com/seeds/components/collapsible",
+          "labels": {
+            "design_system": [
+              "Seeds"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/BWDy_zVbZboTtSyU5ftQaRPaqR-zTIRnkl4CdL1MgTw_ZyQtcG.webp"
+        },
+        {
+          "order": 76,
+          "title": "Accordion Item",
+          "note": "",
+          "image": "images/accordion/accordion-076-seek-style-guide.webp",
+          "url": "https://seek-oss.github.io/seek-style-guide/accordion",
+          "labels": {
+            "design_system": [
+              "Seek style guide"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/IwM6NZux8PeRn5-fOSV7Nob_T1_iG0ECaDv4WsN0N9U_2r5juR.webp"
+        },
+        {
+          "order": 77,
+          "title": "Read More",
+          "note": "",
+          "image": "images/accordion/accordion-077-seek-style-guide.webp",
+          "url": "https://seek-oss.github.io/seek-style-guide/read-more",
+          "labels": {
+            "design_system": [
+              "Seek style guide"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/YdeuDbFjqaGt15si1hFiWYGhTTfYRVsZO729eO0c1EI_Z2hqbYB.webp"
+        },
+        {
+          "order": 78,
+          "title": "Toggle Content",
+          "note": "",
+          "image": "images/accordion/accordion-078-seek-style-guide.webp",
+          "url": "https://seek-oss.github.io/seek-style-guide/toggle-content",
+          "labels": {
+            "design_system": [
+              "Seek style guide"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/ETMJnVAU6SsdrNrSKBjG437V1nBt1MUtxH3s9y820DY_ZfBGjq.webp"
+        },
+        {
+          "order": 79,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-079-shadcn-ui.webp",
+          "url": "https://ui.shadcn.com/docs/components/accordion",
+          "labels": {
+            "design_system": [
+              "shadcn/ui"
+            ],
+            "tech": [
+              "React",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/HUy_AEQP1Cyu1aKDIjdCn-JYo9Kebdk1qz-RO_zwKQw_ZRWnj9.webp"
+        },
+        {
+          "order": 80,
+          "title": "Collapsible",
+          "note": "",
+          "image": "images/accordion/accordion-080-shadcn-ui.webp",
+          "url": "https://ui.shadcn.com/docs/components/collapsible",
+          "labels": {
+            "design_system": [
+              "shadcn/ui"
+            ],
+            "tech": [
+              "React",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/WynrdY4GNaixZ-tGhmKmHd7hkmDYQTTGhA4AQWf-My8_1qwmJi.webp"
+        },
+        {
+          "order": 81,
+          "title": "Details",
+          "note": "",
+          "image": "images/accordion/accordion-081-shoelace.webp",
+          "url": "https://shoelace.style/components/details",
+          "labels": {
+            "design_system": [
+              "Shoelace"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/efPBGx4I9vglUqhqkh9YLR4e-zSn9tnp8HNRlTHA4dU_Z1uOMw.webp"
+        },
+        {
+          "order": 82,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-082-source.webp",
+          "url": "https://theguardian.design/2a1e5182b/p/38c5aa-accordion",
+          "labels": {
+            "design_system": [
+              "Source"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/GJvWQ-rhRKRCVqXklz9l62OjfA_Q6hGKHtSV171biCE_1qnFK0.webp"
+        },
+        {
+          "order": 83,
+          "title": "Expandable",
+          "note": "",
+          "image": "images/accordion/accordion-083-stacks.webp",
+          "url": "https://stackoverflow.design/product/components/expandable",
+          "labels": {
+            "design_system": [
+              "Stacks"
+            ],
+            "tech": [
+              "Stimulus"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/K0t5k1EwhkalKhQU-zZ-7B0CcmlXh3nffJlciDjShk8_Z1TQPkh.webp"
+        },
+        {
+          "order": 84,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-084-subzero.webp",
+          "url": "https://www.subzero.axis.bank.in/components/accordion",
+          "labels": {
+            "design_system": [
+              "SubZero"
+            ],
+            "tech": [],
+            "features": [
+              "Accessibility issues"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/3K6WGAdq9_KdexC5vLnHntZ4_seefSb4PVW_12njSmg_Z1w9kwq.webp"
+        },
+        {
+          "order": 85,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-085-united-states-web-design-system.webp",
+          "url": "https://designsystem.digital.gov/components/accordion/",
+          "labels": {
+            "design_system": [
+              "United States Web Design System"
+            ],
+            "tech": [
+              "Nunjucks"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/r97zJtRyNIRzHA3psVhtYknGZbOJrBXE9abc2CcPVUA_ZbsEVS.webp"
+        },
+        {
+          "order": 86,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-086-visa-product-design-system.webp",
+          "url": "https://design.visa.com/components/accordion/",
+          "labels": {
+            "design_system": [
+              "Visa Product Design System"
+            ],
+            "tech": [
+              "Angular",
+              "React",
+              "CSS",
+              "Mobile"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/fJumCyawOJY-nL8qHiWWCrz7PjDRXgVzrfG0NV0iEB8_2rzIX5.webp"
+        },
+        {
+          "order": 87,
+          "title": "Collapsible containers",
+          "note": "",
+          "image": "images/accordion/accordion-087-w3c-design-system.webp",
+          "url": "https://design-system.w3.org/components/collapsible-containers.html",
+          "labels": {
+            "design_system": [
+              "W3C design system"
+            ],
+            "tech": [
+              "Sass",
+              "Vanilla JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/L4BZkjMQbYDj_O4RO2rUDtXG8jzIX3bQd2Qxd9ehfsw_27t0ja.webp"
+        },
+        {
+          "order": 88,
+          "title": "Disclosure",
+          "note": "",
+          "image": "images/accordion/accordion-088-wanda.webp",
+          "url": "https://design.wonderflow.ai/get-started/components/actions/disclosure",
+          "labels": {
+            "design_system": [
+              "Wanda"
+            ],
+            "tech": [
+              "React",
+              "CSS Modules"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/X3TA6c5ep6KIK3piB7JFaG9aMs-MZ76inb9GJYPDrtE_VdPBU.webp"
+        },
+        {
+          "order": 89,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-089-wanda.webp",
+          "url": "https://design.wonderflow.ai/get-started/components/actions/accordion",
+          "labels": {
+            "design_system": [
+              "Wanda"
+            ],
+            "tech": [
+              "React",
+              "CSS Modules"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/47HW0WT7UQv3uBfrG78QAQG8s5Vl3vshAyVjcytru8Q_1paSF0.webp"
+        },
+        {
+          "order": 90,
+          "title": "Expander",
+          "note": "",
+          "image": "images/accordion/accordion-090-wanda.webp",
+          "url": "https://design.wonderflow.ai/get-started/components/actions/expander",
+          "labels": {
+            "design_system": [
+              "Wanda"
+            ],
+            "tech": [
+              "React",
+              "CSS Modules"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/aq2d8medum8r5MoJr0qnp74S2UsFR0jku1iBLo7YuH4_Z13kiFD.webp"
+        },
+        {
+          "order": 91,
+          "title": "Details",
+          "note": "",
+          "image": "images/accordion/accordion-091-web-awesome.webp",
+          "url": "https://webawesome.com/docs/components/details/",
+          "labels": {
+            "design_system": [
+              "Web Awesome"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Open source",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/uoz5cr17J92uVBtOTcpCevoOQPDBcv5pvYJnKWvejFI_1cFJ5c.webp"
+        },
+        {
+          "order": 92,
+          "title": "Accordion",
+          "note": "",
+          "image": "images/accordion/accordion-092-west-midlands-network-design-system.webp",
+          "url": "https://designsystem.tfwm.org.uk/components/accordion/",
+          "labels": {
+            "design_system": [
+              "West Midlands Network Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Nunjucks",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/ReVzG4weYAtcHys9OOrKYZtjmGC2pG7kc1Cgfzie3Ng_1RsFXA.webp"
+        },
+        {
+          "order": 93,
+          "title": "Details",
+          "note": "",
+          "image": "images/accordion/accordion-093-west-midlands-network-design-system.webp",
+          "url": "https://designsystem.tfwm.org.uk/components/details/",
+          "labels": {
+            "design_system": [
+              "West Midlands Network Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Nunjucks",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/BiAH92U1_y7SrjB-ln7RJuKHuNde7_Bmn0oDdhO-OrY_Z27dpYq.webp"
+        },
+        {
+          "order": 94,
+          "title": "Expandable container",
+          "note": "",
+          "image": "images/accordion/accordion-094-workday-canvas-design-system.webp",
+          "url": "https://canvas.workday.com/components/containers/expandable-container",
+          "labels": {
+            "design_system": [
+              "Workday Canvas Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Accessibility",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/YMm2m2cpweSLQIjJVgi5UVBe3mesgjrXhh75axzgioo_Z1lQ9fS.webp"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

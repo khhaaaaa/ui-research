@@ -1,0 +1,997 @@
+{
+  "topic": "icon",
+  "type": "component",
+  "category": "content",
+  "title": "Icon",
+  "summary": "An icon is a graphic symbol designed to visually indicate the purpose of an interface element.",
+  "fetched_at": "2026-12-22",
+  "collections": [
+    {
+      "id": "icon",
+      "title": "Icon",
+      "source": "component-gallery",
+      "source_url": "https://component.gallery/components/icon/",
+      "platform": "web",
+      "summary": "An icon is a graphic symbol designed to visually indicate the purpose of an interface element.",
+      "attributes": {
+        "emoji": "💾",
+        "other_names": [],
+        "og_image": "https://component.gallery/open-graph/icon.png"
+      },
+      "items": [
+        {
+          "order": 1,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-001-ant-design.webp",
+          "url": "https://ant.design/components/icon",
+          "labels": {
+            "design_system": [
+              "Ant Design"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility issues",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/J3TCJJZIOQEte5ZytADoKRlKmUAZxgSkJdkrtw1bglc_2tRMkA.webp"
+        },
+        {
+          "order": 2,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-002-atlassian-design-system.webp",
+          "url": "https://atlassian.design/components/icon/icon-explorer",
+          "labels": {
+            "design_system": [
+              "Atlassian Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/L3KIS-f57SbvKJCCAQUBvEPLnIHATYMDEuOjf5HMb9o_ZgCkCb.webp"
+        },
+        {
+          "order": 3,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-003-auro.webp",
+          "url": "https://auro.alaskaair.com/components/auro/icon",
+          "labels": {
+            "design_system": [
+              "Auro"
+            ],
+            "tech": [
+              "Web Components",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/v_324zROQNdiaOnS4cjz7Zx9e8W8v_4KGi7PrOnVeFo_Z10aCvq.webp"
+        },
+        {
+          "order": 4,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-004-aurora.webp",
+          "url": "https://design.gccollab.ca/component/icons",
+          "labels": {
+            "design_system": [
+              "Aurora"
+            ],
+            "tech": [
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/bDjNYXfS7Q2JducG7TBosGNDZ3IrmxfkjO9PNi7SOsI_Z1MxVoI.webp"
+        },
+        {
+          "order": 5,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-005-backpack.webp",
+          "url": "https://www.skyscanner.design/latest/components/icon/overview-GqEdq0zt",
+          "labels": {
+            "design_system": [
+              "Backpack"
+            ],
+            "tech": [
+              "Mobile",
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/wgv7zIPYctzOg6tQJbKETx0mEtJD489dEvvNH3QJnGY_2pQ6u1.webp"
+        },
+        {
+          "order": 6,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-006-base-web.webp",
+          "url": "https://baseweb.design/components/icon/",
+          "labels": {
+            "design_system": [
+              "Base Web"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/88q86Xlc1ggE8GQJiHgTcfKdYjtBDPx9dGPHzQt52ig_Zlnlwv.webp"
+        },
+        {
+          "order": 7,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-007-blueprint.webp",
+          "url": "https://blueprintjs.com/docs/#core/components/icon",
+          "labels": {
+            "design_system": [
+              "Blueprint"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/D3-Ie4pphtXV7KfyKUkyra7v479qBwLAtufwf5j8P_w_Z2u8p7g.webp"
+        },
+        {
+          "order": 8,
+          "title": "Service icons",
+          "note": "",
+          "image": "images/icon/icon-008-brighton-hove-city-council-website-pattern-library.webp",
+          "url": "http://design.brighton-hove.gov.uk/website-pattern-library.php?p=service-icons",
+          "labels": {
+            "design_system": [
+              "Brighton & Hove City Council Website pattern library"
+            ],
+            "tech": [],
+            "features": [
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/OxRXWRxsnJQ-PlMxFapOD9NXvlkAqK_b8c14lYsNpM0_Zm6JPm.webp"
+        },
+        {
+          "order": 9,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-009-bulma.webp",
+          "url": "https://bulma.io/documentation/elements/icon/",
+          "labels": {
+            "design_system": [
+              "Bulma"
+            ],
+            "tech": [
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility issues",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/NkEis4HsLZ9s4b2O52ZcVk85tk8DxGXMqKP4dXuSdLg_Z2piOXY.webp"
+        },
+        {
+          "order": 10,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-010-cauldron.webp",
+          "url": "https://cauldron.dequelabs.com/components/Icon",
+          "labels": {
+            "design_system": [
+              "Cauldron"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/VMktTp8fnLr-vURuLTDpER3MQkiN1GJY_ADgFA9AdUQ_MDjQA.webp"
+        },
+        {
+          "order": 11,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-011-cedar.webp",
+          "url": "https://cedar.rei.com/components/icon",
+          "labels": {
+            "design_system": [
+              "Cedar"
+            ],
+            "tech": [
+              "Vue",
+              "Sass",
+              "CSS Modules"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/0v4JfQ_-YT6isUbG_j7hD8eAFgIsSM1cPm8J8p-HDRE_19x4Pk.webp"
+        },
+        {
+          "order": 12,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-012-chakra-ui.webp",
+          "url": "https://chakra-ui.com/docs/components/icon",
+          "labels": {
+            "design_system": [
+              "Chakra UI"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/8qE1_kOtkEecdDk_9kXX8koEO7_5lJdIATyrbgmhd7E_EMOnx.webp"
+        },
+        {
+          "order": 13,
+          "title": "SizedIcon",
+          "note": "",
+          "image": "images/icon/icon-013-coral.webp",
+          "url": "https://design.talend.com/?path=/docs/icons-sizedicon--docs",
+          "labels": {
+            "design_system": [
+              "Coral"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/TQUj1PV2cknw5SiBAN0TpnPe66cFg-brXuMYHjHAPgY_Z14TbtW.webp"
+        },
+        {
+          "order": 14,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-014-coral.webp",
+          "url": "https://design.talend.com/?path=/docs/icons-icon--docs",
+          "labels": {
+            "design_system": [
+              "Coral"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/zyaQj1AEJYOFQ4U-4h2jesP7P6RaS2ghW0bX7ZeWWL4_25G4kT.webp"
+        },
+        {
+          "order": 15,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-015-crayons.webp",
+          "url": "https://crayons.freshworks.com/components/core/icon/",
+          "labels": {
+            "design_system": [
+              "Crayons"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/fcYupHxr_DhbNwaSjIGIot50e5lPpbUmKgXXpr5dMEY_1sw6FM.webp"
+        },
+        {
+          "order": 16,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-016-elastic-ui-framework.webp",
+          "url": "https://eui.elastic.co/docs/components/display/icons/",
+          "labels": {
+            "design_system": [
+              "Elastic UI framework"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/GwAWFHwlwGozXwNCHFUOectRYf10GwfDEQZ4ldiP0tY_Kn8Sz.webp"
+        },
+        {
+          "order": 17,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-017-elisa-design-system.webp",
+          "url": "https://designsystem.elisa.fi/9b207b2c3/p/396f55-icon",
+          "labels": {
+            "design_system": [
+              "Elisa Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/EqCT1IbfaCW1eBc39Tr9shU1aFKJRsBxj6WOVVbnFg4_Z1ap3mn.webp"
+        },
+        {
+          "order": 18,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-018-fluent-ui.webp",
+          "url": "https://developer.microsoft.com/en-us/fluentui#/controls/web/icon",
+          "labels": {
+            "design_system": [
+              "Fluent UI"
+            ],
+            "tech": [
+              "React",
+              "Web Components",
+              "Mobile"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/IweCAFOunw1g_ww3BrhPaJyq8Do9aIr242fjgVvlxMA_ZVkcXR.webp"
+        },
+        {
+          "order": 19,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-019-forma-36.webp",
+          "url": "https://f36.contentful.com/components/icon",
+          "labels": {
+            "design_system": [
+              "Forma 36"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/MpbNH82RM25ImWY4Me27S56ZDQYnExjo4WXILFQwHgE_1OmN3g.webp"
+        },
+        {
+          "order": 20,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-020-gestalt.webp",
+          "url": "https://gestalt.pinterest.systems/web/icon",
+          "labels": {
+            "design_system": [
+              "Gestalt"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/oD06tO8d6HFCYvXHe2sjw7PcIKJ0wS6otd_hjvNREKk_Z1PxRIe.webp"
+        },
+        {
+          "order": 21,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-021-green-design-system.webp",
+          "url": "https://seb.io/component/icon",
+          "labels": {
+            "design_system": [
+              "Green Design System"
+            ],
+            "tech": [
+              "React",
+              "Angular",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/6oYnRkY3bf0lQCjcUd0HCsxiqU9UDgp1fx02zgbA8bQ_Z2t6DJH.webp"
+        },
+        {
+          "order": 22,
+          "title": "Icon tile",
+          "note": "",
+          "image": "images/icon/icon-022-helios.webp",
+          "url": "https://helios.hashicorp.design/components/icon-tile",
+          "labels": {
+            "design_system": [
+              "Helios"
+            ],
+            "tech": [
+              "Ember",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/MpiUkNCwmRVVDlTKKlEIqkzVBbQAuut_HA_fT8tekzA_DTGsq.webp"
+        },
+        {
+          "order": 23,
+          "title": "SVGIcon",
+          "note": "",
+          "image": "images/icon/icon-023-instructure-ui.webp",
+          "url": "https://instructure.design/#SVGIcon",
+          "labels": {
+            "design_system": [
+              "Instructure-UI"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/RfLEZSZwADzaoneoarnc0FC3q-sTcTvw7R3bKllWhPk_LbwnV.webp"
+        },
+        {
+          "order": 24,
+          "title": "Icons",
+          "note": "",
+          "image": "images/icon/icon-024-j-kul-designsystem.webp",
+          "url": "https://jokul.fremtind.no/komponenter/icons",
+          "labels": {
+            "design_system": [
+              "Jøkul Designsystem"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/QiDOBrjAmHl0WyBnSj-QOoUrerI8cOg2VSGJD4f3F2o_ZH0hTw.webp"
+        },
+        {
+          "order": 25,
+          "title": "Button icon",
+          "note": "",
+          "image": "images/icon/icon-025-lightning-design-system.webp",
+          "url": "https://www.lightningdesignsystem.com/components/button-icons/",
+          "labels": {
+            "design_system": [
+              "Lightning Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/yNXKjt6ANcoPV6rP71wl-SG-Mana4UvZ5fFlRouKsvk_Zg9DDR.webp"
+        },
+        {
+          "order": 26,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-026-lightning-design-system.webp",
+          "url": "https://www.lightningdesignsystem.com/components/icons/",
+          "labels": {
+            "design_system": [
+              "Lightning Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/lQuhU4ZdOgYwXOYJ_A83plV5FGHXH1IeSSwPtik4sEg_Z1QTo2C.webp"
+        },
+        {
+          "order": 27,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-027-newskit.webp",
+          "url": "https://www.newskit.co.uk/components/icons/",
+          "labels": {
+            "design_system": [
+              "NewsKit"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/VJwuqfGpw4S88EZd45zxIty2TJYBDrELPkJwoBdmvUw_Zu0f50.webp"
+        },
+        {
+          "order": 28,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-028-nord-design-system.webp",
+          "url": "https://nordhealth.design/components/icon/",
+          "labels": {
+            "design_system": [
+              "Nord Design System"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Rn_I8VI7D-LW48Dims83qJNxlbeg7e2Kl_saJtgKSPg_mM5r.webp"
+        },
+        {
+          "order": 29,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-029-nucleus-design-system.webp",
+          "url": "https://britishgas.design/docs/components/ns-icon",
+          "labels": {
+            "design_system": [
+              "Nucleus Design System"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/pjavDHOzSRjH5cPzR9LgKXMZGqZtstuc6Thamz0d_uk_1aQzXb.webp"
+        },
+        {
+          "order": 30,
+          "title": "Primary icons",
+          "note": "",
+          "image": "images/icon/icon-030-ontario-design-system.webp",
+          "url": "https://designsystem.ontario.ca/components/detail/icons-primary.html",
+          "labels": {
+            "design_system": [
+              "Ontario Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/qiJmEPclWk3qH_a_5M8JhcsKuvFqyCKoC0xD6OK3e2g_ZCBMo7.webp"
+        },
+        {
+          "order": 31,
+          "title": "Secondary icons",
+          "note": "",
+          "image": "images/icon/icon-031-ontario-design-system.webp",
+          "url": "https://designsystem.ontario.ca/components/detail/icons-secondary.html",
+          "labels": {
+            "design_system": [
+              "Ontario Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/OEkHS0s0LkmFW2Yx9Ekdc98fg13hVsGrDMVdB9XRNlg_5D8eX.webp"
+        },
+        {
+          "order": 32,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-032-patternfly.webp",
+          "url": "https://www.patternfly.org/components/icon",
+          "labels": {
+            "design_system": [
+              "PatternFly"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Tone of voice",
+              "Open source",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/NIYwjn6YLp6ZT8Sr52yJOqhYJMmqkflRccWy8pVcGoQ_2aeVIn.webp"
+        },
+        {
+          "order": 33,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-033-pharos.webp",
+          "url": "https://pharos.jstor.org/components/icon",
+          "labels": {
+            "design_system": [
+              "Pharos"
+            ],
+            "tech": [
+              "Web Components",
+              "Sass"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Open source",
+              "Code examples",
+              "Accessibility",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/nC9vNvf3i_OmVIM9a-YiHB9UTF_AokFtS45DY5sPogs_10jiuG.webp"
+        },
+        {
+          "order": 34,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-034-polaris.webp",
+          "url": "https://shopify.dev/docs/api/app-home/web-components/media-and-visuals/icon",
+          "labels": {
+            "design_system": [
+              "Polaris"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/fAgp_nPb9xSeY1UcezZ0bpQr7KhvCnZY8Ft_RxIeDTI_Z7K6SH.webp"
+        },
+        {
+          "order": 35,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-035-porsche-design-system.webp",
+          "url": "https://designsystem.porsche.com/v3/components/icon/examples",
+          "labels": {
+            "design_system": [
+              "Porsche Design System"
+            ],
+            "tech": [
+              "Web Components",
+              "Angular",
+              "React",
+              "Vue"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/3GuNO51UIW1LxcwH-TsEAxMF1_qYwieFrY7SmF0y0Vk_Z22eMO5.webp"
+        },
+        {
+          "order": 36,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-036-primer.webp",
+          "url": "https://primer.style/design/components/icon",
+          "labels": {
+            "design_system": [
+              "Primer"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/kKnvErQhVzUpACCJ5jcWEe557fgtoZStyQ1p_17twJk_Z171oVh.webp"
+        },
+        {
+          "order": 37,
+          "title": "Identicons",
+          "note": "",
+          "image": "images/icon/icon-037-purple3.webp",
+          "url": "https://design.herokai.com/purple3/docs/#identicons",
+          "labels": {
+            "design_system": [
+              "Purple3"
+            ],
+            "tech": [
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/vY9RFUuYfKIbT5KOkDzOUWVoW3PC-0v5a-hLFRuE35g_Z28OIoL.webp"
+        },
+        {
+          "order": 38,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-038-quasar-framework.webp",
+          "url": "https://quasar.dev/vue-components/icon",
+          "labels": {
+            "design_system": [
+              "Quasar Framework"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Accessibility issues",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/-aCpK4EvDu9HW2GznwB6DLeyF27N_a39zyrSTwqQ934_1tXNkf.webp"
+        },
+        {
+          "order": 39,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-039-seeds.webp",
+          "url": "https://sproutsocial.com/seeds/components/icon",
+          "labels": {
+            "design_system": [
+              "Seeds"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/gVmR1joG8zX6EKNI-QiIMhOzKsNrpO9dJiTj3uH8aLI_ZrlxMa.webp"
+        },
+        {
+          "order": 40,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-040-shoelace.webp",
+          "url": "https://shoelace.style/components/icon",
+          "labels": {
+            "design_system": [
+              "Shoelace"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/A-UAzyt62N9in08wCJO8-aX5kfywdhjKctqQQlTF3QE_ZV8XKb.webp"
+        },
+        {
+          "order": 41,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-041-ustyle.webp",
+          "url": "https://ustyle.guide/design/icons.html",
+          "labels": {
+            "design_system": [
+              "uStyle"
+            ],
+            "tech": [
+              "Sass"
+            ],
+            "features": [
+              "Tone of voice",
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/LTxQsUpBa5Md0q3zmE04kC1xemj08uM75VtHTvOmHJs_Z13eMRD.webp"
+        },
+        {
+          "order": 42,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-042-visa-product-design-system.webp",
+          "url": "https://design.visa.com/components/icons-illustrations/",
+          "labels": {
+            "design_system": [
+              "Visa Product Design System"
+            ],
+            "tech": [
+              "Angular",
+              "React",
+              "CSS",
+              "Mobile"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/PhPkQ1yXUusXJvH2TnqU1XpzPZfWr7YpY4hmim1o9dk_1evDaH.webp"
+        },
+        {
+          "order": 43,
+          "title": "SVG Icon",
+          "note": "",
+          "image": "images/icon/icon-043-w3c-design-system.webp",
+          "url": "https://design-system.w3.org/styles/svg-icons.html",
+          "labels": {
+            "design_system": [
+              "W3C design system"
+            ],
+            "tech": [
+              "Sass",
+              "Vanilla JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/R3Mz196IKYvZJf7I9lIRwFsWS09D06OXtD7QF3HlZwo_Z1EXdFb.webp"
+        },
+        {
+          "order": 44,
+          "title": "Symbol",
+          "note": "",
+          "image": "images/icon/icon-044-wanda.webp",
+          "url": "https://design.wonderflow.ai/get-started/components/widgets/symbol",
+          "labels": {
+            "design_system": [
+              "Wanda"
+            ],
+            "tech": [
+              "React",
+              "CSS Modules"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/zDJCnhnuqLohwABd2UwAVE21E5XQ1i5NijXyJqx9X1c_1VxaDX.webp"
+        },
+        {
+          "order": 45,
+          "title": "Icon",
+          "note": "",
+          "image": "images/icon/icon-045-web-awesome.webp",
+          "url": "https://webawesome.com/docs/components/icon/",
+          "labels": {
+            "design_system": [
+              "Web Awesome"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Open source",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/IMKo-Y_XcHf78OeQS-JUsVPuzAD52bh6n6m8dPgyB20_Z2tYm1u.webp"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

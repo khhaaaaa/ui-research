@@ -1,0 +1,397 @@
+{
+  "topic": "footer",
+  "type": "component",
+  "category": "navigation",
+  "title": "Footer",
+  "summary": "Commonly appearing at the bottom of a page or section, a footer is used to display copyright and legal information or links to related content.",
+  "fetched_at": "2026-12-22",
+  "collections": [
+    {
+      "id": "footer",
+      "title": "Footer",
+      "source": "component-gallery",
+      "source_url": "https://component.gallery/components/footer/",
+      "platform": "web",
+      "summary": "Commonly appearing at the bottom of a page or section, a footer is used to display copyright and legal information or links to related content.",
+      "attributes": {
+        "emoji": "🦶",
+        "other_names": [],
+        "og_image": "https://component.gallery/open-graph/footer.png"
+      },
+      "items": [
+        {
+          "order": 1,
+          "title": "Footer",
+          "note": "",
+          "image": "images/footer/footer-001-duet-design-system.webp",
+          "url": "https://www.duetds.com/components/footer/",
+          "labels": {
+            "design_system": [
+              "Duet Design System"
+            ],
+            "tech": [
+              "Angular",
+              "Vue",
+              "React"
+            ],
+            "features": [
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/3stQED59PTScu6ha-VZDH6fuo-1lJu1d5QXgqzCTwlM_XTzqS.webp"
+        },
+        {
+          "order": 2,
+          "title": "Footer",
+          "note": "",
+          "image": "images/footer/footer-002-elisa-design-system.webp",
+          "url": "https://designsystem.elisa.fi/9b207b2c3/p/433770-footer",
+          "labels": {
+            "design_system": [
+              "Elisa Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/slPXo-iRuWAoPgqOS6iDaGUJm82DwzPdHYXbwfcJj_I_XIQt.webp"
+        },
+        {
+          "order": 3,
+          "title": "Footer",
+          "note": "",
+          "image": "images/footer/footer-003-flowbite.webp",
+          "url": "https://flowbite.com/docs/components/footer/",
+          "labels": {
+            "design_system": [
+              "Flowbite"
+            ],
+            "tech": [
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Open source",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/FBxG4siFyPusJjsLcsanuE4_L9k2ZPg3I7Q3_waVCMQ_1xfQUs.webp"
+        },
+        {
+          "order": 4,
+          "title": "Footer",
+          "note": "",
+          "image": "images/footer/footer-004-gold-design-system.webp",
+          "url": "https://gold.designsystemau.org/components/footer/",
+          "labels": {
+            "design_system": [
+              "GOLD Design System"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/m3u7rwwv1F8US2LUb5S9wS9oqYWPN2_uffc4N6ufUE8_2d2mGy.webp"
+        },
+        {
+          "order": 5,
+          "title": "Footer",
+          "note": "",
+          "image": "images/footer/footer-005-gov-uk-design-system.webp",
+          "url": "https://design-system.service.gov.uk/components/footer/",
+          "labels": {
+            "design_system": [
+              "GOV.UK Design System"
+            ],
+            "tech": [
+              "Nunjucks"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Research",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/lVusI4z_WeUo5zIwGAMtHWdXKoed19h_jSs0-yZZmnM_ASxTD.webp"
+        },
+        {
+          "order": 6,
+          "title": "Footer",
+          "note": "",
+          "image": "images/footer/footer-006-helsinki-design-system.webp",
+          "url": "https://hds.hel.fi/components/footer",
+          "labels": {
+            "design_system": [
+              "Helsinki Design System"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/U0pxryN4dp6PsnZ9AD7U9uSPsGVKcgPPvUFBzllftK0_Zy198J.webp"
+        },
+        {
+          "order": 7,
+          "title": "Footer",
+          "note": "",
+          "image": "images/footer/footer-007-mozilla-protocol.webp",
+          "url": "https://protocol.mozilla.org/components/detail/footer.html",
+          "labels": {
+            "design_system": [
+              "Mozilla Protocol"
+            ],
+            "tech": [
+              "Handlebars",
+              "Sass"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/PqlhJoygljyDfq9ZLJ9rlFFIoPfMST2DfLPdE3MOQuM_Z22PeNW.webp"
+        },
+        {
+          "order": 8,
+          "title": "Page Footer",
+          "note": "",
+          "image": "images/footer/footer-008-nessie.webp",
+          "url": "https://design.ns.nl/4a05a30ad/p/84f7ad-page-footer",
+          "labels": {
+            "design_system": [
+              "Nessie"
+            ],
+            "tech": [
+              "Web Components",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/o30vcoxejmvEhdfEOME0_AzP5ngftyE3DerUBgFNh1k_ZLUDCf.webp"
+        },
+        {
+          "order": 9,
+          "title": "Footer",
+          "note": "",
+          "image": "images/footer/footer-009-nhs-digital-service-manual.webp",
+          "url": "https://service-manual.nhs.uk/design-system/components/footer",
+          "labels": {
+            "design_system": [
+              "NHS Digital service manual"
+            ],
+            "tech": [
+              "Nunjucks"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Research",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/MgkgKuvICQ27k5TP2OqeJbeQ9FgNJpxmyE8eVeN8jYI_1zc9Jd.webp"
+        },
+        {
+          "order": 10,
+          "title": "Footer",
+          "note": "",
+          "image": "images/footer/footer-010-nucleus-design-system.webp",
+          "url": "https://britishgas.design/docs/components/ns-footer",
+          "labels": {
+            "design_system": [
+              "Nucleus Design System"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/0YHejwDlonZQDrd79PpEAoidaYJcglPZ-v1O-El1TkA_Z2bGMkM.webp"
+        },
+        {
+          "order": 11,
+          "title": "Footer",
+          "note": "",
+          "image": "images/footer/footer-011-nucleus-design-system.webp",
+          "url": "https://britishgas.design/docs/components/nsx-footer",
+          "labels": {
+            "design_system": [
+              "Nucleus Design System"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/bQAwJU2mzpJ15N4-OV4_m5BVkIXMeIzZRLTxlIrHBK4_ZGSyeE.webp"
+        },
+        {
+          "order": 12,
+          "title": "Footer",
+          "note": "",
+          "image": "images/footer/footer-012-ons-design-system.webp",
+          "url": "https://ons-design-system.netlify.app/components/footer/",
+          "labels": {
+            "design_system": [
+              "ONS Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Nunjucks",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/k5rqcgQWdnS7eVpx5veW_W4kwiXlW2f8xZnrnAbw8Y4_2j4WNj.webp"
+        },
+        {
+          "order": 13,
+          "title": "Footer",
+          "note": "",
+          "image": "images/footer/footer-013-pharos.webp",
+          "url": "https://pharos.jstor.org/components/footer",
+          "labels": {
+            "design_system": [
+              "Pharos"
+            ],
+            "tech": [
+              "Web Components",
+              "Sass"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Open source",
+              "Code examples",
+              "Accessibility",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/8D8fJtU-41vzXhFNiIz3z5Gt8md4-ROw9OKpGxCT7Q4_Z20a6JS.webp"
+        },
+        {
+          "order": 14,
+          "title": "Footer",
+          "note": "",
+          "image": "images/footer/footer-014-red-hat-design-system.webp",
+          "url": "https://ux.redhat.com/elements/footer/",
+          "labels": {
+            "design_system": [
+              "Red Hat design system"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/q4M-L8UPLGqY4NfFycEcaCgfDodSr3ku83SKliqYWaE_cipAd.webp"
+        },
+        {
+          "order": 15,
+          "title": "Footer",
+          "note": "",
+          "image": "images/footer/footer-015-united-states-web-design-system.webp",
+          "url": "https://designsystem.digital.gov/components/footer/",
+          "labels": {
+            "design_system": [
+              "United States Web Design System"
+            ],
+            "tech": [
+              "Nunjucks"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/_AzUeovpvtf89qwPZg419kV9J0dIkqaXdKSYCXf-FeQ_jCCrM.webp"
+        },
+        {
+          "order": 16,
+          "title": "Footer",
+          "note": "",
+          "image": "images/footer/footer-016-visa-product-design-system.webp",
+          "url": "https://design.visa.com/components/footer/",
+          "labels": {
+            "design_system": [
+              "Visa Product Design System"
+            ],
+            "tech": [
+              "Angular",
+              "React",
+              "CSS",
+              "Mobile"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/SzMgK6ESTpTzLWBdGor1E0pC_0n8Ut576lsh-xlnXLs_1JRDbv.webp"
+        },
+        {
+          "order": 17,
+          "title": "Footer",
+          "note": "",
+          "image": "images/footer/footer-017-w3c-design-system.webp",
+          "url": "https://design-system.w3.org/components/footer.html",
+          "labels": {
+            "design_system": [
+              "W3C design system"
+            ],
+            "tech": [
+              "Sass",
+              "Vanilla JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/kxSSSb46XxY9Dbh-0-WaJRRIj_pzRXxH9h7rjOUxDU0_Z27LX1L.webp"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

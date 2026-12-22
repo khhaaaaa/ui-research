@@ -1,0 +1,1013 @@
+{
+  "topic": "pagination",
+  "type": "component",
+  "category": "navigation",
+  "title": "Pagination",
+  "summary": "Pagination is the process of splitting information over multiple pages instead of showing it all on a single page; also the name for the interface component used for navigating between these pages.",
+  "fetched_at": "2026-12-22",
+  "collections": [
+    {
+      "id": "pagination",
+      "title": "Pagination",
+      "source": "component-gallery",
+      "source_url": "https://component.gallery/components/pagination/",
+      "platform": "web",
+      "summary": "Pagination is the process of splitting information over multiple pages instead of showing it all on a single page; also the name for the interface component used for navigating between these pages.",
+      "attributes": {
+        "emoji": "📑",
+        "other_names": [],
+        "og_image": "https://component.gallery/open-graph/pagination.png"
+      },
+      "items": [
+        {
+          "order": 1,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-001-a11y-style-guide.webp",
+          "url": "https://a11y-style-guide.com/style-guide/section-navigation.html#kssref-navigation-pagination",
+          "labels": {
+            "design_system": [
+              "A11Y Style Guide"
+            ],
+            "tech": [
+              "jQuery"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Unmaintained",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/5ZYTO8xds6H4D79Kv3EZjZ5qWCHYLb3IA_xE1pXz5Tc_ZBNLdL.webp"
+        },
+        {
+          "order": 2,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-002-ant-design.webp",
+          "url": "https://ant.design/components/pagination",
+          "labels": {
+            "design_system": [
+              "Ant Design"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility issues",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/1n8WAFZ_g1P-V0M50vye4As9dKcmEDduyiJI2OS0JW0_Z1AkNuu.webp"
+        },
+        {
+          "order": 3,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-003-atlassian-design-system.webp",
+          "url": "https://atlassian.design/components/pagination/examples",
+          "labels": {
+            "design_system": [
+              "Atlassian Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/T6HuIs2kCtz9tpAWsxJjUgGTwdpw7frRJ4g721ZRKGc_Z2np7iT.webp"
+        },
+        {
+          "order": 4,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-004-aurora.webp",
+          "url": "https://design.gccollab.ca/component/pagination-scrolling",
+          "labels": {
+            "design_system": [
+              "Aurora"
+            ],
+            "tech": [
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/mqQgEUsQ1CzEdI659jVOFuife-Zd7J8VInDRmj47fmc_1oV09l.webp"
+        },
+        {
+          "order": 5,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-005-backpack.webp",
+          "url": "https://www.skyscanner.design/latest/components/pagination/web-5nr2G0qU",
+          "labels": {
+            "design_system": [
+              "Backpack"
+            ],
+            "tech": [
+              "Mobile",
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/JeT_Pnp0w_oPwGGuYmMYEO2sPaJAasYSFJqv9qE9rbQ_1l5GKY.webp"
+        },
+        {
+          "order": 6,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-006-base-web.webp",
+          "url": "https://baseweb.design/components/pagination/",
+          "labels": {
+            "design_system": [
+              "Base Web"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/l2NGa4jLaxAK5_c2SXQD1q8R16xzEHpj262W2bGJRXo_Z1NObcV.webp"
+        },
+        {
+          "order": 7,
+          "title": "Numbered pagination",
+          "note": "",
+          "image": "images/pagination/pagination-007-bbc-global-experience-language.webp",
+          "url": "https://www.bbc.co.uk/gel/guidelines/numbered-pagination",
+          "labels": {
+            "design_system": [
+              "BBC Global Experience Language"
+            ],
+            "tech": [],
+            "features": [
+              "Accessibility",
+              "Usage guidelines",
+              "Unmaintained"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/JbNy5enGtyEcP1tOwBbTGdotHbKjW9jDlyBVOgrXtZM_Z2fOVnd.webp"
+        },
+        {
+          "order": 8,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-008-bolt-design-system.webp",
+          "url": "https://boltdesignsystem.com/pattern-lab/?p=viewall-components-pagination",
+          "labels": {
+            "design_system": [
+              "Bolt Design System"
+            ],
+            "tech": [
+              "Sass",
+              "Twig",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/dDyjkUKQLamb6PaG1h6-R1vvMZHW3Wb7KPJqoo7u6IM_ZJNaXs.webp"
+        },
+        {
+          "order": 9,
+          "title": "Content pagination",
+          "note": "",
+          "image": "images/pagination/pagination-009-bolt-design-system.webp",
+          "url": "https://boltdesignsystem.com/pattern-lab/?p=viewall-components-content-pagination",
+          "labels": {
+            "design_system": [
+              "Bolt Design System"
+            ],
+            "tech": [
+              "Sass",
+              "Twig",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/D_TRRpXHoM9O-7rLYiy0fsjQLv4OO-JH56nY2M6O5Kw_ZGTHnv.webp"
+        },
+        {
+          "order": 10,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-010-bootstrap.webp",
+          "url": "https://getbootstrap.com/docs/4.3/components/pagination/",
+          "labels": {
+            "design_system": [
+              "Bootstrap"
+            ],
+            "tech": [
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/V4XGHfOMlKTjXV0HpmPAqr6bsyOfaaEKJCkNjnQkhVs_1Yv3o6.webp"
+        },
+        {
+          "order": 11,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-011-bulma.webp",
+          "url": "https://bulma.io/documentation/components/pagination/",
+          "labels": {
+            "design_system": [
+              "Bulma"
+            ],
+            "tech": [
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility issues",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/EddgYJ01_kxP5SMzTgy5UmFVqGzrC6bXFige0XIDWoI_Z1N9Onc.webp"
+        },
+        {
+          "order": 12,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-012-carbon-design-system.webp",
+          "url": "https://carbondesignsystem.com/components/pagination/usage/",
+          "labels": {
+            "design_system": [
+              "Carbon Design System"
+            ],
+            "tech": [
+              "React",
+              "Vanilla JS",
+              "Angular",
+              "Vue",
+              "Svelte",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/baEskcRkW58MbqcRa09pVxfzAW_0ydgCV1rrbbWh03I_Z1vw25g.webp"
+        },
+        {
+          "order": 13,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-013-cauldron.webp",
+          "url": "https://cauldron.dequelabs.com/components/Pagination",
+          "labels": {
+            "design_system": [
+              "Cauldron"
+            ],
+            "tech": [
+              "React",
+              "CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/h29sagaCOMIEbR3vC5L3auMWcGDYHzgIAtcz8dFRYqA_ZTIsv.webp"
+        },
+        {
+          "order": 14,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-014-cedar.webp",
+          "url": "https://cedar.rei.com/components/pagination",
+          "labels": {
+            "design_system": [
+              "Cedar"
+            ],
+            "tech": [
+              "Vue",
+              "Sass",
+              "CSS Modules"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/xWK4X7qmRDiBENm2mXHAomuO9C2w-3lXSE5ihpfUOTk_Z1WdTjA.webp"
+        },
+        {
+          "order": 15,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-015-chakra-ui.webp",
+          "url": "https://chakra-ui.com/docs/components/pagination",
+          "labels": {
+            "design_system": [
+              "Chakra UI"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/GouRbLV-a9oH4OW95134mrbu_d2Xexx8ujh8CCfY84w_Z2w5Pxv.webp"
+        },
+        {
+          "order": 16,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-016-crayons.webp",
+          "url": "https://crayons.freshworks.com/components/core/pagination/",
+          "labels": {
+            "design_system": [
+              "Crayons"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/LxlZNzEtAhd3yx0In3hRGH3ZMpeMSE0jsGVhhozq4O4_1HRXwc.webp"
+        },
+        {
+          "order": 17,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-017-dell-design-system.webp",
+          "url": "https://www.delldesignsystem.com/components/pagination/",
+          "labels": {
+            "design_system": [
+              "Dell Design System"
+            ],
+            "tech": [
+              "Vanilla JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/hRCAOAqJNSwpno-bYoOJawPNtuXK0Aclzp2n04naklw_Z2d4td6.webp"
+        },
+        {
+          "order": 18,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-018-ebay-mind-patterns.webp",
+          "url": "https://ebay.gitbook.io/mindpatterns/navigation/pagination",
+          "labels": {
+            "design_system": [
+              "eBay MIND Patterns"
+            ],
+            "tech": [],
+            "features": [
+              "Accessibility",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/fKel7tz3HK3j4zAo_iP47wd1IqqW2rN_GT8uKuW2duE_1illxu.webp"
+        },
+        {
+          "order": 19,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-019-ebay-playbook.webp",
+          "url": "https://playbook.ebay.com/design-system/components/pagination",
+          "labels": {
+            "design_system": [
+              "eBay Playbook"
+            ],
+            "tech": [
+              "HTML",
+              "React"
+            ],
+            "features": [
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/oTXDZWlK33Uw6RwW21lUmFm1KcubM_b12LzVDVvFRK8_ZsXeMu.webp"
+        },
+        {
+          "order": 20,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-020-elastic-ui-framework.webp",
+          "url": "https://eui.elastic.co/docs/components/navigation/pagination/",
+          "labels": {
+            "design_system": [
+              "Elastic UI framework"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/ItNgTnOmIyESqRjEljt68R5T4rt6npx0aQv_PvUecmE_X5ECo.webp"
+        },
+        {
+          "order": 21,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-021-elisa-design-system.webp",
+          "url": "https://designsystem.elisa.fi/9b207b2c3/p/53e53e-pagination",
+          "labels": {
+            "design_system": [
+              "Elisa Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/PkCHtIqU6Tp0LZHg4DVf0m4rJnLm7A3b2DqznjvmHOA_1MRtuo.webp"
+        },
+        {
+          "order": 22,
+          "title": "PaginationNav",
+          "note": "",
+          "image": "images/pagination/pagination-022-elisa-design-system.webp",
+          "url": "https://designsystem.elisa.fi/9b207b2c3/p/500154-paginationnav",
+          "labels": {
+            "design_system": [
+              "Elisa Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/bW1G3QOXK1h7aR_h8TBWuyIodOgqyknuo3IJbv7ylKo_Z1gxbQi.webp"
+        },
+        {
+          "order": 23,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-023-evergreen.webp",
+          "url": "https://evergreen.segment.com/components/pagination",
+          "labels": {
+            "design_system": [
+              "Evergreen"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/YcpsH8wgi0tH57Diq1gu4yPLERd9_wCnWRx7i9VtB4Q_1z0aAJ.webp"
+        },
+        {
+          "order": 24,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-024-flowbite.webp",
+          "url": "https://flowbite.com/docs/components/pagination/",
+          "labels": {
+            "design_system": [
+              "Flowbite"
+            ],
+            "tech": [
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Open source",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/ywTn7WiRwGVmXcaTuXIIneGu8pK7MNGifB3jHbHCN3M_Z1xwOTi.webp"
+        },
+        {
+          "order": 25,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-025-geist-design-system.webp",
+          "url": "https://vercel.com/geist/pagination",
+          "labels": {
+            "design_system": [
+              "Geist Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/4e7UO1sG0l4XXgbnTrGdBjSz-euIG_o6ZkF1ZWMBlR0_Z25fdPU.webp"
+        },
+        {
+          "order": 26,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-026-giffgaff-design-system.webp",
+          "url": "https://www.giffgaff.design/components/for-web/pagination/",
+          "labels": {
+            "design_system": [
+              "giffgaff design system"
+            ],
+            "tech": [],
+            "features": [
+              "Usage guidelines",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/3E-xqJRHWXr1QhxznN_5HsRXc0NT0AQ8Wr2P0aiIVIc_ZG3TlV.webp"
+        },
+        {
+          "order": 27,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-027-green-design-system.webp",
+          "url": "https://seb.io/component/pagination",
+          "labels": {
+            "design_system": [
+              "Green Design System"
+            ],
+            "tech": [
+              "React",
+              "Angular",
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/NV9Qd4yiUnUSBLhFpancPuC0K_BJLeMJQKmPx3zyxFY_ZLQo3H.webp"
+        },
+        {
+          "order": 28,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-028-helios.webp",
+          "url": "https://helios.hashicorp.design/components/pagination",
+          "labels": {
+            "design_system": [
+              "Helios"
+            ],
+            "tech": [
+              "Ember",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/aPSKjFS9nUn9HTIHC_kPb7F2gvaWBLKeaUv0pjAooX4_26zcta.webp"
+        },
+        {
+          "order": 29,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-029-heroui.webp",
+          "url": "https://www.heroui.com/docs/components/pagination",
+          "labels": {
+            "design_system": [
+              "HeroUI"
+            ],
+            "tech": [
+              "React",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/_q6ZGLpIeS-VW3V43efhh8v0lK1dTsWQHWXyQyUaI8g_Z1CrK9y.webp"
+        },
+        {
+          "order": 30,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-030-instructure-ui.webp",
+          "url": "https://instructure.design/#Pagination",
+          "labels": {
+            "design_system": [
+              "Instructure-UI"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/LMGxcNzmaddGp7K3idPApiaK4l8DMEAeSBK3wl1sTWo_1tdu9W.webp"
+        },
+        {
+          "order": 31,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-031-morningstar-product-system.webp",
+          "url": "https://design.morningstar.com/systems/product/components/pagination",
+          "labels": {
+            "design_system": [
+              "Morningstar Product System"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/87aoB_n8yGzktIzgS9XE9wi33SVMw6cgiX1uUl5y83A_2b5ovj.webp"
+        },
+        {
+          "order": 32,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-032-newskit.webp",
+          "url": "https://www.newskit.co.uk/components/pagination/",
+          "labels": {
+            "design_system": [
+              "NewsKit"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/XZPE6NQQc4Mw5RgoUWmA2HiscsRUFeoNQ3YS9OUBERE_14Ujqe.webp"
+        },
+        {
+          "order": 33,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-033-nhs-digital-service-manual.webp",
+          "url": "https://service-manual.nhs.uk/design-system/components/pagination",
+          "labels": {
+            "design_system": [
+              "NHS Digital service manual"
+            ],
+            "tech": [
+              "Nunjucks"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Research",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/8IJxERxLk7Pwylcawz7O8AT6Q8rMXagNUtYoltpCFIE_Z1eDf9V.webp"
+        },
+        {
+          "order": 34,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-034-ons-design-system.webp",
+          "url": "https://ons-design-system.netlify.app/components/pagination/",
+          "labels": {
+            "design_system": [
+              "ONS Design System"
+            ],
+            "tech": [
+              "HTML",
+              "Nunjucks",
+              "Sass"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/YUAyilAiPeY43UMZa1aI7ycgfIPp3XU3BvK2zRhz9NE_28TcCX.webp"
+        },
+        {
+          "order": 35,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-035-pajamas.webp",
+          "url": "https://design.gitlab.com/components/pagination",
+          "labels": {
+            "design_system": [
+              "Pajamas"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/InkrEB_p5ucQqv5VlvAJDUCnpgya6RC6JOXYK5t8KS0_Z1fMMu7.webp"
+        },
+        {
+          "order": 36,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-036-patternfly.webp",
+          "url": "https://www.patternfly.org/components/pagination",
+          "labels": {
+            "design_system": [
+              "PatternFly"
+            ],
+            "tech": [
+              "React",
+              "Sass"
+            ],
+            "features": [
+              "Tone of voice",
+              "Open source",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/DqDAY0rwSqfSCScK8vOTntRe8hh-5jkY8ulnyk6-cBs_Z1oYLtc.webp"
+        },
+        {
+          "order": 37,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-037-pharos.webp",
+          "url": "https://pharos.jstor.org/components/pagination",
+          "labels": {
+            "design_system": [
+              "Pharos"
+            ],
+            "tech": [
+              "Web Components",
+              "Sass"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Open source",
+              "Code examples",
+              "Accessibility",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/S56hFO8bA6M_gnOZzf37FrSvi_iXKUxCKUR-hZMMfFw_1Bzs7U.webp"
+        },
+        {
+          "order": 38,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-038-porsche-design-system.webp",
+          "url": "https://designsystem.porsche.com/v3/components/pagination/examples",
+          "labels": {
+            "design_system": [
+              "Porsche Design System"
+            ],
+            "tech": [
+              "Web Components",
+              "Angular",
+              "React",
+              "Vue"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/WW5qzxhcBd2yrjCoC2ogT7584ikHdgZ157cD5UZDDcM_ZjA7VH.webp"
+        },
+        {
+          "order": 39,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-039-primer.webp",
+          "url": "https://primer.style/design/components/pagination",
+          "labels": {
+            "design_system": [
+              "Primer"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/Cz_Z0SjP7f11UUb0WuyQh6EPnG_T471qN8YP6XwKXm0_JKo3U.webp"
+        },
+        {
+          "order": 40,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-040-quasar-framework.webp",
+          "url": "https://quasar.dev/vue-components/pagination",
+          "labels": {
+            "design_system": [
+              "Quasar Framework"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Accessibility issues",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/EnSzh7va-vtNRsU-AignkyLP7vFbxf2DOautFQ_3GEI_ZvFYN1.webp"
+        },
+        {
+          "order": 41,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-041-red-hat-design-system.webp",
+          "url": "https://ux.redhat.com/elements/pagination/",
+          "labels": {
+            "design_system": [
+              "Red Hat design system"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/iONj-kFQIPndlo3-GGPwkpn392Fu7ltEm3Jb_jh0ZfI_Z14gpOp.webp"
+        },
+        {
+          "order": 42,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-042-shadcn-ui.webp",
+          "url": "https://ui.shadcn.com/docs/components/pagination",
+          "labels": {
+            "design_system": [
+              "shadcn/ui"
+            ],
+            "tech": [
+              "React",
+              "Tailwind CSS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/JGDbbPbCIpjym0rGcajH3cES57VuvO_uY-XwmcDyj0Q_Z1aKWh8.webp"
+        },
+        {
+          "order": 43,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-043-stacks.webp",
+          "url": "https://stackoverflow.design/product/components/pagination",
+          "labels": {
+            "design_system": [
+              "Stacks"
+            ],
+            "tech": [
+              "Stimulus"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/7rPYhgyQQ1OshgYGqwWUqOmGaWonD1Uzj3slZFEknsA_agYTW.webp"
+        },
+        {
+          "order": 44,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-044-w3c-design-system.webp",
+          "url": "https://design-system.w3.org/components/pagination.html",
+          "labels": {
+            "design_system": [
+              "W3C design system"
+            ],
+            "tech": [
+              "Sass",
+              "Vanilla JS"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Open source",
+              "Accessibility"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/TfWNcqboLBP0kPMWWLA2KEEC5XtzG9kNP2S-jlRAdWQ_Z1iA33v.webp"
+        },
+        {
+          "order": 45,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-045-wanda.webp",
+          "url": "https://design.wonderflow.ai/get-started/components/navigation/pagination",
+          "labels": {
+            "design_system": [
+              "Wanda"
+            ],
+            "tech": [
+              "React",
+              "CSS Modules"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/lWacp40yIS5-BgeZ5DsRYWm-O6jp_oLTc0SIHo5myhE_ZI4GGq.webp"
+        },
+        {
+          "order": 46,
+          "title": "Pagination",
+          "note": "",
+          "image": "images/pagination/pagination-046-workday-canvas-design-system.webp",
+          "url": "https://canvas.workday.com/components/navigation/pagination",
+          "labels": {
+            "design_system": [
+              "Workday Canvas Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Accessibility",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/d1yqUMPfEayVzHwwdnyiNLoC86AojtVi7cUxiPl-XWA_Z2tE4db.webp"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

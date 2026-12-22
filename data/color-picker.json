@@ -1,0 +1,404 @@
+{
+  "topic": "color-picker",
+  "type": "component",
+  "category": "forms",
+  "title": "Color picker",
+  "summary": "An input for choosing a color.",
+  "fetched_at": "2026-12-22",
+  "collections": [
+    {
+      "id": "color-picker",
+      "title": "Color picker",
+      "source": "component-gallery",
+      "source_url": "https://component.gallery/components/color-picker/",
+      "platform": "web",
+      "summary": "An input for choosing a color.",
+      "attributes": {
+        "emoji": "🎨",
+        "other_names": [],
+        "og_image": "https://component.gallery/open-graph/color-picker.png"
+      },
+      "items": [
+        {
+          "order": 1,
+          "title": "Color Picker",
+          "note": "",
+          "image": "images/color-picker/color-picker-001-chakra-ui.webp",
+          "url": "https://chakra-ui.com/docs/components/color-picker",
+          "labels": {
+            "design_system": [
+              "Chakra UI"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/EPgVgDcYb263ZqH-hVGOTibpKKPpU8aWXggK46UgQNY_ZdMAGG.webp"
+        },
+        {
+          "order": 2,
+          "title": "Color",
+          "note": "",
+          "image": "images/color-picker/color-picker-002-coral.webp",
+          "url": "https://design.talend.com/?path=/docs/form-fields-color--docs",
+          "labels": {
+            "design_system": [
+              "Coral"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/AcuYY-9Fv2_x1WextnwrfTN6sXGLtNw8hRRhwAHbKu4_ZxnVQ8.webp"
+        },
+        {
+          "order": 3,
+          "title": "Color picker",
+          "note": "",
+          "image": "images/color-picker/color-picker-003-elastic-ui-framework.webp",
+          "url": "https://eui.elastic.co/docs/components/forms/other/color-picker/",
+          "labels": {
+            "design_system": [
+              "Elastic UI framework"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/A1BVa3YZM54IXHNginZUEo5KQRUh24OVfXUzSa1rIY0_1tjqrB.webp"
+        },
+        {
+          "order": 4,
+          "title": "Color palette picker",
+          "note": "",
+          "image": "images/color-picker/color-picker-004-elastic-ui-framework.webp",
+          "url": "https://eui.elastic.co/docs/components/forms/other/palette-picker/",
+          "labels": {
+            "design_system": [
+              "Elastic UI framework"
+            ],
+            "tech": [
+              "React",
+              "CSS-in-JS"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/puv8_1XE29GXuK_Vi6mqa8Go6dT8WA29MmeK6ye2Kao_Z132Rhf.webp"
+        },
+        {
+          "order": 5,
+          "title": "ColorPicker",
+          "note": "",
+          "image": "images/color-picker/color-picker-005-fluent-ui.webp",
+          "url": "https://developer.microsoft.com/en-us/fluentui#/controls/web/colorpicker",
+          "labels": {
+            "design_system": [
+              "Fluent UI"
+            ],
+            "tech": [
+              "React",
+              "Web Components",
+              "Mobile"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/CG0hwtXWeHw8UR5BHoMIH639_0Rw5_X08cngqUYdB4g_ZoEHzu.webp"
+        },
+        {
+          "order": 6,
+          "title": "SwatchColorPicker",
+          "note": "",
+          "image": "images/color-picker/color-picker-006-fluent-ui.webp",
+          "url": "https://developer.microsoft.com/en-us/fluentui#/controls/web/swatchcolorpicker",
+          "labels": {
+            "design_system": [
+              "Fluent UI"
+            ],
+            "tech": [
+              "React",
+              "Web Components",
+              "Mobile"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Code examples",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/sVxVvN6mW20fk1qidLD8wtWFEDeEMDFhK2tOWynjvEQ_Z1tYgnu.webp"
+        },
+        {
+          "order": 7,
+          "title": "Color Picker",
+          "note": "",
+          "image": "images/color-picker/color-picker-007-lightning-design-system.webp",
+          "url": "https://www.lightningdesignsystem.com/components/color-picker/",
+          "labels": {
+            "design_system": [
+              "Lightning Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/on_mpdYy7jfE4JYkND-wBZJmnoIVozXpelan3PX9Xq4_Z1vRMtS.webp"
+        },
+        {
+          "order": 8,
+          "title": "Color field",
+          "note": "",
+          "image": "images/color-picker/color-picker-008-polaris.webp",
+          "url": "https://shopify.dev/docs/api/app-home/web-components/forms/color-field",
+          "labels": {
+            "design_system": [
+              "Polaris"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/xVD15mzstHCdJbRsZKtn_72uNNt0aqe-Q7OEF7B-7HE_Z4KCOi.webp"
+        },
+        {
+          "order": 9,
+          "title": "Color picker",
+          "note": "",
+          "image": "images/color-picker/color-picker-009-polaris.webp",
+          "url": "https://shopify.dev/docs/api/app-home/web-components/forms/color-picker",
+          "labels": {
+            "design_system": [
+              "Polaris"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Tone of voice"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/PIuOequcUlB1aXRQUuls966lm_RyCO1jOljnQ5SUbAI_ZTLMlS.webp"
+        },
+        {
+          "order": 10,
+          "title": "Color picker",
+          "note": "",
+          "image": "images/color-picker/color-picker-010-quasar-framework.webp",
+          "url": "https://quasar.dev/vue-components/color-picker",
+          "labels": {
+            "design_system": [
+              "Quasar Framework"
+            ],
+            "tech": [
+              "Vue"
+            ],
+            "features": [
+              "Accessibility issues",
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/tAmMMLIbNB0hQPjLlcpO5UcJqoh9xlWTQ2HU4uaEX8A_23nAme.webp"
+        },
+        {
+          "order": 11,
+          "title": "Color picker",
+          "note": "",
+          "image": "images/color-picker/color-picker-011-shoelace.webp",
+          "url": "https://shoelace.style/components/color-picker",
+          "labels": {
+            "design_system": [
+              "Shoelace"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Code examples",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/iRSY8I5Zpj2itgDIDlFdl-HM7N8dnOjc30WfPfFa3tA_Z1lgm2K.webp"
+        },
+        {
+          "order": 12,
+          "title": "Color area",
+          "note": "",
+          "image": "images/color-picker/color-picker-012-spectrum.webp",
+          "url": "https://spectrum.adobe.com/page/color-area/",
+          "labels": {
+            "design_system": [
+              "Spectrum"
+            ],
+            "tech": [
+              "CSS",
+              "Web Components",
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/5IfJbAjDxBpRWxq0DUHzfLIXcZleTcLO4jvDCsb86N0_Z81Md2.webp"
+        },
+        {
+          "order": 13,
+          "title": "Color slider",
+          "note": "",
+          "image": "images/color-picker/color-picker-013-spectrum.webp",
+          "url": "https://spectrum.adobe.com/page/color-slider/",
+          "labels": {
+            "design_system": [
+              "Spectrum"
+            ],
+            "tech": [
+              "CSS",
+              "Web Components",
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/cVd3Dw3XKFePR7Scm6TjiX6rPqIknCUBiPWaAlqMdto_Z1B9RWg.webp"
+        },
+        {
+          "order": 14,
+          "title": "Color wheel",
+          "note": "",
+          "image": "images/color-picker/color-picker-014-spectrum.webp",
+          "url": "https://spectrum.adobe.com/page/color-wheel/",
+          "labels": {
+            "design_system": [
+              "Spectrum"
+            ],
+            "tech": [
+              "CSS",
+              "Web Components",
+              "React"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/HAAUMC7A8UyKvRqJgE3SdVtA6hnJT5Y_AtUd3JBT-1c_Ix5jj.webp"
+        },
+        {
+          "order": 15,
+          "title": "Color selector",
+          "note": "",
+          "image": "images/color-picker/color-picker-015-visa-product-design-system.webp",
+          "url": "https://design.visa.com/components/color-selector/",
+          "labels": {
+            "design_system": [
+              "Visa Product Design System"
+            ],
+            "tech": [
+              "Angular",
+              "React",
+              "CSS",
+              "Mobile"
+            ],
+            "features": [
+              "Code examples",
+              "Usage guidelines",
+              "Accessibility",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/zVKYg9eb5X4rLAWlOgOCt_prdEq3pGNK0-10Nkp3a9k_Z1PNSXK.webp"
+        },
+        {
+          "order": 16,
+          "title": "Color picker",
+          "note": "",
+          "image": "images/color-picker/color-picker-016-web-awesome.webp",
+          "url": "https://webawesome.com/docs/components/color-picker/",
+          "labels": {
+            "design_system": [
+              "Web Awesome"
+            ],
+            "tech": [
+              "Web Components"
+            ],
+            "features": [
+              "Open source",
+              "Code examples"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/d5J1DeQ8nbUyn_wAJ3TejHkRdPpLPHJWiwTvSk8BBp0_zP9v2.webp"
+        },
+        {
+          "order": 17,
+          "title": "Color Input",
+          "note": "",
+          "image": "images/color-picker/color-picker-017-workday-canvas-design-system.webp",
+          "url": "https://canvas.workday.com/components/inputs/color-input",
+          "labels": {
+            "design_system": [
+              "Workday Canvas Design System"
+            ],
+            "tech": [
+              "React"
+            ],
+            "features": [
+              "Usage guidelines",
+              "Accessibility",
+              "Tone of voice",
+              "Open source"
+            ]
+          },
+          "source_image": "https://component.gallery/_astro/h_yCOtHnA_fV-LA1ImntkMZZI4rWJ39lbc9IQH-H9iA_Z22sfys.webp"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}
